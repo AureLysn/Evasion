@@ -8,7 +8,7 @@ aliases: ["Evasion README", "evasion repository", "repo evasion", "kho truyen"]
 related: ["[[_EVASION-MOC]]", "[[_OEUVRE-MOC]]"]
 always_load: false
 tags: [d/doc, k/note, p/personal]
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 # AureLysn — Evasion
@@ -33,7 +33,7 @@ Start from `_EVASION-MOC.md`, then `01_Oeuvre/_OEUVRE-MOC.md`.
 ## What is not here
 
 - Book files (`.epub`, `.txt`, `.html`). The library itself is kept in cloud storage; this repository holds the reader and its settings.
-- The Nexus dictionaries and staging files. They are large or temporary and are backed up separately. The Nexus database (`03_Subsystems/Nexus/data/library.db`) is in the repository; commit it with the app closed.
+- The Nexus database (`03_Subsystems/Nexus/data/library.db`), dictionaries and staging files. They are personal, large or temporary, stay on this machine and are backed up separately.
 - The vault's contract, schema and checking tools. Links such as `[[09-gates]]` point to notes of the private vault and do not resolve here. `CLAUDE.md` here only points to the vault's contract.
 
 ## Sources and credit
