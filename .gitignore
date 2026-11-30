@@ -21,3 +21,5 @@ desktop.ini
 03_Subsystems/Nexus/data/library.db-wal
 03_Subsystems/Nexus/data/library.db.bak-*
 03_Subsystems/Nexus/data/staging/
+# The reading library keeps its settings, reading progress, notes, translations and search index in data/: personal, never in Git
+02_Library/data/
