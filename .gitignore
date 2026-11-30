@@ -24,3 +24,8 @@ desktop.ini
 03_Subsystems/Nexus/data/staging/
 # The reading library keeps its settings, reading progress, notes, translations and search index in data/: personal, never in Git
 02_Library/data/
+
+# Notes kept on this machine only (local-only notes): the vault's index leaves them out and its doctor accepts links to them
+01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260913-doc-bo-A.md
+01_Oeuvre/Studio/Continue/UNTCH_untouchable/01_Project-canon/sources/bien-ban-su-kien-untch.md
+01_Oeuvre/Studio/Continue/UNTCH_untouchable/00_Overview/drop-point.md
