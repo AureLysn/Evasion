@@ -285,10 +285,6 @@
    "05_Evasion/01_Oeuvre/Database/Folklore/Kitsune/kitsune-phan-loai.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/natsu.md"
   ],
-  "cau truc bo a": [
-   "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/01_Project-canon/sources/user-input/20260913-ban-do-arc-hai-bo.md",
-   "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260913-doc-bo-A.md"
-  ],
   "cavallone": [
    "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/02_Story_Bible/organizations/vongola-hnqt.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/02_Story_Bible/characters/dino-tdtb.md"
@@ -693,7 +689,6 @@
    "05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/00_Overview/drop-point.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/SORA_chua-dat-ten/00_Overview/drop-point.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/00_Overview/drop-point.md",
-   "05_Evasion/01_Oeuvre/Studio/Continue/UNTCH_untouchable/00_Overview/drop-point.md",
    "05_Evasion/01_Oeuvre/Studio/Original/KITIC_khr-hsr-ki-tich/00_Overview/drop-point.md"
   ],
   "dung ca tong bo vongola": [
@@ -2858,8 +2853,8 @@
    "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/02_Story_Bible/world-rules/fact-he-thong-hac-nguyet-quang-hnqt.md"
   ]
  },
- "built": "2026-11-23",
- "count": 1668,
+ "built": "2026-11-30",
+ "count": 1665,
  "missing_aliases": [],
  "notes": [
   {
@@ -60402,44 +60397,6 @@
   },
   {
    "aliases": [
-    "# Drop Point",
-    "Drop Point",
-    "drop-point",
-    "drop point UNTCH",
-    "diem dung Untouchable",
-    "tuyen con mo UNTCH",
-    "tinh trang hien tai UNTCH"
-   ],
-   "always_load": false,
-   "authority": "original_author",
-   "canon_layer": "fic_explicit",
-   "confidence": 1.0,
-   "id": "info.UNTCH.drop-point",
-   "keys": [
-    "diem dung untouchable",
-    "drop point",
-    "drop point untch",
-    "info untch drop point",
-    "tinh trang hien tai untch",
-    "tuyen con mo untch"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-11-21",
-   "path": "05_Evasion/01_Oeuvre/Studio/Continue/UNTCH_untouchable/00_Overview/drop-point.md",
-   "project": "UNTCH",
-   "scope": "project",
-   "status": "active",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "info",
-   "words": 17236
-  },
-  {
-   "aliases": [
     "moc untch",
     "ban do untch",
     "ban do Untouchable"
@@ -60507,46 +60464,6 @@
    ],
    "type": "project",
    "words": 1152
-  },
-  {
-   "aliases": [
-    "bien ban su kien UNTCH",
-    "tom tat tung chuong Untouchable",
-    "chapter log UNTCH",
-    "su kien tung chuong",
-    "chuong nao co gi",
-    "event log Untouchable",
-    "nguyen van tung chuong"
-   ],
-   "always_load": false,
-   "authority": "ai",
-   "canon_layer": "fic_explicit",
-   "confidence": 0.95,
-   "id": "source.UNTCH.bien-ban-su-kien-untch",
-   "keys": [
-    "bien ban su kien untch",
-    "chapter log untch",
-    "chuong nao co gi",
-    "event log untouchable",
-    "nguyen van tung chuong",
-    "source untch bien ban su kien untch",
-    "su kien tung chuong",
-    "tom tat tung chuong untouchable"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-08-30",
-   "path": "05_Evasion/01_Oeuvre/Studio/Continue/UNTCH_untouchable/01_Project-canon/sources/bien-ban-su-kien-untch.md",
-   "project": "UNTCH",
-   "scope": "project",
-   "status": "draft",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/source",
-    "p/personal"
-   ],
-   "type": "source",
-   "words": 70902
   },
   {
    "aliases": [
@@ -66971,47 +66888,6 @@
    ],
    "type": "note",
    "words": 1868
-  },
-  {
-   "aliases": [
-    "doc bo A",
-    "khung rut the bo A",
-    "gacha transmigration",
-    "duy tri bo",
-    "A va B lien quan the nao",
-    "loi tua tac gia thien vi",
-    "cau truc bo A"
-   ],
-   "always_load": false,
-   "authority": "ai",
-   "canon_layer": "high_confidence_inference",
-   "confidence": 0.8,
-   "id": "note.CLS.20260913-doc-bo-A",
-   "keys": [
-    "20260913 doc bo a",
-    "a va b lien quan the nao",
-    "cau truc bo a",
-    "doc bo a",
-    "duy tri bo",
-    "gacha transmigration",
-    "khung rut the bo a",
-    "loi tua tac gia thien vi",
-    "note cls 20260913 doc bo a"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-09-13",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260913-doc-bo-A.md",
-   "project": "CLS",
-   "scope": "project",
-   "status": "wip",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "note",
-   "words": 118197
   },
   {
    "aliases": [
