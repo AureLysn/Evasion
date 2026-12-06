@@ -201,10 +201,6 @@
    "05_Evasion/01_Oeuvre/Database/Fandom/BNHA/_BNHA-MOC.md",
    "05_Evasion/01_Oeuvre/Database/Fandom/BNHA/bnha.md"
   ],
-  "bo d": [
-   "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/01_Project-canon/sources/a-skys-choir-thebetterbina.md",
-   "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260914-doc-bo-D-tinh-tiet.md"
-  ],
   "bo thuoc yamamoto": [
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/02_Story_Bible/secrets/loc-da-tuyet-bo-thuoc-tdtb.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/03_Development/timeline/events/loc-da-tuyet-bo-thuoc-yamamoto-tdtb.md"
@@ -2853,8 +2849,8 @@
    "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/02_Story_Bible/world-rules/fact-he-thong-hac-nguyet-quang-hnqt.md"
   ]
  },
- "built": "2026-11-30",
- "count": 1665,
+ "built": "2026-12-06",
+ "count": 1662,
  "missing_aliases": [],
  "notes": [
   {
@@ -66891,90 +66887,6 @@
   },
   {
    "aliases": [
-    "doc bo B",
-    "ghi chu doc Than minh",
-    "bang biet danh nhan vat",
-    "Phong tien sinh la ai",
-    "Hu vo lenh su",
-    "Long Hao Hao",
-    "tien de bo B",
-    "doc chuong 1 27 28"
-   ],
-   "always_load": false,
-   "authority": "ai",
-   "canon_layer": "high_confidence_inference",
-   "confidence": 0.8,
-   "id": "note.CLS.20260913-doc-bo-B",
-   "keys": [
-    "20260913 doc bo b",
-    "bang biet danh nhan vat",
-    "doc bo b",
-    "doc chuong 1 27 28",
-    "ghi chu doc than minh",
-    "hu vo lenh su",
-    "long hao hao",
-    "note cls 20260913 doc bo b",
-    "phong tien sinh la ai",
-    "tien de bo b"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-09-13",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260913-doc-bo-B.md",
-   "project": "CLS",
-   "scope": "project",
-   "status": "active",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "note",
-   "words": 4308
-  },
-  {
-   "aliases": [
-    "doc bo D",
-    "Cuong cat bi kich tien hoa lich su",
-    "tham khao tinh tiet",
-    "bo D",
-    "song thuy moc",
-    "vo han luu cuong cat",
-    "bi kich series"
-   ],
-   "always_load": false,
-   "authority": "ai",
-   "canon_layer": "high_confidence_inference",
-   "confidence": 0.8,
-   "id": "note.CLS.20260914-doc-bo-D-tinh-tiet",
-   "keys": [
-    "20260914 doc bo d tinh tiet",
-    "bi kich series",
-    "bo d",
-    "cuong cat bi kich tien hoa lich su",
-    "doc bo d",
-    "note cls 20260914 doc bo d tinh tiet",
-    "song thuy moc",
-    "tham khao tinh tiet",
-    "vo han luu cuong cat"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-09-14",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260914-doc-bo-D-tinh-tiet.md",
-   "project": "CLS",
-   "scope": "project",
-   "status": "wip",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "note",
-   "words": 3839
-  },
-  {
-   "aliases": [
     "tieu chi OC SI",
     "40 muc",
     "thuoc do truyen chiem cho",
@@ -67011,45 +66923,6 @@
    ],
    "type": "note",
    "words": 2455
-  },
-  {
-   "aliases": [
-    "tong hop chan doan",
-    "vi sao Tsuna hut hoi",
-    "cut hut",
-    "tra loi khieu nai goc",
-    "chuoi nhan qua Tsuna",
-    "CLS phai lam gi khac"
-   ],
-   "always_load": false,
-   "authority": "ai",
-   "canon_layer": "high_confidence_inference",
-   "confidence": 0.8,
-   "id": "note.CLS.20260914-tong-hop-chan-doan",
-   "keys": [
-    "20260914 tong hop chan doan",
-    "chuoi nhan qua tsuna",
-    "cls phai lam gi khac",
-    "cut hut",
-    "note cls 20260914 tong hop chan doan",
-    "tong hop chan doan",
-    "tra loi khieu nai goc",
-    "vi sao tsuna hut hoi"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-09-14",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/05_Management/crosscheck/20260914-tong-hop-chan-doan.md",
-   "project": "CLS",
-   "scope": "project",
-   "status": "wip",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "note",
-   "words": 2343
   },
   {
    "aliases": [
