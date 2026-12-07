@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: dazai-biet-assassin-con-song
+resolved_by: "[[dazai-biet-assassin-con-song]]"
 decision_owner: user
 aliases: ["Dazai co biet Assassin con song", "Dazai co thay bong lua xanh", "POV Dazai Assassin"]
 related: ["[[tsuna-thay-assassin-con-song]]", "[[fact-cong-nghe-vongola-trong-chien-tranh]]"]

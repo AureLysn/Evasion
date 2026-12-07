@@ -7,7 +7,9 @@ project: BCMF
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-inherits: [original-fic]
+inherits:
+  from_project: BCMF
+  up_to_chapter: "ch24"
 preserve: [characterization, giong-van-tac-gia, phan-biet-cung-ten, thu-tu-su-kien-ch1-24, thu-tu-hai-phan-conan-truoc-bsd-sau, khung-xem-anh, hop-dong-crossover]
 allowed_expansion: [new_arc, new_chapter, tra-phuc-but-tac-gia-da-neu, mo-rong-canon-o-cho-van-ban-im-lang]
 forbid: [overwrite_original_chapters, contradict_fic_explicit, contradict_author_confirmed, gia-loi-cuoi-chuong-cua-tac-gia, dung-ban-convert-lam-chuan-giong-van]
@@ -20,7 +22,7 @@ authority: user
 confidence: 1.0
 always_load: true
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh: aurel-main
@@ -60,3 +62,9 @@ trung thành với ý đồ tác giả ningshijiu như văn bản và văn án t
 - **Lệch canon:** hợp đồng này **không cấm** lệch canon. Theo precedence, `fic_explicit` thắng `official_canon`;
   tác giả đã lệch nhiều lần ([[20260928-crosscheck-canon-bcmf]]). Muốn bám canon ở chỗ văn bản im lặng thì thêm vào `preserve`.
 - **Thứ tự hai phần** đang nằm trong `preserve`. Nếu muốn xen BSD sớm, phải gỡ khỏi đây.
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- original-fic

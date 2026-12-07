@@ -15,60 +15,10 @@ authority: ai
 confidence: 0.85
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
-# Drop Point — Phản phái chiến tranh (PPCT)
-
-## 1. Current Position
-- **Current Chapter:** Chương 15 (Chương dài nhất với 3.496 chữ Hán thô trong fic 《反派战争》 của Tây Châu trên Lofter).
-- **Current Scene:** Giữa tiệc Vương Yến trong lâu đài Einzbern (đêm Ngày 3). Saber phớt lờ lời ngăn cản của Irisviel, đưa tay nắm lấy bàn tay Tsuna để chứng kiến các thế giới song song qua nhẫn Mare: *"Saber无视掉爱丽丝菲尔的阻止，握住了纲吉的手。"*.
-- **Timeline Position:** Đêm Ngày 3 của Chiến tranh Chén Thánh lần thứ tư tại Fuyuki (Đêm kho cảng là Ngày 1).
-- **Current Arc:** Vương Yến (Tiệc rượu vấn đạo của các vị vua tại thành Einzbern). Truyện dừng giữa một hành động đang tiếp diễn, không phải kết thúc cảnh.
-
-## 2. Last Confirmed Events
-- Vấn đáp Vương Yến giữa Gilgamesh (Archer), Iskandar (Rider), Artoria (Saber) cùng sự hiện diện mang tính chấn động của tổ Caster (Master Dazai Osamu và Servant Caster Sawada Tsunayoshi).
-- Archer tuyên chiến Rider sau khi Rider bác bỏ gay gắt con đường vương đạo của Saber.
-- Tsuna lên tiếng khuyên nhủ Saber đừng hối hận về quá khứ đã qua, dẫn câu nói phỏng theo 《Nhân gian thất cách》 khiến Dazai kinh ngạc ngoái nhìn.
-- Saber tiến đến nắm tay Tsuna, mở ra luồng giao thoa ký ức thế giới song song qua nhẫn Mare Bầu Trời.
-
-## 3. Current Character States
-- **Sawada Tsunayoshi (Servant Caster):** Đang đeo nhẫn Mare Bầu Trời; để Saber nắm tay bước vào chuỗi hồi tưởng thế giới song song; ngọn lửa và bản chất linh hồn bị Archer nhìn nhận là "không phải con người".
-- **Dazai Osamu (Master của Caster):** Đang quan sát tại bàn tiệc Vương Yến; liên tục trải qua những giấc mơ kiếp trước với Tsuna; đang lên kế hoạch đối phó Kiritsugu và thu hồi Chén Thánh cho Port Mafia.
-- **Artoria Pendragon (Saber):** Đang rơi vào cơn khủng hoảng niềm tin ("đạo tâm lung lay") sau khi bị cả ba vị vua chất vấn; tay trái vẫn chịu vết thương nguyền rủa từ Gáe Buidhe của Lancer.
-- **Gilgamesh (Archer):** Xem Tsuna như một bảo vật hiếm có cần chiếm đoạt; tự tin đã nhận diện bản chất phi nhân loại của Tsuna.
-- **Iskandar (Rider) & Waver Velvet:** Uống rượu và theo dõi biến chuyển kỳ lạ từ phía tổ Caster.
-- **Irisviel von Einzbern:** Cố gắng can ngăn Saber tiếp xúc với Caster nhưng thất bại.
-
-## 4. Active Plotlines
-- **Saber nhìn thấu các thế giới song song:** Sự thật về sự sụp đổ của vương quốc và lý tưởng của Saber qua lăng kính nhẫn Mare.
-- **Hồi kết của Vương Yến:** Căng thẳng vũ lực chực chờ bùng nổ giữa Archer và Rider.
-- **Mệnh lệnh của Mori Ougai:** Đòi hỏi Dazai phải đem chiến thắng Chén Thánh về cho Port Mafia Yokohama.
-- **Dazai tìm kiếm Gokudera Hayato:** Kế hoạch truy tìm tung tích các Guardian Vongola khác tại Nhật Bản.
-- **Bảo cụ thực sự của Tsuna:** Bí ẩn vì sao Tsuna mang nhẫn Mare và gọi Byakuran là "bạn".
-
-## 5. Pending Decisions
-- Lựa chọn thế giới song song mà Saber sẽ nhìn thấy (Camelot hoang tàn, thế giới Servant Universe hay tương lai hòa bình)?
-- Cách thức bộc phát ma lực của nhẫn Mare và phản ứng tức thì của Archer, Rider.
-- Thiết lập Bảo Cụ thực sự của Tsuna khi chiến đấu sinh tử.
-
-## 6. Next Writing Steps
-- Viết Chương 16: Tác động tâm lý và thị giác đối với Saber khi chạm vào nhẫn Mare của Tsuna.
-- Diễn biến tiếp theo của bữa tiệc Vương Yến trước khi các bên giải tán.
-- Chuyển tiếp sang kế hoạch tác chiến Ngày 4: Xử lý tổ Caster giả mạo và đụng độ Kotomine Kirei / Emiya Kiritsugu.
-
-## 7. Continuity Warnings
-- **Canon Fate/Zero:** Lancer không tự bẻ gãy thương; nguyền rủa của Hoàng Hoa Thương (Gáe Buidhe) vẫn còn trên tay Saber.
-- **Cơ chế khắc chế:** Tổ Caster (Dazai với Dị năng Nhân Gian Thất Cách + Tsuna với Dying Will Flame) là thiên địch khắc chế cứng tổ Saber.
-- **Ngôn ngữ viết:** Tiếng Trung hoặc Tiếng Việt chuẩn hóa.
-
-## 8. Last Updated
-- Date: 2026-11-09
-- Updated by: AureLysn System (Gemini 3.8 Flash)
-
----
-
-## 9. Chi tiết & Phân tích chuyên sâu (Bảo lưu từ Mode trước)
+> Nửa "vị trí hiện tại" của note này (Drop Point — Phản phái chiến tranh (PPCT)) đã chuyển sang [[PPCT]] mục "Vị trí hiện tại (chuyển từ drop-point)" ngày 2026-12-07 (rà cấu trúc lô 2, E5). Note này giữ phần phân tích điểm dừng.
 
 # Điểm dừng — PPCT (Phân tích gốc)
 

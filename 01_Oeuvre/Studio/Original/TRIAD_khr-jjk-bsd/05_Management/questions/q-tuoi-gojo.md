@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: quyet-dinh-06-09
+resolved_by: "[[quyet-dinh-06-09]]"
 aliases: ["Gojo 18 tuoi", "dong co ve cua Gojo", "lo hong dong co Gojo"]
 related: ["[[gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]"]
 source:
