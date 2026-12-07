@@ -17,7 +17,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Cương Cát đích Hoành Tân — bản xem ảnh thể của Aurel
@@ -63,11 +63,11 @@ Bản đồ nguồn và bảng trích xuất: `sources/_MOC.md`.
 ⚠️ **Bản gốc trong `00_Inbox` chưa xoá** — đang có hai bản của cùng file. Dọn là việc riêng,
 cần Aurel đồng ý.
 
-> ⚠️ Kho thật nằm ở `<kho-cloud>`. Thư mục `<vault cũ>\02_Storage`
+> ⚠️ Kho thật là kho trên Drive (`kho-cloud` trong [[stores]]). Bản cục bộ cũ của kho
 > chỉ là vỏ: **một shortcut và năm thư mục rỗng** *(đo 28/09)*. `06_Userscrpit` đã chuyển sang
 > `07_NovelTool/userscripts` ngày 27/09; store `personal-archive` trên D: **nghỉ 28/09** —
 > nguồn của CCHT khai `store: personal-bulk`. `kho-root:` trong `01_Origine/05_Meta/Rules/storage-rules.md` *(nay là [[stores]])* vẫn trỏ
-> vào bản `D:` — việc hệ thống, đang xét *(xem `NEXT_SESSION`)*.
+> vào bản cục bộ — việc hệ thống, đang xét *(xem `NEXT_SESSION`)*.
 
 
 ## Câu hỏi thiết kế chưa quyết — đo giọng của ai?
