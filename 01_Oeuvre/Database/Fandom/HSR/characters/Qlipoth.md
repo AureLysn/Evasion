@@ -10,12 +10,12 @@ aliases: ["Qlipoth", "克里珀", "Qlipoth the Preservation", "Aeon Preservation
 related: ["[[hsr]]", "[[Emanator]]"]
 source:
   type: fandom_wiki
-  ref: "DOC QUA CONG CU FETCH 2026-10-02 — cong cu tra BAN TOM TAT cua mot mo hinh nho, khong phai van ban tho; '[inspected]' trong note = trang mo duoc va cau trich khop giua cac lan doc. Data Bank muc 'Qlipoth the Preservation' (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Aeons), muc IPC / Architects / Ten Stonehearts (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Factions), Timeline (https://hoyodex.miraheze.org/wiki/Honkai:_Star_Rail_Timeline); BWIKI wiki.biligame.com/sr/星神 va /sr/派系 (tom tat); https://baike.baidu.com/en/item/Emanator/1455577 (dich may); en.wikipedia.org Aventurine_(Honkai:_Star_Rail); beebom.com emanator-honkai-star-rail-explained (cap nhat 21/07/2025). HONG: honkai-star-rail.fandom.com 402, tvtropes 403, si.com 410, sportskeeda 405. BO SUNG 2026-10-03: Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel (D:/Game/Star Rail Games, config.ini game_version=4.6.0), TextMap tieng Viet StarRail_Data/Persistent/DesignData/Windows/vi/53fea66a03625b4d8b00e965209e9234.bytes (ngay file 2026-09-28), doc 2026-10-03 bang script chi doc trong scratchpad cua phien (tach chuoi UTF-8, loc tu khoa) — khong dung cong cu ben thu ba. Day la ban dia hoa tieng Viet chinh thuc; ban Trung la nguyen tac."
+  ref: "DOC QUA CONG CU FETCH 2026-10-02 — cong cu tra BAN TOM TAT cua mot mo hinh nho, khong phai van ban tho; '[inspected]' trong note = trang mo duoc va cau trich khop giua cac lan doc. Data Bank muc 'Qlipoth the Preservation' (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Aeons), muc IPC / Architects / Ten Stonehearts (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Factions), Timeline (https://hoyodex.miraheze.org/wiki/Honkai:_Star_Rail_Timeline); BWIKI wiki.biligame.com/sr/星神 va /sr/派系 (tom tat); https://baike.baidu.com/en/item/Emanator/1455577 (dich may); en.wikipedia.org Aventurine_(Honkai:_Star_Rail); beebom.com emanator-honkai-star-rail-explained (cap nhat 21/07/2025). HONG: honkai-star-rail.fandom.com 402, tvtropes 403, si.com 410, sportskeeda 405. BO SUNG 2026-10-03: Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel (<thư mục cài game cũ>/Star Rail Games, config.ini game_version=4.6.0), TextMap tieng Viet StarRail_Data/Persistent/DesignData/Windows/vi/53fea66a03625b4d8b00e965209e9234.bytes (ngay file 2026-09-28), doc 2026-10-03 bang script chi doc trong scratchpad cua phien (tach chuoi UTF-8, loc tu khoa) — khong dung cong cu ben thu ba. Day la ban dia hoa tieng Viet chinh thuc; ban Trung la nguyen tac."
 authority: fandom
 confidence: 0.7
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-03
+last_updated: 2026-12-07
 ---
 
 # Qlipoth — Aeon Bảo hộ (存护 / Preservation)

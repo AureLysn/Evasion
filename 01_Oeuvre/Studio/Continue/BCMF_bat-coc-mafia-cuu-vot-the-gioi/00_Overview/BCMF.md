@@ -13,12 +13,12 @@ aliases: ["BCMF", "Bat coc mot cai Mafia toi cuu vot the gioi", "Bắt cóc mộ
 related: ["[[_OEUVRE-MOC]]", "[[BCMF-MOC]]", "[[quy-uoc-ma-project]]", "[[nguyen-tac-bcmf]]", "[[ban-wattpad-bcmf]]", "[[conan]]", "[[crossover-bcmf]]", "[[watch-frame-bcmf]]", "[[q-ky-uc-sau-buoi-chieu-bcmf]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/BCMF_bat-coc-mafia-cuu-vot-the-gioi/00_Overview/drop-point|drop-point-bcmf]]", "[[20260927-trich-xuat-lan-1-bcmf]]", "[[phan-biet-cung-ten-bcmf]]", "[[master-bcmf]]", "[[nguyen-van-zh-bcmf]]", "[[20260928-crosscheck-canon-bcmf]]", "[[qd-viet-tieng-trung-bcmf]]", "[[dazai-bang-mat-phai-bcmf]]"]
 source:
   type: user_input
-  ref: "Aurel 27/09/2026 qua AskUserQuestion: ma BCMF; fic drop o ch24, viet tiep; ma fandom Conan = CONAN; nguon = 'so hai ban, ban nao du hon thi dung'. Metadata do truc tiep cung ngay tu hai epub: C:/Users/AureLyns/Downloads/【all27 gia kha+văn dã xem ảnh thể】…(1-24).epub va ban kho Novel/Xem ảnh thể/XAT_KHR_BSD_CONAN_….epub"
+  ref: "Aurel 27/09/2026 qua AskUserQuestion: ma BCMF; fic drop o ch24, viet tiep; ma fandom Conan = CONAN; nguon = 'so hai ban, ban nao du hon thi dung'. Metadata do truc tiep cung ngay tu hai epub: ~/Downloads/【all27 gia kha+văn dã xem ảnh thể】…(1-24).epub va ban kho Novel/Xem ảnh thể/XAT_KHR_BSD_CONAN_….epub"
 authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Bắt cóc một cái Mafia tới cứu vớt thế giới

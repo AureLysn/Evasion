@@ -10,12 +10,12 @@ aliases: ["Rappa", "Nhan Hiep Rappa", "Ninja Thu Linh Rappa", "Nhẫn Hiệp-Daz
 related: ["[[Boothill]]", "[[Galaxy-Rangers]]", "[[hsr]]"]
 source:
   type: fandom_wiki
-  ref: "Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel — TextMap tieng Viet (D:\Game\Star Rail Games, StarRail_Data/Persistent/DesignData/Windows/vi), doc 11/10/2026 bang script chi doc: loc tu khoa 'Rappa' (407 doan), 'Ninja'/'Nhan' (cac biet danh), 'Tu La-Sung Bac'. TextMap khong ghi nguoi noi va khong xep theo thu tu canh."
+  ref: "Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel — TextMap tieng Viet (<thư mục cài game cũ>\Star Rail Games, StarRail_Data/Persistent/DesignData/Windows/vi), doc 11/10/2026 bang script chi doc: loc tu khoa 'Rappa' (407 doan), 'Ninja'/'Nhan' (cac biet danh), 'Tu La-Sung Bac'. TextMap khong ghi nguoi noi va khong xep theo thu tu canh."
 authority: fandom
 confidence: 0.75
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-11
+last_updated: 2026-12-07
 ---
 
 # Rappa — Cảnh Binh Thiên Hà, "Nhẫn Hiệp"

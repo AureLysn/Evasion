@@ -8,7 +8,7 @@ aliases: ["Kệ Sách", "Ke Sach", "Ke Sach README", "thu vien doc truyen", "rea
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/subsystem, p/personal]
-last_updated: 2026-11-12
+last_updated: 2026-12-07
 ---
 
 # Kệ Sách (tên làm việc)
@@ -17,7 +17,7 @@ Thư viện và bộ đọc cá nhân cho truyện tranh và truyện chữ đ�
 
 > **Chỉ đọc theo mặc định.** Có một công tắc "Cho phép Kệ Sách ghi vào thư mục thư viện" ở Cài đặt (xem "Ghi vào Drive" bên dưới); khi tắt, không có dòng code nào ghi vào thư mục truyện.
 
-Thiết kế: `G:\My Drive\AureLysn\Legacy\00_Layout\doc-truyen-drive` (78 màn, README + kế hoạch). Cùng token và ngôn ngữ thiết kế với Trạm Dịch (vòng 10): `static/tokens.css` là bản chép của khối token trong `../03_Subsystems/Nexus/static/style.css` — **đổi một bên thì đổi cả hai**.
+Thiết kế: `<kho Drive>\Legacy\00_Layout\doc-truyen-drive` (78 màn, README + kế hoạch). Cùng token và ngôn ngữ thiết kế với Trạm Dịch (vòng 10): `static/tokens.css` là bản chép của khối token trong `../03_Subsystems/Nexus/static/style.css` — **đổi một bên thì đổi cả hai**.
 
 ## Chạy
 

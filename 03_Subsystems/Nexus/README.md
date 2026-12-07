@@ -8,7 +8,7 @@ aliases: ["Trạm Dịch", "Tram Dich", "Nexus README", "TranslateCenter", "tram
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/subsystem, p/personal]
-last_updated: 2026-11-13
+last_updated: 2026-12-07
 ---
 
 # Trạm Dịch
@@ -65,7 +65,7 @@ Mục **Mở từ vault** duyệt `05_Evasion/01_Oeuvre/Studio/Continue/` và `S
 - Sách lấy từ vault **phải xác nhận trước khi dịch bằng engine server**, theo luật fiction §6: không
   upload ra ngoài trừ khi Aurel yêu cầu. Engine `local` thì không cần hỏi.
 - Không cho lưu file xuất vào bên trong vault hay bản mirror của vault.
-- Gốc vault: khai trong Cài đặt, hoặc để trống để app tự tìm gốc `D:\AureLysn`.
+- Gốc vault: khai trong Cài đặt, hoặc để trống để app tự tìm gốc `<vault>`.
 
 ## Nhập .zip / .rar — nhiều truyện trong một file
 

@@ -14,7 +14,7 @@ authority: user
 confidence: 0.9
 always_load: true
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-10-12
+last_updated: 2026-12-07
 ---
 
 # Universe: Honkai: Star Rail (HSR) — mở toàn bộ, tra theo nhu cầu *(từ 03/10/2026)*
@@ -87,11 +87,11 @@ Chữ Trung kiểm qua: BWIKI trang 派系 và 星神 (đọc 25/09/2026), đo�
 
 > ⊕ **14/11/2026 — thoại có tên người nói:** fandom **tiếng Việt** đọc được bằng browser tích hợp. Trang nhiệm vụ khai phá chép thoại kèm tên người nói và mã file thoại *(vd 「Giờ Phút Hấp Hối Của Tôi」)*; mục lục ở trang 「Nhiệm Vụ Khai Phá」 *(Aurel gợi ý)*. Tìm nhanh bằng `vi/wiki/Special:Search?query=…&fulltext=1`. TextMap chỉ có chuỗi; muốn biết **ai nói** thì tra fandom VI. Chú giải 「Bên Lề」 trên wiki là diễn giải của người biên tập, không phải game text.
 >
-> ⊕ **14/11/2026 — đường dẫn đổi.** `D:\Game\Star Rail Games` **không còn**. Bản cài hiện tại *(HoYoPlay, bản **4.7.0** theo `config.ini`)*:
-> `D:\GameVault\HoYoPlay\games\Star Rail Games\StarRail_Data\Persistent\DesignData\Windows\` — có hai thư mục TextMap **`vi/`** *(~79 MB)* và **`en/`** *(~63 MB)*, mỗi thư mục một file `.bytes`; **không có `zh`**. Cách đọc như dưới. Tên file `.bytes` là mã băm, đổi theo bản cập nhật — liệt kê thư mục trước khi đọc.
+> ⊕ **14/11/2026 — đường dẫn đổi.** `<thư mục cài game cũ>\Star Rail Games` **không còn**. Bản cài hiện tại *(HoYoPlay, bản **4.7.0** theo `config.ini`)*:
+> `<thư mục cài HoYoPlay>\Star Rail Games\StarRail_Data\Persistent\DesignData\Windows\` — có hai thư mục TextMap **`vi/`** *(~79 MB)* và **`en/`** *(~63 MB)*, mỗi thư mục một file `.bytes`; **không có `zh`**. Cách đọc như dưới. Tên file `.bytes` là mã băm, đổi theo bản cập nhật — liệt kê thư mục trước khi đọc.
 >
 > ⊕ **03/10/2026 — văn bản game đọc được từ bản cài trên máy Aurel** *(Aurel gợi ý: "trong máy có HSR")*. Bản **4.6.0**,
-> thư mục `D:\Game\Star Rail Games`. TextMap **tiếng Việt chính thức** nằm ở
+> thư mục `<thư mục cài game cũ>\Star Rail Games`. TextMap **tiếng Việt chính thức** nằm ở
 > `StarRail_Data/Persistent/DesignData/Windows/vi/` — một file `.bytes` ~72 MB, chuỗi UTF-8 đọc thẳng được. Cách đọc: script **chỉ đọc**
 > trong scratchpad của phiên, tách chuỗi UTF-8 rồi lọc theo từ khoá; **không** dùng công cụ giải nén bên thứ ba, **không** ghi gì vào
 > thư mục game. Phần còn lại *(`.block` ~56 GB, `.pck`, `.usm`)* là gói mã hoá — không mở. Đây là **nguồn bậc 1** của thang ở trên;

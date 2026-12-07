@@ -15,7 +15,7 @@ authority: user
 confidence: 0.6
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-14
+last_updated: 2026-12-07
 ---
 
 # 📥 Tư liệu fandom KHR — thời kỳ xuyên việt · **chưa đọc được**
@@ -72,7 +72,7 @@ Mục tiêu là **rút ra cơ chế hỏng**, không phải dựng hồ sơ chê
 
 ## ⊕ Bổ sung 14/09/2026 — Aurel gửi **1 trong 5 bộ** của tác giả
 
-> *"tác giả có 5 bộ đây là 1 trong 5: `C:\Users\AureLyns\Downloads\Cương cát bi kịch tiến hóa
+> *"tác giả có 5 bộ đây là 1 trong 5: `~\Downloads\Cương cát bi kịch tiến hóa
 > lịch sử.epub`"*
 
 ### 📦 Hai tệp có trong `Downloads/`
