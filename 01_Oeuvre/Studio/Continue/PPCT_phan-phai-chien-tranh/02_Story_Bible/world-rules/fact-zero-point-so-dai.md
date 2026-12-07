@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "bao_cu_da_lo"
+object: "Zero Point Breakthrough so dai"
 aliases: ["Zero Point So dai", "零地点突破·初代版", "bao cu da lo cua Tsuna", "dong bang Gate of Babylon", "dong bang Vuong Bao Kho"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[zero-point-dong-bang-gate]]", "[[hook-bao-cu-that-cua-tsuna]]", "[[Zero-Point-Breakthrough]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Bảo cụ đã lộ: 「零地点突破·初代版」

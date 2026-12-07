@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "dang_anh_linh"
+object: "tre hon luc chet"
 aliases: ["Tsuna hien than tre", "ngoai hinh Anh linh Tsuna", "比英灵纲吉更显年长", "Anh linh o dang dinh cao", "Tsuna chet som"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/01_Project-canon/notes/phan-biet-cung-ten|phan-biet-cung-ten]]", "[[gilgamesh]]", "[[Servant-Appearance]]", "[[20260913-doi-chieu-canon]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Hình dáng Anh linh của Tsuna trẻ hơn lúc cậu chết

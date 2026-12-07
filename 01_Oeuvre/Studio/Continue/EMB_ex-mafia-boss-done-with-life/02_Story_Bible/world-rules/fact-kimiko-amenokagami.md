@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "kimiko"
+predicate: "danh_hieu"
+object: "Amenokagami no Shinkyo"
 aliases: ["fact Amenokagami no Shinkyo", "天の鏡の神鏡", "danh hieu Kimiko", "guong thay tuong lai", "tien tri", "Kimiko thang thien", "Ame-no-Kagami", "guong Yata", "Ise Jingu", "Mie"]
 related: ["[[kimiko]]", "[[author-notes]]", "[[kimiko-thay-truoc-tuong-lai]]", "[[fact-kimiko-arcobaleno]]", "[[fact-sanctuary]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/locations/namimori|namimori]]", "[[nha-hibari]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, lore]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Danh hiệu của Kimiko — **Amenokagami no Shinkyo**

@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 6
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill]
 aliases: ["chuong 6 CLS", "chương 6 CLS", "ch6 arc 1 CLS", "ch06 CLS zh", "第六章 报名", "ban thu tieng Trung ch06 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第六章　报名

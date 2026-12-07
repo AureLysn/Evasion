@@ -7,14 +7,14 @@ project: PPCT
 branch: aurel-main
 chapter: 40
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.tsuna]
 language: zh
 aliases: ["chuong 40 PPCT", "ban nhap tieng Trung ch40", "gia ban nhap", "反派战争40 viet tiep"]
 related: []
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争40

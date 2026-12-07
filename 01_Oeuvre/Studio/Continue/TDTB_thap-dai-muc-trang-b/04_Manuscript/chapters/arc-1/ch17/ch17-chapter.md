@@ -7,7 +7,7 @@ project: TDTB
 branch: aurel-main
 chapter: 17
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.TDTB.loc-da-tuyet-tdtb, character.TDTB.sawada-tsunayoshi-tdtb, character.TDTB.gokudera-hayato-tdtb]
 language: zh
 title: "装B的第十七天"
@@ -15,7 +15,7 @@ aliases: ["chuong 17 TDTB", "ban viet lai ch17 TDTB", "装B的第十七天", "he
 related: [ "[[05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/04_Manuscript/chapters/arc-1/ch16/ch16-chapter|ch16-chapter]]"]
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 ※本章为同人续写，非原作者乐博所写。

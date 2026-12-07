@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 chapter: 2
 canon_layer: planned
-status: draft
+status: archived
 day: 2
 pov:
   - character.TRIAD.dazai
@@ -37,7 +37,7 @@ tags:
   - p/personal
 legacy_tags:
   - k/chapter
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 > **Bản nháp số 2 — chỉnh sửa 23/9/2026 

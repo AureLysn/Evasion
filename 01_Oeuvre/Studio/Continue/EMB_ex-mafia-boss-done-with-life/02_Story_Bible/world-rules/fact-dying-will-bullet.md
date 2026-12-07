@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "dying-will-bullet"
+predicate: "ban_chat"
+object: "khoi dong cuong buc"
 aliases: ["Dying Will Bullet", "vien dan y chi", "force start", "khoi dong cuong buc", "vi sao Italy manh", "the gioi dang duoi kip", "quan he voi Flame", "Flame tech"]
 related: ["[[author-notes]]", "[[rule-hono-va-hi]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[nha-hibari]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/locations/namimori|namimori]]", "[[dot5-canon-vs-fanon]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, worldbuilding, load-bearing]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Dying Will Bullet là **khởi động cưỡng bức** — và đó là điểm yếu của mafia

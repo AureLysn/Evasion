@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "dong-sawada-thu-hai"
+predicate: "sinh_ra"
+object: "nguoi co Sky Flame Potential, luon giau kin"
 aliases: ["dong Sawada thu hai", "fact second Sawada", "fact Sawada Ieyasu family", "fact dong Giotto", "fact Sawada ben noi", "fact Ietsuna", "Ottavo", "Sky Flame Potential", "giau Flame", "hidden Sky"]
 related: ["[[sawada-ieyasu]]", "[[sawada-tu-te]]", "[[ietsuna]]", "[[ieyasu]]", "[[iemitsu]]", "[[ao3-comments]]", "[[fact-sanctuary]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Dòng Sawada thứ hai — liên tục có Sky, và cố tình giấu

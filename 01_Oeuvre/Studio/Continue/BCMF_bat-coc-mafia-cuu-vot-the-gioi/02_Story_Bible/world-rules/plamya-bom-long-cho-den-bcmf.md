@@ -6,6 +6,9 @@ lane: personal
 project: BCMF
 canon_layer: fic_explicit
 status: active
+subject: "bom-long-plamya"
+predicate: "tinh_trang"
+object: "mot phan lot ra cho den"
 universe: CONAN
 aliases: ["Plamya bom long", "Halloween Shibuya", "cho den bom", "chat no xu ly ban"]
 related: ["[[bom-tren-tau-bcmf]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/CONAN/Timeline/Bride-of-Halloween|Bride of Halloween (canon)]]"]
@@ -16,7 +19,7 @@ authority: original_author
 confidence: 0.95
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-28
+last_updated: 2026-12-07
 ---
 
 # Chất bom lỏng của Plamya lọt ra chợ đen

@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "kimiko"
+predicate: "tung_la"
+object: "Sky Arcobaleno, hai muoi nam"
 aliases: ["Kimiko Arcobaleno", "Sky Arcobaleno", "hai muoi nam", "twenty years", "Sky pacifier", "loi hua Kawahira", "Mirella", "Mirabella", "Marella", "Giglio Nero", "arcobaleno thieu nien"]
 related: ["[[kimiko]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/kawahira|kawahira]]", "[[nha-hibari]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[indra]]", "[[kyouya]]", "[[fact-fon-huyet-thong]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, lore]
-last_updated: 2026-08-16
+last_updated: 2026-12-07
 ---
 
 # Kimiko từng là **Sky Arcobaleno** — hai mươi năm

@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 8
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill]
 aliases: ["chuong 8 CLS", "chương 8 CLS", "ch8 arc 1 CLS", "ch08 CLS zh", "第八章 他从哪儿来", "ban thu tieng Trung ch08 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第八章　他从哪儿来

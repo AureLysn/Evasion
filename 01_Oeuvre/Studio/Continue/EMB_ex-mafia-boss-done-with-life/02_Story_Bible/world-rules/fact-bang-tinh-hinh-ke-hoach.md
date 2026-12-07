@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "dong_co_sua_bat_hanh"
+object: "ho la phan chieu cua nhung nguoi cau yeu"
 aliases: ["bang tinh hinh ke hoach", "ke hoach da xong", "Tsuna kiem ke", "doan uong tra", "nhung nguoi da duoc cuu", "phan chieu cua ho", "reflections of them", "vi sao khong chon lai Guardian", "danh sach da sua", "P2-Ch1 doan cuoi"]
 related: ["[[fact-567-ke-hoach]]", "[[gia-thuyet-aurel]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[nagi]]", "[[tomoko]]", "[[xoa-so-estraneo]]", "[[hook-dua-tre-saint-exavier]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/06_Alternate_Versions/branches/aurel-main|aurel-main]]", "[[indra]]", "[[kyouya]]", "[[fact-guardian-hien-co]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, load-bearing, thesis-evidence, gap-dot8b]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Bảng tình hình kế hoạch — **đoạn quan trọng nhất fic, và vault đã bỏ sót nó**

@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "dazai"
+predicate: "dat_nguyen_vong"
+object: "ngay khi trieu hoi"
 aliases: ["nguyen vong Dazai", "Dazai dat nguyen vong khi trieu hoi", "刚开始就完成愿望的御主", "Master duy nhat dat nguyen vong ngay tu dau"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[mori]]", "[[dazai-mang-ky-uc-kiep-truoc]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Dazai là Master duy nhất đạt nguyện vọng ngay khi vừa triệu hồi

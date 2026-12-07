@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "so_ke_hoach_con_lai"
+object: "567"
 aliases: ["567", "568 ke hoach", "five hundred and sixty seven", "ke hoach cua Tsuna", "cover all his bases", "truoc khi Vongola can thiep", "xuong song 12 nam"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[fact-toan-canh-tuong-lai]]", "[[hook-tsunashige-va-reborn]]", "[[rhythm]]", "[[character-arcs]]", "[[iemitsu]]"]
 source:
@@ -17,7 +20,7 @@ always_load: true
 load_for: [planner]
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, structure, load-bearing]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # **568 kế hoạch** — xương sống của mười hai năm

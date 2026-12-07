@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
+subject: "cloud"
+predicate: "ben_bi_cach_ly"
+object: "xa hoi chung quanh, khong phai Cloud"
 decided_at: 2026-09-20
 decided_by: user
 aliases: ["Cloud la gi", "cach ly xa hoi nguoc", "hai canh tay", "khoang cach Cloud", "di bang Cloud", "Cloud khong phai tang hinh", "Getsufuji la gi", "vi sao khong ai lai gan Cloud"]
@@ -19,7 +22,7 @@ always_load: true
 load_for: [writer, reviewer]
 tags: [d/fanfic, k/note, p/personal]
 legacy_tags: [load-bearing, flame]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Cloud — **bên bị cách ly là xã hội, không phải Cloud**

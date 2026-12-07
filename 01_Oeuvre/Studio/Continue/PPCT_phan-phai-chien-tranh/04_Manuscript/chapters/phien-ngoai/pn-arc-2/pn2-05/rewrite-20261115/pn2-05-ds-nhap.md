@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn2-05"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.dazai]
 language: zh
 aliases: ["pn2-05 ban DeepSeek nhap", "phiên ngoại Yokohama song song DeepSeek", "反派战争 番外九 平行的横滨 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·九 平行的横滨

@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn3-06"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.tsuna]
 language: zh
 aliases: ["pn3-06 ban DeepSeek nhap", "phiên ngoại hai Tsuna DeepSeek", "反派战争 番外十九 两个纲吉 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·十九 两个纲吉

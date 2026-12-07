@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn3-11"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.reborn, character.PPCT.mukuro, character.PPCT.xanxus, character.PPCT.akutagawa, character.PPCT.byakuran, character.PPCT.oda]
 language: zh
 aliases: ["pn3-11 ban DeepSeek nhap", "phiên ngoại người viết ở quán DeepSeek", "反派战争 番外二十四 店里的写作者 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·二十四 店里的写作者

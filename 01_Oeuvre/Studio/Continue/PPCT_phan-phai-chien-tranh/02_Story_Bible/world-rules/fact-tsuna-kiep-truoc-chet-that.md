@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "tsuna"
+predicate: "kiep_truoc_chet"
+object: "that, Byakuran giet"
 aliases: ["Tsuna chet that", "khong phai gia chet", "真的死了", "Tsuna khong phai the gioi chinh"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/01_Project-canon/notes/phan-biet-cung-ten|phan-biet-cung-ten]]", "[[tsuna-bi-byakuran-giet]]", "[[hook-nhan-mare-trong-tay-tsuna]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Tsuna của truyện chết thật, không phải giả chết như thế giới chính

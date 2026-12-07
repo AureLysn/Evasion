@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 chapter: 2
 canon_layer: planned
-status: draft
+status: archived
 day: 2
 pov: ["character.TRIAD.dazai", "character.TRIAD.gojo", "character.TRIAD.phap-y", "character.TRIAD.thien-su"]
 word_count_target: "2000-3500"
@@ -20,7 +20,7 @@ confidence: 0.5
 always_load: false
 tags: [d/fanfic, p/personal]
 legacy_tags: [k/chapter]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 > **Bản nháp AI, chưa qua tay Aurel.** `authority: ai` — đây là bản đề xuất, không phải canon.
