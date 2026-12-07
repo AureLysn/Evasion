@@ -7,7 +7,6 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: locked
-decided: 2026-10-01
 decided_by: user
 decided_at: 2026-10-01
 aliases: ["chinh ta ten nhan vat", "Kyouya hay Kyoya", "Shouichi hay Shoichi", "chinh ta fandom", "ten rieng viet the nao"]

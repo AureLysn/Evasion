@@ -7,7 +7,7 @@ project: EMB
 branch: aurel-main
 canon_layer: planned
 status: resolved
-resolved_by: decision.EMB.emb-chot-goc-khung-moi
+resolved_by: "[[emb-chot-goc-khung-moi]]"
 decision_owner: user
 aliases: ["xuong song Brat con dung khong", "hoc lam tre con", "thang do bon muc Brat", "Brat ket bang gi"]
 related: ["[[emb-chot-xuong-song-brat]]", "[[truc-chinh]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]"]

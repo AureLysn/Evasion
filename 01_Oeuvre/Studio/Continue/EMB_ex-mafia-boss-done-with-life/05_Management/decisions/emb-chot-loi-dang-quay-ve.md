@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-19
 decided_by: user
 decided_at: 2026-09-19
 aliases: ["loi dang quay ve", "loi khong con hoan toan tren cay", "Natsu giup loi", "dong bo loi voi Tsuna", "bond con chay khi xa Namimori", "cai co tac dung khong phai cai ong", "Natsu la mot phan lua cua Tsuna"]

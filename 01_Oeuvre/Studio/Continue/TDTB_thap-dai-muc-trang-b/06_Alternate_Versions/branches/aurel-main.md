@@ -7,7 +7,9 @@ project: TDTB
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-inherits: ["Studio/Continue/TDTB_thap-dai-muc-trang-b — toan bo fact fic_explicit (乐博 ch1-15) va author_confirmed (文案 JJWXC)"]
+inherits:
+  from_project: TDTB
+  up_to_chapter: "ch15"
 preserve: ["Tsuna la Omega gia Beta nho thuoc cuong hieu cua cua hang he thong, hieu luc 3-4 thang", "he thong nhiem vu cua Tsuna va the gioi nhiem vu ton tai that", "Jack Sue Loc Da Tuyet nam Omega co he thong 0038", "the le show 令人心动的你", "moi loi hua trong 文案", "Tsuna nay la Juudaime kiep truoc, nguoi mang ky uc coi nhu trong sinh", "co che hao quang be cong nhan thuc", "hai he thong khac nghiep vu khong biet nhau", "Tsuna co Lua, Lua la bi mat the gioi ngam", "all27 than tinh, chua co CP chinh", "viet thanh pham tieng Trung theo style/"]
 allowed_expansion: ["dua dan moi nhan vat trong tag len san khau (69, 18, R va Arcobaleno)", "the gioi nhiem vu moi trong menu (Hokage, Tho san) va nhiem vu moi", "dong ban dong doi cua Tsuna den tu cac fandom khac (the gioi nhiem vu), khong ai tu the gioi KHR", "manh ky uc kiep truoc qua POV nguoi mang ky uc, o muc phac thao da duyet"]
 forbid: ["hao quang cua Jack Sue thang mot nguoi mang ky uc", "Tsuna biet ve kiep truoc (nho lai hoac duoc ke) - Aurel 28/09: khong bao gio", "hai he thong doi dau hoac biet nhau", "0038 biet dieu khong ai ghi lai (Lua, he thong cua Tsuna, ky uc kiep truoc)", "Tsuna san Sue hoac chu dong tra thu Jack Sue", "nhan vat yeu thich Tsuna ma trang khong cho ly do", "nguoi mang ky uc chiem cho trong long Tsuna de dang", "day canh than mat thanh CP chinh hoac dong thuan mo", "dung chi tiet phac thao kiep truoc nhu su that khi chua chot", "nguoi thuong biet ve Lua", "dua ca dan nhan vat moi len cung mot luc", "chi tiet buoc truyen vao mot mua (thang, le theo mua, thoi tiet mua, ky nghi theo mua)", "chuong viet bang tieng Viet", "dong doi cua Tsuna la nguoi the gioi KHR", "viet Iemitsu trai voi gia thuyet cua Aurel (Database/Fandom/KHR gia-thuyet-khr-cua-aurel)", "dung chuong ch16-18 lam su that (reset 21/11/2026)"]
@@ -21,7 +23,7 @@ confidence: 0.8
 always_load: true
 load_for: [writer, planner]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh — `aurel-main` (TDTB)
@@ -86,3 +88,9 @@ tiếng Trung, và bản Trung là thành phẩm ([[qd-viet-tieng-trung-tdtb]]).
 | Chương viết bằng tiếng Việt | [[qd-viet-tieng-trung-tdtb]] |
 | Đồng đội của Tsuna là người thế giới KHR | [[qd-dong-doi-tu-fandom-khac-tdtb]] |
 | Viết Iemitsu **trái** với giả thuyết của Aurel (yêu con qua hệ giá trị "vai trò hơn cảm xúc") | [[qd-cha-la-iemitsu-tdtb]] · [[gia-thuyet-khr-cua-aurel]] |
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- Studio/Continue/TDTB_thap-dai-muc-trang-b — toan bo fact fic_explicit (乐博 ch1-15) va author_confirmed (文案 JJWXC)

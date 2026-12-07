@@ -13,7 +13,7 @@ source:
   ref: "Story_Continue/Studio/Continue/EMB_ex-mafia-boss-done-with-life/style/_MOC.md tieu de; style/signature.md truong source.ref; style/targets.md doi chieu DANY-KOHAKU.md; _OEUVRE-MOC.md muc 'Dang cho migrate'"
 authority: user
 confidence: 1.0
-decided: 2026-08-19
+decided_at: 2026-08-19
 always_load: false
 tags: [d/fanfic, k/rule, p/personal]
 last_updated: 2026-09-09

@@ -50,4 +50,4 @@ Một mục Notion được **xác nhận đúng**: [[Flame-Purity]] — "cần 
 
 Storm / Rain / Sun / Lightning / Cloud / Mist chưa có note riêng. Sun đã có characteristic (Activation) ghi trong [[Dying-Will-Flame]]; năm cái còn lại chưa có nguồn.
 
-Template dùng cho thư mục này: `01_Origine/04_Tools/Templates/writing/Rule-Note.md`
+Template dùng cho thư mục này: `01_Origine/04_Tools/Templates/writing/Canon-Note.md`

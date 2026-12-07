@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-22
 decided_by: user
 decided_at: 2026-09-22
 aliases: ["danh xung chuc va nguyen to", "chuc thi he AU nguyen to thi he canon", "Mist hay Gen'ei", "Gen'ei hay Mist", "he canon cho nguyen to", "doi thuat ngu Flame", "luat tu vung 22/09", "Kohaku hay Sky"]

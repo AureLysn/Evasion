@@ -7,7 +7,6 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: locked
-decided: 2026-10-01
 decided_by: user
 decided_at: 2026-10-01
 aliases: ["bon chot goc khung moi", "mau hinh long dan tu Brat", "khong tinh minh vao ke hoach toi arc nao", "rut ngoai le forbid 7", "giu thang do bon muc"]

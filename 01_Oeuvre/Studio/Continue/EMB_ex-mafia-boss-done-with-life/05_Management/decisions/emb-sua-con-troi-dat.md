@@ -7,7 +7,6 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: locked
-decided: 2026-09-17
 decided_by: user
 decided_at: 2026-09-17
 aliases: ["sua con troi dat", "con troi dat da dut", "sua khung nam arc", "mau thuan floating episodes", "bang cuoi nam 6 sai", "precedence fact-loi-flame"]

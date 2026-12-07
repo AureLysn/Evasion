@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: dinh-danh-vat-pham-tren-nguoi-tsuna
+resolved_by: "[[dinh-danh-vat-pham-tren-nguoi-tsuna]]"
 decision_owner: user
 aliases: ["vat pham tren nguoi Tsuna la gi", "nhan do la gi", "nhan deo o co", "nhan xanh co phai nhan Vongola", "num vu cam co phai bau troi", "ba vat pham bau troi co du khong"]
 related: ["[[fact-vat-pham-tren-nguoi-tsuna]]", "[[hook-vi-sao-tsuna-khong-phai-nguoi]]", "[[Vongola-Ring]]", "[[Tri-ni-sette]]"]

@@ -8,7 +8,6 @@ branch: aurel-main
 canon_layer: branch_locked
 status: locked
 resolves: []
-decided: 2026-09-17
 decided_by: user
 decided_at: 2026-09-17
 aliases: ["chot me Takeshi", "ai quyet vu Yamamoto", "decision Yamamoto Sachiko", "ten me Takeshi", "khong dung Tsuyoshi", "canh 2.2 Brat chot"]

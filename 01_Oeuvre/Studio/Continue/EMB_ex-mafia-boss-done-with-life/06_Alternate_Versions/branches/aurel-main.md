@@ -7,7 +7,9 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-inherits: ["Studio/Continue/EMB_ex-mafia-boss-done-with-life — toan bo fact fic_explicit va author_confirmed"]
+inherits:
+  from_project: EMB
+  up_to_chapter: "p2-ch2"
 preserve: ["dich den nam 18 tuoi", "loi tien tri = Vongola Decimo", "hai dong Sawada va luat dat ten rieng", "he danh xung Flame", "loi Tsuna nam trong cay sakaki", "hai loi hua cua Kimiko", "Namimori la Sanctuary", "Indra la Guardian dau tien"]
 allowed_expansion: ["noi dung 567 ke hoach", "nhan vat moi dong tu te theo luat chu so", "yokai hoac than linh o sessha", "pha he dong Sawada Ieyasu", "Xanxus Vindice Arcobaleno Fon Shouichi theo tag AO3", "Sukunabikona qua cua Reborn", "co the lich an tu chu thich thuc vat"]
 forbid: ["Tsuna tro thanh Vongola Decimo", "viet Tsuna nhu nguoi tot bung", "dat Tsuna vao danh sach nguoi duoc cuu", "Iemitsu co arc chuoc toi", "chon lai bo Guardian canon tru Kyouya", "viet Kawahira theo canon KHR", "em dash", "dung canh cho mot qua trinh thay doi dai hoac ben trong mot hanh dong lon", "phong an Flame viet nhu bao ve vung ve", "nghi le dan gian chi de trang tri"]
@@ -16,7 +18,7 @@ related: ["[[bon-lan-can]]", "[[truc-chinh]]", "[[EMB]]", "[[fact-toan-canh-tuon
 always_load: true
 load_for: [writer, planner]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-20
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh — `aurel-main`
@@ -117,3 +119,9 @@ Một câu cho **arc**:
 Nhánh này kế thừa **toàn bộ** fact `fic_explicit` và `author_confirmed` của `Studio/Continue/EMB_ex-mafia-boss-done-with-life`. Khi một fact mới từ tác giả gốc mâu thuẫn với thứ đã viết trong nhánh, **fact thắng** — và chương liên quan phải được truy lại chứ không phải giữ nguyên.
 
 Đây là bài học đã trả giá bằng bốn chương bị xoá.
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- Studio/Continue/EMB_ex-mafia-boss-done-with-life — toan bo fact fic_explicit va author_confirmed

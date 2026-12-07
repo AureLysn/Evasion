@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-19
 decided_by: user
 decided_at: 2026-09-19
 aliases: ["Tsunayoshi khong phai Decimo", "cau be hien lanh luong thien cung dau vung ve", "kham pha lai ban than", "Tsuna va Natsu giong nhau", "ho co nhau va hieu nhau", "khong phai cai gia"]

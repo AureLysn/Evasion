@@ -7,7 +7,7 @@ project: EMB
 branch: aurel-main
 canon_layer: project_locked
 status: active
-decided: 2026-09-16
+decided_at: 2026-09-16
 decided_by: user
 aliases: ["chot sau P2 Ch2", "quyet dinh 16/09", "Kawahira phu Hoshikuzu Oi", "hai tuong cao la linh hon cao", "yeu cau thu hai cua Kimiko", "Tsuna la hau due Kimiko qua Nana"]
 related: [ "[[20260916-p2-ch2]]", "[[ai-o-sessha]]", "[[ke-cuop-co-dau]]", "[[q-thu-tu-p2]]", "[[fact-dem-den-tam]]", "[[kimiko-nhan-pacifier]]", "[[fact-kimiko-arcobaleno]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/locations/namimori|namimori]]", "[[nghi-le-hop-nhat-loi]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/kawahira|kawahira]]", "[[kojiro]]", "[[nana]]"]
