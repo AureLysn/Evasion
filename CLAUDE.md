@@ -8,7 +8,7 @@ aliases: ["Evasion CLAUDE", "evasion contract pointer"]
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/note, p/personal]
-last_updated: 2026-11-29
+last_updated: 2026-12-07
 ---
 
 # AureLysn — Evasion: read this first

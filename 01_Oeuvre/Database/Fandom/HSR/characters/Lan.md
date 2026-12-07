@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.7
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-03
+last_updated: 2026-12-07
 ---
 
 # Lan — Aeon Săn bắn (巡猎 / The Hunt)

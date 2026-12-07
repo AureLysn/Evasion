@@ -14,7 +14,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-05
+last_updated: 2026-12-07
 ---
 
 # Bảng tên tiếng Trung — ch10 arc 3 *(第十章 和弦)*

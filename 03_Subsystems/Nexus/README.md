@@ -8,7 +8,7 @@ aliases: ["Trạm Dịch", "Tram Dich", "Nexus README", "TranslateCenter", "tram
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/subsystem, p/personal]
-last_updated: 2026-11-13
+last_updated: 2026-12-07
 ---
 
 # Trạm Dịch

@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.75
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-11
+last_updated: 2026-12-07
 ---
 
 # Rappa — Cảnh Binh Thiên Hà, "Nhẫn Hiệp"
