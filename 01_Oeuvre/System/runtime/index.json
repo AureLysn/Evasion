@@ -2849,7 +2849,7 @@
    "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/02_Story_Bible/world-rules/fact-he-thong-hac-nguyet-quang-hnqt.md"
   ]
  },
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "count": 1662,
  "missing_aliases": [],
  "notes": [
@@ -24883,7 +24883,7 @@
     "nhanh chinh bcmf"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/BCMF_bat-coc-mafia-cuu-vot-the-gioi/06_Alternate_Versions/branches/aurel-main-bcmf.md",
    "project": "BCMF",
    "scope": "branch",
@@ -24895,7 +24895,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 267
+   "words": 304
   },
   {
    "aliases": [
@@ -25517,7 +25517,7 @@
     "tuyen con mo emb"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/00_Overview/drop-point.md",
    "project": "EMB",
    "scope": "project",
@@ -25529,7 +25529,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 2960
+   "words": 2323
   },
   {
    "aliases": [
@@ -25591,7 +25591,7 @@
     "whymustwedolife"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-20",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/00_Overview/EMB.md",
    "project": "EMB",
    "scope": "project",
@@ -25603,7 +25603,7 @@
     "p/personal"
    ],
    "type": "project",
-   "words": 1004
+   "words": 1713
   },
   {
    "aliases": [
@@ -34685,7 +34685,7 @@
     "rang buoc nhanh"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-20",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/06_Alternate_Versions/branches/aurel-main.md",
    "project": "EMB",
    "scope": "branch",
@@ -34697,7 +34697,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 1276
+   "words": 1320
   },
   {
    "aliases": [
@@ -34723,7 +34723,7 @@
     "tuyen con mo hnqt"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-09",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/00_Overview/drop-point.md",
    "project": "HNQT",
    "scope": "project",
@@ -34731,7 +34731,7 @@
    "strength": "",
    "tags": [],
    "type": "info",
-   "words": 1533
+   "words": 788
   },
   {
    "aliases": [
@@ -34784,7 +34784,7 @@
     "论坛黑月光纲吉君"
    ],
    "lane": "personal",
-   "last_updated": "2026-10-14",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/00_Overview/HNQT.md",
    "project": "HNQT",
    "scope": "project",
@@ -34796,7 +34796,7 @@
     "p/personal"
    ],
    "type": "project",
-   "words": 305
+   "words": 1122
   },
   {
    "aliases": [
@@ -41614,7 +41614,7 @@
     "hop dong nhanh hnqt"
    ],
    "lane": "personal",
-   "last_updated": "2026-10-13",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna/06_Alternate_Versions/branches/aurel-main.md",
    "project": "HNQT",
    "scope": "branch",
@@ -41626,7 +41626,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 48
+   "words": 90
   },
   {
    "aliases": [
@@ -41746,7 +41746,7 @@
     "tuyen con mo ppct"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/00_Overview/drop-point.md",
    "project": "PPCT",
    "scope": "project",
@@ -41758,7 +41758,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 2474
+   "words": 1770
   },
   {
    "aliases": [
@@ -41809,7 +41809,7 @@
     "project ppct"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/00_Overview/PPCT.md",
    "project": "PPCT",
    "scope": "project",
@@ -41821,7 +41821,7 @@
     "p/personal"
    ],
    "type": "project",
-   "words": 511
+   "words": 1287
   },
   {
    "aliases": [
@@ -51171,7 +51171,7 @@
     "nhanh chinh ppct"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/06_Alternate_Versions/branches/aurel-main.md",
    "project": "PPCT",
    "scope": "branch",
@@ -51183,7 +51183,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 249
+   "words": 286
   },
   {
    "aliases": [
@@ -51302,7 +51302,7 @@
     "tuyen con mo tdtb"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-09",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/00_Overview/drop-point.md",
    "project": "TDTB",
    "scope": "project",
@@ -51310,7 +51310,7 @@
    "strength": "",
    "tags": [],
    "type": "info",
-   "words": 1884
+   "words": 1209
   },
   {
    "aliases": [
@@ -51373,7 +51373,7 @@
     "十代目每天都在装b"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/00_Overview/TDTB.md",
    "project": "TDTB",
    "scope": "project",
@@ -51385,7 +51385,7 @@
     "p/personal"
    ],
    "type": "project",
-   "words": 1007
+   "words": 1754
   },
   {
    "aliases": [
@@ -60377,7 +60377,7 @@
     "rang buoc nhanh tdtb"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/06_Alternate_Versions/branches/aurel-main.md",
    "project": "TDTB",
    "scope": "branch",
@@ -60389,7 +60389,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 824
+   "words": 872
   },
   {
    "aliases": [
@@ -62073,7 +62073,7 @@
     "rang buoc nhanh untch"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/UNTCH_untouchable/06_Alternate_Versions/branches/aurel-main.md",
    "project": "UNTCH",
    "scope": "branch",
@@ -62085,7 +62085,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 1452
+   "words": 1501
   },
   {
    "aliases": [
@@ -62112,7 +62112,7 @@
     "watch frame untch"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-07",
    "path": "05_Evasion/01_Oeuvre/Studio/Continue/UNTCH_untouchable/06_Alternate_Versions/branches/aurel-watch.md",
    "project": "UNTCH",
    "scope": "branch",
@@ -62124,7 +62124,7 @@
     "p/personal"
    ],
    "type": "branch",
-   "words": 1738
+   "words": 1842
   },
   {
    "aliases": [

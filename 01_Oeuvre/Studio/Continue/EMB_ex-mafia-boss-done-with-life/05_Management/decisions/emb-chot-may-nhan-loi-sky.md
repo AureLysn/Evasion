@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-19
 decided_by: user
 decided_at: 2026-09-19
 aliases: ["May nhan len Sky", "Cloud nhan loi", "vi sao Cloud khong phat trien", "phong an va ngon lua may", "di bang May la khong boc lo", "Tsuna dung ca Sky lan Cloud"]

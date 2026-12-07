@@ -7,7 +7,9 @@ project: PPCT
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-inherits: [original-fic]
+inherits:
+  from_project: PPCT
+  up_to_chapter: "ch15"
 preserve: [characterization, giong-van-tac-gia, phan-biet-cung-ten, thu-tu-su-kien-ch1-15]
 allowed_expansion: [new_arc, new_chapter, phien-ngoai, tra-phuc-but-tac-gia-da-neu]
 forbid: [overwrite_original_chapters, contradict_fic_explicit, contradict_author_confirmed, dung-de-xuat-ban-thu-nghiem-cu-nhu-su-that, dung-chuong-ch16-42-nhu-su-that]
@@ -20,7 +22,7 @@ authority: user
 confidence: 1.0
 always_load: true
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh: aurel-main
@@ -53,3 +55,9 @@ Nhánh chính: viết tiếp 《反派战争》 từ điểm dừng ch15, trung 
 ## Chỗ cần Aurel xem kỹ
 
 - **Lệch canon Fate/Zero**: hợp đồng này **không cấm** lệch canon. Theo precedence, `fic_explicit` thắng `official_canon`; tác giả đã lệch nhiều lần (Lancer được giữ sống, thứ tự Vương Yến). Nếu muốn bám canon ở chỗ văn bản im lặng, thêm vào `preserve`.
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- original-fic

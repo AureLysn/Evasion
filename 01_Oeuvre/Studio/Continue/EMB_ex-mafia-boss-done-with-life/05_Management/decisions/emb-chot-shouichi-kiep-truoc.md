@@ -7,7 +7,6 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: locked
-decided: 2026-09-17
 decided_by: user
 decided_at: 2026-09-17
 aliases: ["Shouichi kiep truoc", "vi sao Tsuna nhan loi", "bon giay im lang", "Tsuna boc dong", "xung ho Tsuna Shouichi", "ho co hau to roi goi ten"]

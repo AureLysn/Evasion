@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: viet-tieng-trung-roi-convert
+resolved_by: "[[viet-tieng-trung-roi-convert]]"
 decision_owner: user
 aliases: ["ngon ngu ban viet tiep PPCT", "viet tieng Trung hay tieng Viet", "xung ho convert PPCT", "ta nguoi han nang", "he so quy doi chu Han sang tieng Viet", "giu ten 太宰 纲吉 trong thoai"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/style/targets|targets]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/style/hard-rules|hard-rules]]", "[[thoai-la-cau-trong-ngoac-kep]]", "[[lam-lai-tu-nguon]]"]

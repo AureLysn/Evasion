@@ -6,7 +6,7 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-20
+decided_at: 2026-09-20
 decided_by: user
 aliases: ["tap quan doi voi tung he lua", "Namimori doi pho voi Flame the nao", "cai xo o Taki", "doc mot Cloud nhu doc thoi tiet", "truyen thong ngon lua Namimori", "vi sao thi tran khong so"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/locations/namimori|namimori]]", "[[fact-sanctuary]]", "[[rule-danh-xung-flame]]", "[[emb-chot-nguyen-to-di-san]]", "[[kyouya]]", "[[indra]]", "[[musashi]]", "[[genichi]]"]

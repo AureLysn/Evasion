@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: quyet-dinh-06-09
+resolved_by: "[[quyet-dinh-06-09]]"
 aliases: ["nguoi dan duong vs nguoi nhay doi", "trung nguyen ly 6", "chon mot trong hai tuyen tin"]
 related: ["[[nguoi-nhay-doi]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]"]
 source:

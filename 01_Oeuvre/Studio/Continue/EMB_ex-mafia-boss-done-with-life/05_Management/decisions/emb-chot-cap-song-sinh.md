@@ -7,7 +7,6 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: locked
-decided: 2026-09-21
 decided_by: user
 decided_at: 2026-09-21
 aliases: ["chot cap song sinh", "hai OC Lightning", "nha Kamo Kotokui", "Yasuyuki Noriyuki", "yamauba nuoi dua bi bo", "nha doan sai", "mot cai ten khong the chua hai su that"]

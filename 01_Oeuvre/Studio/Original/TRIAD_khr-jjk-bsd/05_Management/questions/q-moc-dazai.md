@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: quyet-dinh-06-09
+resolved_by: "[[quyet-dinh-06-09]]"
 aliases: ["Dazai 18 tuoi", "moc Port Mafia Dazai", "truoc hay sau Oda"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]"]
 source:

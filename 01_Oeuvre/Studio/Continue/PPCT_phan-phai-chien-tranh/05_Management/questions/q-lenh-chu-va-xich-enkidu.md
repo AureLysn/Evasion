@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: lenh-chu-khong-thang-xich-enkidu
+resolved_by: "[[lenh-chu-khong-thang-xich-enkidu]]"
 decision_owner: user
 aliases: ["lenh chu va xich Enkidu", "lenh chu keo Tsuna khoi xich", "Enkidu chan lenh chu dich chuyen", "天之锁 令咒", "Dazai goi Tsuna ve bang lenh chu"]
 related: ["[[Gate-of-Babylon]]", "[[Command-Spells]]", "[[Gilgamesh-Archer]]", "[[gilgamesh]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/03_Development/structure/tropes|tropes]]", "[[lenh-chu-khong-thang-xich-enkidu]]"]

@@ -7,7 +7,9 @@ project: UNTCH
 branch: aurel-watch
 canon_layer: branch_locked
 status: active
-inherits: ["Studio/Continue/UNTCH_untouchable/01_Project-canon — toan bo fact fic_explicit va author_confirmed", "Studio/Continue/UNTCH_untouchable/01_Project-canon/notes/de-len-canon-bnha.md — bang doi chieu canon BNHA UNTCH", "Database/Fandom/KHR/rules — 8 note", "Database/Fandom/BNHA/ — 14 ho so characters + rules + organizations", "Nam phan quyet PQ01-PQ05 cua UNTCH, giu nguyen tang (cau chan #14, chot 01/09/2026)", "style/targets.md va style/hard-rules.md cua UNTCH — do tren 343.418 tu, ap truc tiep vi nhanh nay viet tieng Anh"]
+inherits:
+  from_project: UNTCH
+  up_to_chapter: "ch127"
 preserve: ["diem dung giua ky thi thuc hanh cuoi ky nam nhat, ch127", "toan bo preserve cua aurel-main — vo boc UA cua Tsuna, Aizawa van hieu lam, bond Hawks-Izuku khong hinh thanh, he bond, Tri-ni-sette, Nedzu la nguoi va la soulmate cua Reborn, Marco Gagliardi la Gamma, Hawks la mot Sky dang tu de Flames", "ch118-119 khong duoc lap — giu nguyen lo hong dong co cua Byakuran (cau chan #10)", "Byakuran khong bao gio giai thich co che, khong bao gio xac nhan hay dinh chinh day co phai tuong lai cua ho khong, cau ne chuan 'we're just winging it'"]
 allowed_expansion: ["Parallel Sight / Sky Mare Ring cua Byakuran mo rong sang mot the gioi khong Flames khong Byakuran nao — the gioi UNTCH (cau chan #9, manh may moc duy nhat nhanh nay phai bia). Ghi o day, KHONG ghi vao canon/ dung chung", "Phan ung cu the cua tung nhan vat canon khi xem — chua chot chi tiet, se lam o buoc 8"]
 forbid: ["em dash", "dau cham phay", "smut", "moi tinh tiet lien quan Trung Quoc", "Nedzu bi thi nghiem hoac High Spec", "Nedzu va Reborn khong phai soulmate", "Xanxus la con cua Vongola Nono", "Kawahira la ke cuoi cung cua chung toc", "giai quyet tuyen Izuku va cai chet Bakugo theo bat ky huong nao", "viet canh cao trao bang hanh dong truc tiep", "nhoi chu bond", "sai quy uoc POV ten rieng va ho — ap ca hai phia canon va UNTCH (cau chan #6)", "nhac he Flame trong chuong MNet", "chieu ch118-119 (cau chan #10)", "co tang 3 trong phong — Lien minh Villain hoac AFO (cau chan #2)", "de nhan vat canon anh huong nguoc vao cot truyen aurel-main — hai nhanh khong thay nhau (cau chan #7)", "Byakuran giai thich co che hoac xac nhan/dinh chinh day la tuong lai cua ai"]
@@ -21,7 +23,7 @@ confidence: 1.0
 always_load: true
 load_for: [writer, planner]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh — `aurel-watch`
@@ -178,3 +180,14 @@ Chưa có — reset 21/11/2026. Khi dàn ý từng khối, ánh xạ `known_by`/
 - [ ] **9 — viết** (tiếng Anh) — **chưa mở**, chờ khung và dàn ý
 
 ⚠️ Hai chỗ **bắt buộc dừng chờ người** theo Two-Gate Protocol ([[session-handbook]], [[09-gates]]): **sau OUTLINE**, và **trước COMMIT**.
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- Studio/Continue/UNTCH_untouchable/01_Project-canon — toan bo fact fic_explicit va author_confirmed
+- Studio/Continue/UNTCH_untouchable/01_Project-canon/notes/de-len-canon-bnha.md — bang doi chieu canon BNHA UNTCH
+- Database/Fandom/KHR/rules — 8 note
+- Database/Fandom/BNHA/ — 14 ho so characters + rules + organizations
+- Nam phan quyet PQ01-PQ05 cua UNTCH, giu nguyen tang (cau chan #14, chot 01/09/2026)
+- style/targets.md va style/hard-rules.md cua UNTCH — do tren 343.418 tu, ap truc tiep vi nhanh nay viet tieng Anh

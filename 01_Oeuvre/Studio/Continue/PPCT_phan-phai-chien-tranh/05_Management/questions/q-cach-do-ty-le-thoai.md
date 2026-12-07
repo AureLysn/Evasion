@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: thoai-la-cau-trong-ngoac-kep
+resolved_by: "[[thoai-la-cau-trong-ngoac-kep]]"
 decision_owner: user
 aliases: ["cach do ty le thoai", "thoai bao nhieu phan tram", "do thoai ban convert", "45-60% thoai", "dialogue ratio PPCT"]
 related: ["[[lam-lai-tu-nguon]]", "[[PPCT]]"]
