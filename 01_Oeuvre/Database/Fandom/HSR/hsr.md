@@ -14,7 +14,7 @@ authority: user
 confidence: 0.9
 always_load: true
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-10-12
+last_updated: 2026-12-07
 ---
 
 # Universe: Honkai: Star Rail (HSR) — mở toàn bộ, tra theo nhu cầu *(từ 03/10/2026)*

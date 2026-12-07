@@ -15,7 +15,7 @@ authority: user
 confidence: 0.6
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-14
+last_updated: 2026-12-07
 ---
 
 # 📥 Tư liệu fandom KHR — thời kỳ xuyên việt · **chưa đọc được**

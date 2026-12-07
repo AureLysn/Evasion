@@ -14,7 +14,7 @@ authority: ai
 confidence: 0.7
 always_load: false
 tags: [d/doc, k/note]
-last_updated: 2026-11-08
+last_updated: 2026-12-07
 ---
 
 # Chapter Audit Against Curated Writing Rules (2026-10-11)

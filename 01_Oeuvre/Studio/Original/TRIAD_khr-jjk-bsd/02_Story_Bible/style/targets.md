@@ -16,7 +16,7 @@ authority: user
 confidence: 0.5
 always_load: false
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Chỉ tiêu — con số cần chạm · **v1**

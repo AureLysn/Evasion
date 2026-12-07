@@ -8,7 +8,7 @@ aliases: ["Kệ Sách", "Ke Sach", "Ke Sach README", "thu vien doc truyen", "rea
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/subsystem, p/personal]
-last_updated: 2026-11-12
+last_updated: 2026-12-07
 ---
 
 # Kệ Sách (tên làm việc)

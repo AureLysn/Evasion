@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.7
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-03
+last_updated: 2026-12-07
 ---
 
 # Fuli — Aeon Ký ức (记忆 / Remembrance)

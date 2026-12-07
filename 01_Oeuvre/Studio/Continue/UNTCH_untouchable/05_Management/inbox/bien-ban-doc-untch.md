@@ -15,7 +15,7 @@ authority: ai
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-08-30
+last_updated: 2026-12-07
 ---
 
 # Biên bản đọc — UNTCH

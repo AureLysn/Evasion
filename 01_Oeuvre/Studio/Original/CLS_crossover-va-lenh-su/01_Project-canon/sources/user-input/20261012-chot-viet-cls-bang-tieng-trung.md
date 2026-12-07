@@ -16,7 +16,7 @@ confidence: 1.0
 immutable: true
 always_load: false
 tags: [d/fanfic, k/source, p/personal]
-last_updated: 2026-10-12
+last_updated: 2026-12-07
 ---
 
 # Aurel chốt viết CLS bằng tiếng Trung — 12/10/2026, nguyên văn
