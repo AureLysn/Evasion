@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-19
 decided_by: user
 decided_at: 2026-09-19
 aliases: ["tag theo arc", "tag Part 2 la tag Brat", "mot tac pham mot arc", "doc chat tag AO3", "danh sach vai cua Brat", "lat khung nam arc"]

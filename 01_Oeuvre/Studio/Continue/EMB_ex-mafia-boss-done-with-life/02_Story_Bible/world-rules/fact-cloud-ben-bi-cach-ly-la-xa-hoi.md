@@ -6,7 +6,7 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-20
+decided_at: 2026-09-20
 decided_by: user
 aliases: ["Cloud la gi", "cach ly xa hoi nguoc", "hai canh tay", "khoang cach Cloud", "di bang Cloud", "Cloud khong phai tang hinh", "Getsufuji la gi", "vi sao khong ai lai gan Cloud"]
 related: ["[[rule-danh-xung-flame]]", "[[emb-chot-may-nhan-loi-sky]]", "[[fact-cham-lua-thu-tuong-thich]]", "[[kyouya]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]"]

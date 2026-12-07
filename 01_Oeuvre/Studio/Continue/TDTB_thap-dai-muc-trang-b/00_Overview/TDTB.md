@@ -18,7 +18,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Thập Đại Mục mỗi ngày đều đang trang B
@@ -120,3 +120,49 @@ Aurel chốt reset **thật**, như PPCT và CLS.
 - Mọi file ghi `source:` trỏ về 乐博 / JJWXC `5231858`.
 - Không bao giờ trình bày bản của Aurel như tác phẩm của 乐博.
 - `lane: personal`, **không** vào portfolio.
+
+## Vị trí hiện tại (chuyển từ drop-point)
+
+> Chuyển nguyên văn từ [[05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/00_Overview/drop-point|drop-point]] ngày 2026-12-07 (rà cấu trúc lô 2, E5). Bản AI viết theo khuôn chín mục, chưa đối chiếu lại với mục trạng thái ở trên; khi hai chỗ lệch nhau, mục trạng thái và note nguồn thắng.
+
+### 1. Current Position
+- **Current Chapter:** Chương 15 — 《装b的第十五天》 (đăng trên JJWXC ngày 2021-01-14 16:04).
+- **Current Scene:** Đêm ngày quay thứ nhất (S1) tại ký túc xá show truyền hình. Yamamoto Takeshi đang ở trong phòng ngủ của Tsuna sau khi uống phải thuốc kích dục; pheromone của Tsuna bắt đầu dao động. Bên ngoài hành lang, Suzuki Kenichi nghe lén đạo diễn và nghe được chữ "vừa thấy đã yêu": *"他的眼中闪过一丝幽光：'一见钟情吗……'"*.
+- **Timeline Position:** S1, đêm — Đêm của ngày quay đầu tiên show truyền hình thực tế 《令人心动的你》.
+- **Current Arc:** Show Tập 1 — Ngày quay S1 (Tokyo Dome & Biệt thự ký túc xá). Chương 15 khép một cảnh và mở ra hai mạch truyện mới.
+
+### 2. Last Confirmed Events
+- Lộc Dã Tuyết (nhân vật mang hệ thống 0038) lập mưu bỏ thuốc Yamamoto nhưng kế hoạch thất bại hoàn toàn (Yamamoto cảnh giác, chỉ uống một ngụm rồi uống thuốc ức chế).
+- Yamamoto tìm đến phòng Tsuna vào nửa đêm trong trạng thái nóng bừng để tìm sự giúp đỡ và xoa dịu.
+- Hệ thống 0038 bị lỗi chỉ nam, Tuyết cay cú và quyết định chuyển toàn bộ mũi nhọn công kích sang Tsuna (ch15 dòng 11).
+- Kenichi nghe lén tổ đạo diễn nói về tình cảm của Yamamoto dành cho Tsuna.
+
+### 3. Current Character States
+- **Sawada Tsunayoshi:** Đóng giả làm Beta bình thường / Alpha suy nhược để che giấu thân phận Omega và cựu Vongola Decimo; hiện pheromone Omega vốn im lặng bấy lâu đang bắt đầu rục rịch bùng phát do kích thích từ Yamamoto và thuốc ức chế sắp hết hạn.
+- **Yamamoto Takeshi:** Đang ở trong phòng Tsuna, chịu tác động từ ngụm thuốc kích dục; mang ký ức kiếp trước do Verde kích hoạt; coi Tsuna là người duy nhất muốn tỏ tình.
+- **Suzuki Kenichi:** Khách mời của show, đứng ngoài nghe lén và phát hiện bí mật về tình cảm của Yamamoto.
+- **Lộc Dã Tuyết & Hệ thống 0038:** Thất bại ê chề trong việc quyến rũ Yamamoto, chuẩn bị giở thủ đoạn nhắm vào Tsuna trong ngày quay S2.
+- **Gokudera Hayato:** Đang ở Nhật Bản, mang quà chuẩn bị đến thăm Tsuna và mẹ Nana; sắp nhìn thấy livestream của show.
+
+### 4. Active Plotlines
+- **Khủng hoảng trong phòng ngủ nửa đêm S1:** Yamamoto chịu tác động của thuốc, Tsuna đứng trước nguy cơ vỡ vỏ bọc Omega ("rơi ngựa hỏa táng tràng").
+- **Âm mưu của Lộc Dã Tuyết:** Mục tiêu mới là hủy hoại hoặc chèn ép Tsuna trong các tập tiếp theo của show.
+- **Kenichi nắm giữ bí mật:** Phản ứng và hành động tiếp theo của Kenichi khi biết Yamamoto "vừa thấy đã yêu" Tsuna.
+- **Sự xuất hiện của các khách mời Alpha khác:** Lời hứa văn án về việc Gokudera (59), Mukuro (69) lần lượt xuất hiện và gia nhập dàn khách mời show để vây quanh Tsuna.
+
+### 5. Pending Decisions
+- Cách thức Tsuna giải nguy cho Yamamoto trong phòng kín mà không bị camera hay các thí sinh khác phát hiện (dùng Lửa Bầu Trời làm dịu hay tiêm thuốc ức chế khẩn cấp).
+- Định vị vai trò của Kenichi (đối thủ cạnh tranh hay đồng minh bất đắc dĩ).
+
+### 6. Next Writing Steps
+- Viết Chương 16: Diễn biến phân cảnh đêm S1 trong phòng Tsuna và Yamamoto.
+- Chuyển sang buổi sáng ngày quay thứ hai (S2): Sự ngỡ ngàng của tổ đạo diễn, biểu hiện của Tuyết và các buổi hẹn hò theo cặp tiếp theo.
+
+### 7. Continuity Warnings
+- **Thiết lập thế giới:** ABO luyến tổng (Alpha/Beta/Omega kết hợp show truyền hình hẹn hò).
+- **Vỏ bọc của Tsuna:** Tsuna phải kiên trì giữ vững hình tượng "trang B" (giả ngây ngô vô hại) cho đến khi các sự kiện ép buộc thân phận phải hé lộ tự nhiên.
+- **Ngôn ngữ viết:** Tiếng Trung (bản Trung là thành phẩm chính theo quyết định của Aurel).
+
+### 8. Last Updated
+- Date: 2026-11-09
+- Updated by: AureLysn System (Gemini 3.8 Flash)

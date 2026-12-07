@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: saber-chi-quan-sat-the-gioi-song-song
+resolved_by: "[[saber-chi-quan-sat-the-gioi-song-song]]"
 decision_owner: user
 aliases: ["Saber xem the gioi song song the nao", "co che nhin qua nhan Mare", "Saber thay gi", "thoi gian trong khong gian quan trac"]
 related: ["[[hook-saber-xem-the-gioi-song-song]]", "[[fact-nhan-mare-quan-trac-song-song]]", "[[Second-Magic]]", "[[Tri-ni-sette]]"]

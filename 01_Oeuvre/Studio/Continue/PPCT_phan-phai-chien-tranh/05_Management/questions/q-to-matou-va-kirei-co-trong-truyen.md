@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: to-matou-va-kirei-theo-canon
+resolved_by: "[[to-matou-va-kirei-theo-canon]]"
 decision_owner: user
 aliases: ["to Matou va Kirei", "Kariya co trong truyen khong", "Kirei chua tung duoc neu ten", "Master cua Berserker PPCT", "Master cua Assassin PPCT"]
 related: ["[[berserker]]", "[[assassin]]", "[[Lancelot-Berserker]]", "[[Hassan-of-the-Hundred-Faces]]"]

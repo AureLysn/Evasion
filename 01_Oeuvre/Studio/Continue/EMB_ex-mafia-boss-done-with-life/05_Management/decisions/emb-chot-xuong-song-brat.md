@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-19
 decided_by: user
 decided_at: 2026-09-19
 aliases: ["xuong song Brat", "hoc lam tre con", "hoc cach tin tuong", "khoc khi co nguoi quan tam", "tre con nghia la gi trong fic nay", "duoc yeu thuong thi khong so hai"]

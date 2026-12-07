@@ -7,7 +7,7 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-decided: 2026-09-17
+decided_at: 2026-09-17
 decided_by: user
 aliases: ["chot cau hoi mo", "quyet dinh 17/09 lan hai", "Sukunabikona qua Reborn", "ong tre ca hai nghia", "bigger carnivore la Indra", "gioi han Kimiko", "cha me Nagi sua ky uc", "Nagi biet tu dau", "Wrath la Sky cong Storm", "uoc luong chuong theo su kien"]
 related: [ "[[q-sukunabikona-va-reborn]]", "[[ong-tre-giai-quyet-gi]]", "[[bigger-carnivore-la-ai]]", "[[q-gioi-han-kimiko]]", "[[q-cha-me-nagi]]", "[[tuyen-xanxus]]", "[[rhythm]]"]

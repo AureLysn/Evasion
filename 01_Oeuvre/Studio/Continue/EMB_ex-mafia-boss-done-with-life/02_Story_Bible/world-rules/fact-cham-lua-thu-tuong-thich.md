@@ -6,7 +6,7 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-20
+decided_at: 2026-09-20
 decided_by: user
 aliases: ["cham lua", "thu tuong thich", "Sky choc vao Cloud", "phep thu harmony", "flame probe", "tuong thich ngon lua", "Sky thu mot nguoi", "tuong tac ngon lua"]
 related: ["[[fact-cloud-ben-bi-cach-ly-la-xa-hoi]]", "[[fact-loi-flame]]", "[[emb-chot-may-nhan-loi-sky]]", "[[rule-danh-xung-flame]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/xanxus|xanxus]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[hook-su-co-nha-khoa-hoc-vongola]]"]

@@ -6,7 +6,6 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
-decided: 2026-09-20
 decided_by: user
 decided_at: 2026-09-20
 aliases: ["nguyen to di san", "cham vao mot Sky hoa hop", "bi san lung", "vi sao co Ban Ky luat", "Kyouya lap doi quan", "Indra loi Fon vao", "Kawahira toi lien doi", "phan ung cua ba nguyen to"]

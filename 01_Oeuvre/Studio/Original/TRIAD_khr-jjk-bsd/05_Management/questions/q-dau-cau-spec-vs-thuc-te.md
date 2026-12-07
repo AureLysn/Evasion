@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: quyet-dinh-dau-cau
+resolved_by: "[[quyet-dinh-dau-cau]]"
 resolved_at: 2026-09-12
 aliases: ["mau thuan dau cau", "chat convert hay khong", "gach doi co dung khong", "van phong dich vs do thuc te", "nguong thoai 38"]
 related: ["[[tong-va-cach-ke]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/hard-rules|hard-rules]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/signature|signature]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/targets|targets]]", "[[chuong-01-aurel-viet-lai]]", "[[chuong-01]]"]

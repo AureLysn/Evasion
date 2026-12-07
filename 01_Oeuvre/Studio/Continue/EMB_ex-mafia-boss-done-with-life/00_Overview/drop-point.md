@@ -11,58 +11,10 @@ related: ["[[EMB]]", "[[emb-chot-sau-p2-ch2]]", "[[hai-su-kien-p2]]", "[[p2-ch1]
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
 legacy_tags: [drop-point, analysis]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
-# Drop Point — Ex-Mafia Boss Done With Life (EMB)
-
-## 1. Current Position
-- **Current Chapter:** Điểm dừng thời gian muộn nhất (vạch xuất phát viết tiếp): **Part 2, Chương 1** ("One of many steps to take", 8.193 từ). Điểm dừng xuất bản trên AO3: **Part 2, Chương 2** ("Local Old Guy Swears He Is Not A Creep...", 10.826 từ — diễn ra trước P2 Ch1 vài tháng).
-- **Current Scene:** Cuối P2 Ch1: Indra tuyên thệ nhậm chức Guardian Cổng Đông của Sanctuary đền Namimori; bà đứng sau lưng Tsuna bên phải. Estraneo đã bị xóa sổ.
-- **Timeline Position:** Tsuna ~6–7 tuổi (vài tháng sau lễ cưới cáo ở P2 Ch2; lễ cưới cáo diễn ra lúc Tsuna 6 tuổi).
-- **Current Arc:** Part 2 — Thiết lập lãnh địa bảo hộ Sanctuary & mạng lưới kết giới đền Namimori.
-
-## 2. Last Confirmed Events
-- Lễ cưới cáo (Kitsune no Yomeiri) hoàn tất: Tsuna trở thành "cô dâu cáo/vợ cáo của Namimori" và đàm phán thành công với Kawahira.
-- Estraneo bị triệt phá hoàn toàn; Rokudo Mukuro, Ken, Chikusa an toàn; trẻ em thí nghiệm người Ý được giải cứu đưa về Mie.
-- Nagi (Chrome Dokuro) được giải cứu kịp thời, còn nguyên vẹn nội tạng, bắt đầu học ảo thuật sương mù với Musashi.
-- Tomoko (mẹ Hibari Kyouya) quy phục Tsuna; Tsuna thôi ẩn mình trước các thế lực ngầm địa phương; Indra tuyên thệ Guardian Cổng Đông.
-
-## 3. Current Character States
-- **Sawada Tsunayoshi (6–7 tuổi):** Cựu Vongola Decimo trùng sinh, nắm giữ quyền năng đền thờ, kiểm soát kết giới Namimori; các cơn trôi dạt linh hồn đã dứt nhờ ống tre kudagitsune.
-- **Hibari Kyouya:** Đang trong giai đoạn "courting" kỳ lạ với Tsuna, tăng gấp đôi tuần tra và lên kế hoạch loại bỏ kẻ ăn thịt giả.
-- **Indra:** Nhận chức Guardian Cổng Đông, bảo vệ Tsuna và đền thờ.
-- **Kawahira:** Đã nhận diện Decimo trùng sinh, biến mất sau lễ cưới cáo.
-- **Iemitsu & Vongola:** Chưa hề hay biết về những biến động ngầm tại Namimori; đích đến tương lai là khi Tsuna 18 tuổi đối mặt Tsunashige và Reborn đến đền.
-
-## 4. Active Plotlines
-- Sự xuất hiện và vai trò của "người bạn cũ" trong ống tre (kudagitsune, gặp lại ở ngày 9 sau lễ cưới).
-- Nhà Hibari đang lùng sục khắp châu Âu để tìm đứa trẻ Saint Exavier.
-- Mẹ của Yamamoto Takeshi còn sống và đang được nhà Hibari bí mật bảo vệ khỏi sát thủ.
-- Tuyển chọn 3 Guardian cho 3 cổng còn lại của Sanctuary (Tây, Nam, Bắc).
-- Đích đến tương lai: Tsuna 18 tuổi đối diện Tsunashige và Reborn.
-
-## 5. Pending Decisions
-- Lựa chọn Guardian cho 3 cổng còn lại (Tây, Nam, Bắc) trong số các đồng minh tiềm năng.
-- Thời điểm công khai sự hiện diện của "người bạn cũ" trong ống tre với dàn nhân vật xung quanh.
-- Cách xử lý phản ứng của CEDEF và Vongola khi Iemitsu phát hiện Tsuna không còn là đứa trẻ bình thường.
-
-## 6. Next Writing Steps
-- Bắt đầu viết tiếp từ mốc kết P2 Ch1: Xây dựng cơ cấu vận hành của Sanctuary sau lời thề của Indra.
-- Triển khai phân cảnh sinh hoạt tại đền thờ và quá trình huấn luyện sương mù của Nagi và đám trẻ Estraneo.
-
-## 7. Continuity Warnings
-- **Vạch xuất phát:** Nhánh viết tiếp bắt đầu từ **CUỐI P2 Ch1**, KHÔNG PHẢI P2 Ch2 (P2 Ch2 xảy ra trước về mặt tuyến tính thời gian).
-- **Thiết lập tâm linh & Shinto:** Tuân thủ nghiêm ngặt các quy tắc Folklore, Kitsune no Yomeiri, và luật thế giới EMB đã khóa trong Story Bible.
-- **Ngôn ngữ viết:** Tiếng Anh (theo nguyên tác AO3) hoặc Tiếng Việt có chú giải thuật ngữ.
-
-## 8. Last Updated
-- Date: 2026-11-09
-- Updated by: AureLysn System (Gemini 3.8 Flash)
-
----
-
-## 9. Chi tiết & Phân tích chuyên sâu (Bảo lưu từ Mode trước)
+> Nửa "vị trí hiện tại" của note này (Drop Point — Ex-Mafia Boss Done With Life (EMB)) đã chuyển sang [[EMB]] mục "Vị trí hiện tại (chuyển từ drop-point)" ngày 2026-12-07 (rà cấu trúc lô 2, E5). Note này giữ phần phân tích điểm dừng.
 
 # Điểm dừng — EMB (Phân tích gốc)
 

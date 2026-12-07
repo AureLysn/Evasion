@@ -7,7 +7,9 @@ project: UNTCH
 branch: aurel-main
 canon_layer: branch_locked
 status: active
-inherits: ["Studio/Continue/UNTCH_untouchable — toan bo fact fic_explicit va author_confirmed", "Database/Fandom/KHR/rules — 8 note"]
+inherits:
+  from_project: UNTCH
+  up_to_chapter: "ch127"
 preserve: ["diem dung giua ky thi cuoi ky nam nhat", "he bond va cach fic mo ta no", "Tri-ni-sette la ba Sky Tsuna Byakuran Yuni", "nam phan quyet cua Aurel", "Nedzu la nguoi va la soulmate cua Reborn", "Marco Gagliardi la Gamma", "Byakuran nghe cac phien ban song song thuong truc", "vo boc UA cua Tsuna", "Hawks la mot Sky dang tu de Flames"]
 allowed_expansion: ["ket qua ADN mau toc ch119", "noi dung ke hoach ca voi sat thu", "he thong categories cua Kage", "danh tinh nguoi em ho cua Theodor", "nguoi me nguoi Y cua Xanxus", "Michaela Diamant", "quirk Harmony di truyen hay dot bien", "an oan Nedzu voi Vongola Nono", "ba nguoi song sot Estraneo Massacre", "Theodor don dep cac Fake Funeral Wreath", "Shinsou biet Izuku giet Neito"]
 forbid: ["em dash", "dau cham phay", "smut", "moi tinh tiet lien quan Trung Quoc", "Nedzu bi thi nghiem hoac High Spec", "Nedzu va Reborn khong phai soulmate", "Xanxus la con cua Vongola Nono", "Kawahira la ke cuoi cung cua chung toc", "giai quyet tuyen Izuku va cai chet Bakugo theo bat ky huong nao", "viet canh cao trao bang hanh dong truc tiep", "nhoi chu bond", "sai quy uoc POV ten rieng va ho", "nhac he Flame trong chuong MNet"]
@@ -21,7 +23,7 @@ confidence: 1.0
 always_load: true
 load_for: [writer, planner]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh — `aurel-main`
@@ -128,3 +130,10 @@ Hợp đồng này đã đủ để **cấm** và **cho phép**. Nó **chưa đ�
 **cảnh kết**. Mà khung arc thì dựng ngược từ cảnh kết.
 
 Câu hỏi kèm theo: kế hoạch "cá voi sát thủ" nổ hay không · Tsuna kết thúc ở đâu · Hawks và Izuku có gặp nhau không. *(Lần trả lời 31/08 gắn với arc 01 đã xóa khi reset 21/11/2026 — mở lại khi lập khung.)*
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- Studio/Continue/UNTCH_untouchable — toan bo fact fic_explicit va author_confirmed
+- Database/Fandom/KHR/rules — 8 note

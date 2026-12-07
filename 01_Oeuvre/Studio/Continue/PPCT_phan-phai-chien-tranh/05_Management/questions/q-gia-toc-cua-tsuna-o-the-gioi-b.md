@@ -6,7 +6,7 @@ lane: personal
 project: PPCT
 canon_layer: planned
 status: resolved
-resolved_by: gia-dinh-cua-tsuna-la-dazai
+resolved_by: "[[gia-dinh-cua-tsuna-la-dazai]]"
 decision_owner: user
 aliases: ["gia toc cua Tsuna o the gioi B", "Vongola co o the gioi B khong", "gia dinh Tsuna la ai", "我的家族需要", "家人 Tsuna"]
 related: ["[[vongola]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[q-nguyen-vong-chen-thanh-cua-to-caster]]"]

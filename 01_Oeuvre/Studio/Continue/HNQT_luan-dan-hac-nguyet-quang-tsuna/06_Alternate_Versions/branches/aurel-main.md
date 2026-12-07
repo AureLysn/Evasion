@@ -7,7 +7,9 @@ project: HNQT
 branch: aurel-main
 canon_layer: branch_locked
 status: proposed
-inherits: ["Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna — fact fic_explicit va author_confirmed"]
+inherits:
+  from_project: HNQT
+  up_to_chapter: "ch19"
 preserve: []
 allowed_expansion: []
 forbid: []
@@ -21,7 +23,7 @@ confidence: 0.5
 always_load: true
 load_for: [writer, planner]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-10-13
+last_updated: 2026-12-07
 ---
 
 # Hợp đồng nhánh — `aurel-main`
@@ -29,3 +31,9 @@ last_updated: 2026-10-13
 > ⚠️ **Khung rỗng, `status: proposed`.** `preserve` · `allowed_expansion` · `forbid` chưa được chốt — không đọc rỗng là "không cấm gì". Chốt ở `plan-continuation` sau `ingest-sources`.
 
 Viết tiếp *Luận đàn Hắc Nguyệt Quang Cương Cát quân* từ điểm dừng sau Ch19.
+
+## Kế thừa chi tiết
+
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+
+- Studio/Continue/HNQT_luan-dan-hac-nguyet-quang-tsuna — fact fic_explicit va author_confirmed
