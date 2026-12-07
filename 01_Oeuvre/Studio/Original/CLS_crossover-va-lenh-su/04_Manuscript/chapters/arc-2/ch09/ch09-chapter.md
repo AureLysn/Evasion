@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 9
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.phainon]
 aliases: ["chuong 9 arc 2 CLS", "chương 9 arc 2 CLS", "ch09 arc 2 CLS zh", "第九章 看台", "ban thu tieng Trung ch09 arc 2 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.35
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第九章　看台

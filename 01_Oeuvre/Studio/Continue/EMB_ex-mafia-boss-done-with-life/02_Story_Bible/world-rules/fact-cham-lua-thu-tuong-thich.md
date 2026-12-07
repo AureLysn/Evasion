@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
+subject: "cham-lua"
+predicate: "muc_dich"
+object: "thu hai ngon lua co hop nhau khong"
 decided_at: 2026-09-20
 decided_by: user
 aliases: ["cham lua", "thu tuong thich", "Sky choc vao Cloud", "phep thu harmony", "flame probe", "tuong thich ngon lua", "Sky thu mot nguoi", "tuong tac ngon lua"]
@@ -19,7 +22,7 @@ always_load: true
 load_for: [writer, reviewer]
 tags: [d/fanfic, k/note, p/personal]
 legacy_tags: [load-bearing, flame]
-last_updated: 2026-09-20
+last_updated: 2026-12-07
 ---
 
 # Chạm lửa — **phép thử tương thích**

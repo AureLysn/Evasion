@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "ky_nang_caster"
+object: "cu tuong hoa thanh qua Vongola bang ma luc"
 aliases: ["ky nang Caster cua Tsuna", "cu tuong hoa Vongola", "阵地构建 道具制作 Tsuna", "dung ca tong bo Vongola", "tri thuc ma thuat tu Chen Thanh"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[fact-cong-nghe-vongola-trong-chien-tranh]]", "[[fact-ma-luc-dazai-rat-thap]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Kỹ năng Caster của Tsuna = cụ tượng hóa thành quả Vongola bằng ma lực

@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 chapter: 1
 canon_layer: planned
-status: draft
+status: archived
 pov: ["character.TRIAD.dazai", "character.TRIAD.gojo", "character.TRIAD.tsuna", "character.TRIAD.phap-y", "character.TRIAD.thien-su"]
 word_count: 3349
 word_count_target: "2000-3500"
@@ -20,7 +20,7 @@ confidence: 0.9
 always_load: false
 tags: [d/writing, p/personal]
 legacy_tags: [k/chapter]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 > **Bản canon của chương 1** — chốt 12/09/2026. Đây là bản Aurel tự viết lại 11/09/2026; bản

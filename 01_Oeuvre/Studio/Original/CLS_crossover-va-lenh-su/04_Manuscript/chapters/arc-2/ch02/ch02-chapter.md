@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 2
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.phainon]
 aliases: ["chuong 2 arc 2 CLS", "chương 2 arc 2 CLS", "ch02 arc 2 CLS zh", "第二章 金线", "ban thu tieng Trung ch02 arc 2 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第二章　金线

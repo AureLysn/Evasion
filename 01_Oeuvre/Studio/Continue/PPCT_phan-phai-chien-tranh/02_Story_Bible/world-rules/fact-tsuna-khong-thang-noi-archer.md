@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "tsuna"
+predicate: "thang_archer_truc_dien"
+object: "khong"
 aliases: ["Tsuna khong thang Archer", "Tsuna khong thang Gilgamesh", "打不赢Archer", "danh khong lai thi loi keo", "can Dazai moi thang Archer"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[gilgamesh]]", "[[tsuna--gilgamesh]]", "[[fact-ma-luc-dazai-rat-thap]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Tsuna không thắng nổi Archer khi đối đầu trực diện

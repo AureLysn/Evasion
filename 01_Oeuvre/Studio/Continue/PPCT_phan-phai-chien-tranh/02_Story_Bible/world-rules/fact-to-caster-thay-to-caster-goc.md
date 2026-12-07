@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "to-dazai-tsuna"
+predicate: "vi_tri"
+object: "thay han to Caster goc"
 aliases: ["to Caster thay to Caster goc", "khong co Gilles", "khong co to Caster goc", "顶掉了原caster组", "khong co tran danh hoi dong"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[hook-he-qua-thay-to-caster]]", "[[Diarmuid-Ua-Duibhne]]", "[[20260913-doi-chieu-canon]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Tổ Dazai–Tsuna chiếm hẳn vị trí tổ Caster gốc

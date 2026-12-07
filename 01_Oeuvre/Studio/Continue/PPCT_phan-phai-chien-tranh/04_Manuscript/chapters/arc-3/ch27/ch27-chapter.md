@@ -7,14 +7,14 @@ project: PPCT
 branch: aurel-main
 chapter: 27
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.tsuna, character.PPCT.diarmuid]
 language: zh
 aliases: ["chuong 27 PPCT", "ban nhap tieng Trung ch27", "决斗 ban nhap", "反派战争27 viet tiep"]
 related: []
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争27

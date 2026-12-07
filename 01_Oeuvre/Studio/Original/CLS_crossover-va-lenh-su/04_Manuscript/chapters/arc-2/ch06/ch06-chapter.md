@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 6
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.phainon]
 aliases: ["chuong 6 arc 2 CLS", "chương 6 arc 2 CLS", "ch06 arc 2 CLS zh", "第六章 造像", "ban thu tieng Trung ch06 arc 2 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第六章　造像

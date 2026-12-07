@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "dazai"
+predicate: "ty_le_oba_yozo"
+object: "it nhat 50%"
 aliases: ["Dazai 50% Yozo", "至少有50%的大庭叶藏", "OOC kep PPCT", "双重ooc预警", "Tsuna Anh linh co tu thiet"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[dazai-kiep-truoc]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/01_Project-canon/notes/phan-biet-cung-ten|phan-biet-cung-ten]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Dazai của truyện có ít nhất 50% là Ōba Yōzō — cảnh báo OOC kép

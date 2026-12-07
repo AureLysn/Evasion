@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "sanctuary"
+predicate: "dieu_kien_duy_tri"
+object: "Sky Flame co purity tuong duong Hibari Kimiko"
 aliases: ["fact Sanctuary", "fact thanh dia", "hop dong Sanctuary", "Sanctuary contract", "Namimori Sanctuary", "trung lap"]
 related: ["[[ao3-comments]]", "[[Flame-Purity]]", "[[fact-iemitsu-sky-ngoai]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Sanctuary — cơ chế đầy đủ

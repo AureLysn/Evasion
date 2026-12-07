@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "tsuna"
+predicate: "cach_trieu_hoi"
+object: "Caster, trieu hoi tuong tinh, khong thanh di vat"
 aliases: ["Tsuna la Caster", "trieu hoi tuong tinh", "相性召唤", "Dazai bo thanh di vat", "kim cuong vang thanh di vat", "黄钻 圣遗物"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[dazai-trieu-hoi-tsuna]]", "[[fact-to-caster-thay-to-caster-goc]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Tsuna được triệu hồi làm Caster bằng triệu hồi tương tính, không dùng thánh di vật

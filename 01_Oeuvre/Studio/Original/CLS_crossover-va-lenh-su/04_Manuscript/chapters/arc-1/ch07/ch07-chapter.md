@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 7
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill]
 aliases: ["chuong 7 CLS", "chương 7 CLS", "ch7 arc 1 CLS", "ch07 CLS zh", "第七章 不计价", "ban thu tieng Trung ch07 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第七章　不计价
