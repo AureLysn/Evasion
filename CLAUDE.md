@@ -8,7 +8,7 @@ aliases: ["Evasion CLAUDE", "evasion contract pointer"]
 related: ["[[_EVASION-MOC]]"]
 always_load: false
 tags: [d/doc, k/note, p/personal]
-last_updated: 2026-11-29
+last_updated: 2026-12-07
 ---
 
 # AureLysn — Evasion: read this first
@@ -18,7 +18,7 @@ vault. It is **not** the vault root.
 
 | You need | Read |
 |---|---|
-| The vault's operating contract, before anything else | `D:\AureLysn\CLAUDE.md` (private vault) |
+| The vault's operating contract, before anything else | `<vault>\CLAUDE.md` (private vault) |
 | The git rules, before any git command | `git-guard:git-an-toan` (a skill of the `git-guard` plugin) |
 
 No rule is restated here — a rule written in two places is two rules.

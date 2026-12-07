@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Bản đồ nguồn — CLS
@@ -28,7 +28,7 @@ last_updated: 2026-11-21
 
 ## File trong kho
 
-Tất cả ở `kho-cloud` → `G:\My Drive\AureLysnOS\02_Storage\00_Inbox\` *(đo 13/09/2026)*.
+Tất cả ở `kho-cloud` → `<kho-cloud>\00_Inbox\` *(đo 13/09/2026)*.
 
 | Ký hiệu | File | Chương | Ký tự | Ghi chú |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Aurel gửi 14/09/2026, kèm trang tác giả `https://wikicv.org/tac-gia/双水
 | **D** | `Cương cát bi kịch tiến hóa lịch sử.epub` | **≈836** *(957 tệp xhtml)* | 🔴 **≈8.360.000** | **lớn hơn bộ A** |
 | **D-ngoại** | `Cương cát bi kịch tiến hóa lịch sử phiên ngoại tập hợp.epub` | *(chưa đếm)* | *(894 KB)* | tuyển phiên ngoại |
 
-📍 Vị trí khi nhận: `C:\Users\AureLyns\Downloads\`. ⚠️ **Chưa** nằm trong `kho-cloud` như A/B/C.
+📍 Vị trí khi nhận: `~\Downloads\`. ⚠️ **Chưa** nằm trong `kho-cloud` như A/B/C.
 
 ## Tác giả bộ D
 

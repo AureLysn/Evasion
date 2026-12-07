@@ -16,7 +16,7 @@ authority: user
 confidence: 0.5
 always_load: false
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Chỉ tiêu — con số cần chạm · **v1**
@@ -65,7 +65,7 @@ tự xưng tên. Đặt chỉ tiêu mật độ ở đây sẽ ép nhân vật d
 ## Lệnh đo
 
 ```bash
-python 01_Origine/04_Tools/VaultTool/scripts/style_metrics.py --root "D:/AureLysn" --project TRIAD <duong-dan-chuong>
+python 01_Origine/04_Tools/VaultTool/scripts/style_metrics.py --root "<vault>" --project TRIAD <duong-dan-chuong>
 ```
 
 > `style_metrics.py` đếm **cả khối ghi chú** trong file, không chỉ văn xuôi — nên con số nó in ra

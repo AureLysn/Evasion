@@ -16,7 +16,7 @@ confidence: 1.0
 immutable: true
 always_load: false
 tags: [d/fanfic, k/source, p/personal]
-last_updated: 2026-10-12
+last_updated: 2026-12-07
 ---
 
 # Aurel chốt viết CLS bằng tiếng Trung — 12/10/2026, nguyên văn
@@ -40,7 +40,7 @@ last_updated: 2026-10-12
 (kèm 4 ảnh In-Game của Sói Bạc: LV.999 và form thường; và đường dẫn thư mục chứa ba file bộ name CSV)
 
 > commit, mở PR, merge và kéo về
-> C:\Users\AureLyns\Downloads\New folder: đây là file bộ name, dặt 5500 là sàn đi, viết lại hard rule
+> ~\Downloads\New folder: đây là file bộ name, dặt 5500 là sàn đi, viết lại hard rule
 
 > sói bạc lv 999 hay có biệt danh sói tôn, có thể kiểm tra thử
 

@@ -13,7 +13,7 @@ aliases: ["TDTB", "十代目每天都在装B", "Thap Dai Muc moi ngay deu dang t
 related: ["[[_OEUVRE-MOC]]", "[[TDTB-MOC]]", "[[quy-uoc-ma-project]]", "[[ban-convert-tdtb]]", "[[trang-jjwxc-tdtb]]", "[[qd-pham-vi-universe-tdtb]]", "[[qd-cp-all27-than-tinh-tdtb]]", "[[qd-tsuna-nay-la-juudaime-tdtb]]", "[[20260926-tra-loi-cau-hoi]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/00_Overview/drop-point|drop-point]]", "[[nguyen-van-zh-tdtb]]", "[[q-ngon-ngu-viet-va-don-vi-do-tdtb]]"]
 source:
   type: user_input
-  ref: "Aurel 25/09/2026 qua AskUserQuestion: ma TDTB, universe = cac fandom co tag (家教 + 鬼灭). Metadata fic goc do truc tiep cung ngay tu trang JJWXC onebook.php?novelid=5231858 va tu epub convert C:/Users/AureLyns/Downloads/Mười đời mắt mỗi ngày đều tại trang B.epub (OPF + nav, 15 chuong)"
+  ref: "Aurel 25/09/2026 qua AskUserQuestion: ma TDTB, universe = cac fandom co tag (家教 + 鬼灭). Metadata fic goc do truc tiep cung ngay tu trang JJWXC onebook.php?novelid=5231858 va tu epub convert ~/Downloads/Mười đời mắt mỗi ngày đều tại trang B.epub (OPF + nav, 15 chuong)"
 authority: user
 confidence: 1.0
 always_load: false

@@ -14,7 +14,7 @@ authority: ai
 confidence: 0.7
 always_load: false
 tags: [d/doc, k/note]
-last_updated: 2026-11-08
+last_updated: 2026-12-07
 ---
 
 # Chapter Audit Against Curated Writing Rules (2026-10-11)
@@ -62,7 +62,7 @@ Because the standard outline template across all 4 projects previously lacked `G
 | `ai_tells_check` | Skips the default 13 Vietnamese/English regex patterns on Chinese text and only evaluates project-specific `extra_constructs`. Flagged hard errors on `PPCT` ch16–28 and ch30. |
 | `pov_leak_check` | Cannot evaluate multi-scene chapter files unless each scene declares its own `pov:` header. |
 | **Candidate new check script** | **Dialogue-tag density & consecutive-tagged-turn counter** ([[said-and-action-beats]]): deterministic, zero token cost, and directly enforces the `≤ 35%` tag ratio and `≤ 2` consecutive tagged turns threshold. |
-| **Invocation rule** | Never invoke VaultTool scripts with `python -I` (isolated mode strips the script directory from `sys.path`); always run from the vault root `D:\AureLysn`. |
+| **Invocation rule** | Never invoke VaultTool scripts with `python -I` (isolated mode strips the script directory from `sys.path`); always run from the vault root `<vault>`. |
 
 ---
 

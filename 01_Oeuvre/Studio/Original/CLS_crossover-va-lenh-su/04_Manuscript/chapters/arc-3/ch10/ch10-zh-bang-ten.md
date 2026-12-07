@@ -10,11 +10,11 @@ aliases: ["bang ten ch10 arc 3 CLS", "bảng tên ch10 arc 3 CLS", "bang ten 第
 related: ["[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch10/ch10-chapter|ch10-chapter]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch09/ch09-zh-bang-ten|ch09-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch08/ch08-zh-bang-ten|ch08-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch07/ch07-zh-bang-ten|ch07-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch06/ch06-zh-bang-ten|ch06-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch05/ch05-zh-bang-ten|ch05-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch04/ch04-zh-bang-ten|ch04-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch03/ch03-zh-bang-ten|ch03-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch02/ch02-zh-bang-ten|ch02-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/04_Manuscript/chapters/arc-3/ch01/ch01-zh-bang-ten|ch01-zh-bang-ten]]", "[[05_Evasion/01_Oeuvre/Studio/Original/CLS_crossover-va-lenh-su/02_Story_Bible/style/hard-rules|hard-rules]]", "[[Robin]]"]
 source:
   type: inference
-  ref: "write-chapter 05/11/2026 (xuong-lam, mot tac nhan), sua 05/11 theo soat mach (7 loi B1 + V1-V11). Chu Han lay tu TextMap cn (185401-185615, 30089, 30098) tren may; doi chieu Name HSR - Tong.csv (G:/My Drive/AureLysnOS/02_Storage/01_Personal-Archive/03_Fandom/00_Information/) ngay 05/11: ten co trong CSV ghi o muc 'Doi chieu CSV', ten chi co o TextMap ghi rieng."
+  ref: "write-chapter 05/11/2026 (xuong-lam, mot tac nhan), sua 05/11 theo soat mach (7 loi B1 + V1-V11). Chu Han lay tu TextMap cn (185401-185615, 30089, 30098) tren may; doi chieu Name HSR - Tong.csv (<kho-cloud>/01_Personal-Archive/03_Fandom/00_Information/) ngay 05/11: ten co trong CSV ghi o muc 'Doi chieu CSV', ten chi co o TextMap ghi rieng."
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-05
+last_updated: 2026-12-07
 ---
 
 # Bảng tên tiếng Trung — ch10 arc 3 *(第十章 和弦)*

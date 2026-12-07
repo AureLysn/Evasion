@@ -15,7 +15,7 @@ authority: ai
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-08-30
+last_updated: 2026-12-07
 ---
 
 # Biên bản đọc — UNTCH
@@ -327,7 +327,7 @@ phải tìm ở đâu: **ch63–78**, quanh chỗ Berserk nói chuyện với Gl
 
 ## Biên bản đọc — UNTCH — khối 3 (quét định danh toàn truyện)
 
-**Ngày:** 30/08/2026 · **Vault:** `D:\AureLysn` (hệ mới) · **Nguồn:**
+**Ngày:** 30/08/2026 · **Vault:** `<vault>` (hệ mới) · **Nguồn:**
 `personal-archive/fiction/Studio/Continue/UNTCH_untouchable/01_Project-canon/sources/Untouchable.html`
 
 **Phương pháp — khác hẳn khối 1 và 2.** Không đọc tuần tự. Quét từ khoá trên toàn bộ

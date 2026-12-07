@@ -10,12 +10,12 @@ aliases: ["Lan", "岚", "Lan the Hunt", "Aeon Hunt", "The Hunt", "Hunt", "巡猎
 related: ["[[hsr]]", "[[Emanator]]"]
 source:
   type: fandom_wiki
-  ref: "DOC QUA CONG CU FETCH 2026-10-03 — cong cu tra BAN TOM TAT cua mot mo hinh nho, khong phai van ban tho. Data Bank muc Lan (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Aeons) va muc Xianzhou Luofu (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Terms); BWIKI wiki.biligame.com/sr/星神 va /sr/派系 (tom tat); https://baike.baidu.com/en/item/Pathstrider/3267678 (dich may); beebom.com emanator-honkai-star-rail-explained; oneesports.gg emanators-honkai-star-rail. CHI SNIPPET: honkai-star-rail.fandom.com Lan / Yaoshi / The_Hunt (trang tra 402); hoyoverse.com/en-us/news/162682 (ban 4.0). HONG: hoyodex /wiki/Lan va .../Paths 404; baike EN item/Lan khong co muc; HoYoWiki entry/885 trang rong. BO SUNG 2026-10-03: Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel (D:/Game/Star Rail Games, config.ini game_version=4.6.0), TextMap tieng Viet StarRail_Data/Persistent/DesignData/Windows/vi/53fea66a03625b4d8b00e965209e9234.bytes (ngay file 2026-09-28), doc 2026-10-03 bang script chi doc trong scratchpad cua phien (tach chuoi UTF-8, loc tu khoa) — khong dung cong cu ben thu ba. Day la ban dia hoa tieng Viet chinh thuc; ban Trung la nguyen tac."
+  ref: "DOC QUA CONG CU FETCH 2026-10-03 — cong cu tra BAN TOM TAT cua mot mo hinh nho, khong phai van ban tho. Data Bank muc Lan (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Aeons) va muc Xianzhou Luofu (https://hoyodex.miraheze.org/wiki/Data_Bank_(Honkai:_Star_Rail)/Terms); BWIKI wiki.biligame.com/sr/星神 va /sr/派系 (tom tat); https://baike.baidu.com/en/item/Pathstrider/3267678 (dich may); beebom.com emanator-honkai-star-rail-explained; oneesports.gg emanators-honkai-star-rail. CHI SNIPPET: honkai-star-rail.fandom.com Lan / Yaoshi / The_Hunt (trang tra 402); hoyoverse.com/en-us/news/162682 (ban 4.0). HONG: hoyodex /wiki/Lan va .../Paths 404; baike EN item/Lan khong co muc; HoYoWiki entry/885 trang rong. BO SUNG 2026-10-03: Van ban game Honkai: Star Rail ban 4.6.0 cai tren may Aurel (<thư mục cài game cũ>/Star Rail Games, config.ini game_version=4.6.0), TextMap tieng Viet StarRail_Data/Persistent/DesignData/Windows/vi/53fea66a03625b4d8b00e965209e9234.bytes (ngay file 2026-09-28), doc 2026-10-03 bang script chi doc trong scratchpad cua phien (tach chuoi UTF-8, loc tu khoa) — khong dung cong cu ben thu ba. Day la ban dia hoa tieng Viet chinh thuc; ban Trung la nguyen tac."
 authority: fandom
 confidence: 0.7
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-03
+last_updated: 2026-12-07
 ---
 
 # Lan — Aeon Săn bắn (巡猎 / The Hunt)
