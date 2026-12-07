@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "natsu"
+predicate: "hinh_dang_kiep_nay"
+object: "kudagitsune (con cao trong ong tre)"
 aliases: ["fact con cao", "fact Natsu", "fact kudagitsune", "fact pipe fox", "cao la Natsu", "box animal"]
 related: ["[[ao3-comments]]", "[[Harmonization]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Con cáo và Natsu

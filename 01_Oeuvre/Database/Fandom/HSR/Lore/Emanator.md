@@ -6,6 +6,9 @@ lane: personal
 universe: HSR
 canon_layer: official_canon
 status: active
+subject: "emanator"
+predicate: "nguon_suc_manh"
+object: "suc manh cua Path, voi su cho phep cua Aeon"
 aliases: ["令使", "Emanator", "Emanators", "lệnh sứ", "lệch sử", "lenh su", "lech su", "lenh su HSR", "sứ giả của Aeon", "su gia cua Aeon", "Aeon's Emanator"]
 related: ["[[hsr]]", "[[Xipe]]", "[[IX]]", "[[Aha]]"]
 source:
@@ -15,7 +18,7 @@ authority: fandom
 confidence: 0.8
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-03
+last_updated: 2026-12-07
 ---
 
 # Lệnh sứ (令使) — Emanator

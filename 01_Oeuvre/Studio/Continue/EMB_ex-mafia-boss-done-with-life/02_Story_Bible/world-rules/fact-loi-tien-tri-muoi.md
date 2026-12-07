@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "loi-tien-tri"
+predicate: "nguoi_thu_muoi"
+object: "Vongola Decimo"
 aliases: ["loi tien tri", "prophecy", "muoi", "ten", "tenno", "hoang de duoc hua", "emperor promised", "an emperor shall come", "borne on a throne", "Vongola Decimo", "thu muoi la Decimo", "som hai the he", "two generations early", "bo dem the he", "loi tien tri Sawada", "which Sawada"]
 related: ["[[sawada-tu-te]]", "[[rule-ten-sawada]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[musashi]]", "[[kyuuto]]", "[[kimiko]]", "[[fact-loi-flame]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, prophecy, load-bearing]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 revision: "dot 7 — sua lon: thu muoi = Vongola Decimo"
 ---
 

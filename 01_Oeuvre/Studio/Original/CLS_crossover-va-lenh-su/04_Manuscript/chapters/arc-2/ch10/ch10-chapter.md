@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 10
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.phainon]
 aliases: ["chuong 10 arc 2 CLS", "chương 10 arc 2 CLS", "ch10 arc 2 CLS zh", "第十章 第一个早晨", "ban thu tieng Trung ch10 arc 2 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.35
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第十章　第一个早晨

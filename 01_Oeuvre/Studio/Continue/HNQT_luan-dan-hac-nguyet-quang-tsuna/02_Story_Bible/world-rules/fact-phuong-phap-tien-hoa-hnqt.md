@@ -6,6 +6,9 @@ lane: personal
 project: HNQT
 canon_layer: fic_explicit
 status: active
+subject: "phuong-phap-tien-hoa"
+predicate: "co_che"
+object: "dung chu linh doi cau truc linh hon, nhoi chu luc ngoai vao"
 aliases: ["phuong phap tien hoa", "进化", "tien hoa nguoi thuong thanh chu thuat su", "doi cau truc linh hon", "bom chu luc ngoai lai", "thi nghiem tre em", "最佳的进化人选", "nhao linh hon"]
 related: ["[[nguoi-dan-ong-tien-hoa-hnqt]]", "[[mahito-hnqt]]", "[[le-te-ngu-tam-gia-hnqt]]", "[[tsuna-dau-mahito-hnqt]]", "[[hook-ban-linh-vuc-lam-the-nao-hnqt]]", "[[tsuna-la-muc-tieu-thuc-hnqt]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-14
+last_updated: 2026-12-07
 ---
 
 # Phương pháp "tiến hoá" — biến người thường thành kẻ có chú lực

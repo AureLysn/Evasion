@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn1-02"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.irisviel]
 language: zh
 aliases: ["pn1-02 ban DeepSeek nhap", "phiên ngoại Irisviel DeepSeek", "反派战争 番外二 一家人 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·二 一家人

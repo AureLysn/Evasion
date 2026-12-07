@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "dong-ho-diem-3"
+predicate: "y_nghia"
+object: "het yama thu ba, gio linh hon di lai"
 aliases: ["yama", "yāma", "gio thu ba", "third yama", "3 gio sang", "dong ho diem 3", "witching hour", "gio linh hon", "vi sao 3 gio", "clock struck 3", "gio ma"]
 related: ["[[author-notes]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/00_Overview/drop-point|drop-point]]", "[[indra]]", "[[maro]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/kawahira|kawahira]]", "[[ke-cuop-co-dau]]", "[[ai-o-sessha]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[le-cuoi-cao]]", "[[tsuna-dam-phan-kawahira]]", "[[emb-chot-sau-p2-ch2]]", "[[yama-canh-gio-an-do]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, worldbuilding, drop-point]
-last_updated: 2026-09-16
+last_updated: 2026-12-07
 ---
 
 # Vì sao **đồng hồ điểm 3** ở đúng câu cuối

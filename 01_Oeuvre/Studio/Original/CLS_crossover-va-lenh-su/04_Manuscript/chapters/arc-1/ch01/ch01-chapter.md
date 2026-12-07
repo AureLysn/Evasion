@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 1
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill, character.CLS.jason-todd]
 aliases: ["chuong 1 CLS", "chương 1 CLS", "ch1 arc 1 CLS", "chuong 1 CLS ban tieng Trung", "ch01 CLS zh", "箭 CLS", "第一章 箭", "ban thu tieng Trung ch01 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第一章　箭

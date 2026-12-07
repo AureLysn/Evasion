@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 1
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.robin]
 aliases: ["chuong 1 arc 3 CLS", "chương 1 arc 3 CLS", "ch01 arc 3 CLS zh", "第一章 余音", "ban thu tieng Trung ch01 arc 3 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第一章　余音

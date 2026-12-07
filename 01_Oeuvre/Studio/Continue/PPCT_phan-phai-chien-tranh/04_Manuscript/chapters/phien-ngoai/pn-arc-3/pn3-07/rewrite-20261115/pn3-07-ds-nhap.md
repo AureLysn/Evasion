@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn3-07"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.dazai]
 language: zh
 aliases: ["pn3-07 ban DeepSeek nhap", "phiên ngoại chuyện cũ DeepSeek", "反派战争 番外二十 旧事 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·二十 旧事

@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "kyouya"
+predicate: "quan_he_voi_tsuna"
+object: "anh em ho"
 aliases: ["fact Kyouya", "fact Hibari Kyouya", "fact anh em ho", "cousin", "quan he Tsuna Kyouya", "nguoi nha"]
 related: ["[[ao3-comments]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Kyouya là **anh em họ** của Tsuna

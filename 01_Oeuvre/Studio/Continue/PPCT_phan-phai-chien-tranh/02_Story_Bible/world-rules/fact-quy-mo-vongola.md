@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "vongola"
+predicate: "pham_vi_nghiep_vu"
+object: "Anh + Y + Luong Ha chua toi 10%"
 aliases: ["quy mo Vongola PPCT", "Bo Gia cua ca the gioi", "整个世界的教父", "ruou vang Vongola", "葡萄管理", "lua dung de trong nho"]
 related: ["[[vongola]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[ruou-vongola-va-quy-mo]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/reborn|reborn]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Quy mô và đời sống của Vongola theo lời Tsuna và Dazai

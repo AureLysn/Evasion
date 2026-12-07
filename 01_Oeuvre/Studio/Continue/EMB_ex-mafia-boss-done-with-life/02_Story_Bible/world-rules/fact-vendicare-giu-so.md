@@ -7,6 +7,9 @@ project: EMB
 branch: aurel-main
 canon_layer: branch_locked
 status: active
+subject: "vendicare"
+predicate: "giu_ho_so"
+object: "co (luat cua nhanh)"
 aliases: ["Vendicare giu so", "so dang ky Vindice", "ho so tre bi lay di", "kho luu tru Vendicare", "records of what was taken and not returned"]
 related: ["[[Vindice]]", "[[Vindice-Prison]]", "[[Bermuda-von-Veckenschtein]]", "[[hook-bermuda-to-mo]]", "[[hook-dua-tre-saint-exavier]]", "[[fact-sanctuary]]"]
 source:
@@ -18,7 +21,7 @@ always_load: false
 load_for: [planner, writer]
 tags: [d/fanfic, k/note, p/personal]
 legacy_tags: [canon]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Vendicare giữ sổ — **luật của nhánh này, không phải của canon**

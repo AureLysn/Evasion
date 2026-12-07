@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: fic_explicit
 status: active
+subject: "dazai"
+predicate: "ma_luc"
+object: "rat thap"
 aliases: ["ma luc Dazai thap", "mach ma thuat nhu Shirou", "Tsuna song nho dia mach Fuyuki", "魔力特别少", "补魔 PPCT"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[hook-bo-sung-ma-luc]]", "[[fact-tsuna-khong-thang-noi-archer]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Dazai có rất ít ma lực; Tsuna dựa vào địa mạch Fuyuki

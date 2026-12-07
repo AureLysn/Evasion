@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "kimiko"
+predicate: "chi_kawahira_toi"
+object: "tsuna (dem den tam)"
 aliases: ["dem den tam", "count to eight", "duoi thu chin", "ninth tail", "loi Kimiko noi voi Kawahira", "yeu cau thu hai", "second request", "tenko", "vi sao Kawahira cho o Namimori", "Kimiko biet truoc"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/kawahira|kawahira]]", "[[kimiko]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[fact-loi-tien-tri-muoi]]", "[[rule-ten-sawada]]", "[[fact-kimiko-amenokagami]]", "[[fact-kimiko-arcobaleno]]", "[[eienzakuramura]]", "[[author-notes]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, load-bearing, prophecy]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # **"Đếm đến tám"** — Kimiko đã chỉ Kawahira tới đúng Tsuna

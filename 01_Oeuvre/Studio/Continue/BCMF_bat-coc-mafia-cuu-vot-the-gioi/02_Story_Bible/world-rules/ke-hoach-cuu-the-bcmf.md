@@ -6,6 +6,9 @@ lane: personal
 project: BCMF
 canon_layer: fic_explicit
 status: active
+subject: "y-thuc-the-gioi-conan-bcmf"
+predicate: "ke_hoach_cuu_the"
+object: "nguoi nam da tang thoi gian sap lai truc thoi gian"
 universe: none
 aliases: ["ke hoach cuu the", "da tang thoi gian", "da tang khong gian", "Sach tien hoa"]
 related: ["[[crossover-bcmf]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/BSD/Power_System/The-Book|The Book (canon)]]"]
@@ -16,7 +19,7 @@ authority: original_author
 confidence: 0.95
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-28
+last_updated: 2026-12-07
 ---
 
 # Kế hoạch cứu thế của hai ý thức thế giới

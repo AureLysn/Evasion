@@ -6,6 +6,9 @@ lane: personal
 project: BCMF
 canon_layer: fic_explicit
 status: active
+subject: "tokyo-the-gioi-conan"
+predicate: "so_an_mang_moi_nam"
+object: "hon 1.000 (so lieu 2022)"
 universe: CONAN
 aliases: ["ty le an mang", "20 vu mot ngay", "1000 vu 2022", "an mang bat thuong"]
 related: ["[[h-an-mang-bat-thuong-bcmf]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/CONAN/Lore/Beika-Murder-Rate|Beika Murder Rate (canon)]]"]
@@ -16,7 +19,7 @@ authority: original_author
 confidence: 0.85
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-28
+last_updated: 2026-12-07
 ---
 
 # Tần suất án mạng ở Tokyo thế giới Conan

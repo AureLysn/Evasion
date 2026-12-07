@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 4
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill, character.CLS.jason-todd]
 aliases: ["chuong 4 CLS", "chương 4 CLS", "ch4 arc 1 CLS", "ch04 CLS zh", "第四章 幸福手术", "ban thu tieng Trung ch04 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第四章　幸福手术

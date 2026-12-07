@@ -6,6 +6,9 @@ lane: personal
 project: HNQT
 canon_layer: fic_explicit
 status: active
+subject: "manga-du-tan-thien"
+predicate: "mo_khi"
+object: "hoan thanh nhiem vu 1 (Ch5)"
 aliases: ["manga du tan thien", "余烬篇", "Du Tan thien", "Ember arc", "咒x回战特别篇", "dien dan", "论坛", "三次网友", "jjxx", "tac gia manga", "khung ma-de", "马赛克", "dien dan HNQT", "forum HNQT", "285", "晋江小熊", "外网情报师"]
 related: ["[[rule-tang-dien-dan-hnqt]]", "[[fact-he-thong-hac-nguyet-quang-hnqt]]", "[[he-thong-va-dien-dan-hnqt]]", "[[satoru-tinh-trong-linh-vuc-hnqt]]", "[[hook-mat-cua-tsuna-hnqt]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-14
+last_updated: 2026-12-07
 ---
 
 # Manga 「余烬篇」 và diễn đàn

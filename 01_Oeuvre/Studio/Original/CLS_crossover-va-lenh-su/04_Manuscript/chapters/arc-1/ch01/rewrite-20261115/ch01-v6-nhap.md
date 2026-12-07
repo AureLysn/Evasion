@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 1
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill, character.CLS.jason-todd]
 aliases: ["ch01 ban 6 nhap", "chương 1 bản 6 nháp", "第一章 箭 ban 6"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第一章　箭

@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn4-01"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.tsuna]
 language: zh
 aliases: ["pn4-01 ban DeepSeek nhap", "phiên ngoại bạn của vua DeepSeek", "反派战争 番外二十五 王的朋友 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·二十五 王的朋友

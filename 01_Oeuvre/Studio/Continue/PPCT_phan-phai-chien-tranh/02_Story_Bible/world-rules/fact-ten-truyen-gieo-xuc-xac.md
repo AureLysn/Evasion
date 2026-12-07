@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "ten-truyen"
+predicate: "nguon_goc"
+object: "gieo xuc xac"
 aliases: ["ten truyen gieo xuc xac", "反派战争 ten tam", "tac gia xin ten moi", "lich dang cua tac gia PPCT", "tac gia nho 80% dai cuong"]
 related: ["[[PPCT]]", "[[nguyen-tac-phan-phai-chien-tranh]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Tên truyện do gieo xúc xắc; tác giả viết không có đại cương đầy đủ
