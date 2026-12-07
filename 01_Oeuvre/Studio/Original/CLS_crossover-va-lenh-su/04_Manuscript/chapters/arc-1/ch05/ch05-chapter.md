@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 5
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.boothill, character.CLS.jason-todd]
 aliases: ["chuong 5 CLS", "chương 5 CLS", "ch5 arc 1 CLS", "ch05 CLS zh", "第五章 估值", "ban thu tieng Trung ch05 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.4
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第五章　估值

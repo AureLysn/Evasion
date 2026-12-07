@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "nguoi-choi-bo-flame"
+predicate: "ket_cuc"
+object: "mat on dinh roi vo (shatter)"
 aliases: ["vo lo Flame", "shatter", "mat on dinh", "destabilise", "destabilize", "chet vi Flame", "so phan nguoi choi bo Lua", "cha cua Keigo"]
 related: ["[[musashi]]", "[[nana]]", "[[keigo]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[fact-loi-flame]]", "[[sawada-tu-te]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, rule, load-bearing]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Mất ổn định và **vỡ** — cái chết mà nhà Sawada biết rõ

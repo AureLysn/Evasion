@@ -6,6 +6,9 @@ lane: personal
 project: BCMF
 canon_layer: fic_explicit
 status: active
+subject: "beika-cho"
+predicate: "vi_tri_o_the_gioi_khr"
+object: "khu cang"
 universe: CONAN
 aliases: ["Beika thay cang khu", "dia ly lech", "Tokyo khac"]
 related: ["[[beika-cho-bcmf]]"]
@@ -16,7 +19,7 @@ authority: original_author
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-27
+last_updated: 2026-12-07
 ---
 
 # Beika-chō nằm chỗ khu cảng

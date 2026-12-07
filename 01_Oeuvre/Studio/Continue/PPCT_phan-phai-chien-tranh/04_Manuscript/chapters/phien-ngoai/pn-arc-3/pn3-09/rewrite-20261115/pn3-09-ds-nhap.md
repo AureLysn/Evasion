@@ -7,7 +7,7 @@ project: PPCT
 branch: deepseek-20261115
 chapter: "pn3-09"
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.yamamoto, character.PPCT.shoichi, character.PPCT.kyoko, character.PPCT.hibari, character.PPCT.gokudera, character.PPCT.haru, character.PPCT.tsuna-nho]
 language: zh
 aliases: ["pn3-09 ban DeepSeek nhap", "phiên ngoại nhặt đủ một bầu trời DeepSeek", "反派战争 番外二十二 凑齐一片天空 DeepSeek"]
@@ -19,7 +19,7 @@ authority: ai
 confidence: 0.4
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争 番外·二十二 凑齐一片天空

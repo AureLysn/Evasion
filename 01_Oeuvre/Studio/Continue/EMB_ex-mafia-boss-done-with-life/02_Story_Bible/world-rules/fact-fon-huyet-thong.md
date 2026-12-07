@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "fon"
+predicate: "duoc_mien_arcobaleno"
+object: "khong (Kimiko xin cho huyet thong, khong cho gia toc)"
 aliases: ["Fon", "Fon Hibari", "huyet thong Fon", "Wu Chengzi", "Wu Yanli", "Wu Qingyang", "Wu Liying", "Hibari Akanishi", "vi sao Fon khong duoc mien", "lo hong loi hua"]
 related: ["[[indra]]", "[[kyouya]]", "[[kimiko]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/kawahira|kawahira]]", "[[nha-hibari]]", "[[fact-kimiko-arcobaleno]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, lore, crosscheck]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Vì sao Fon **không** được miễn Arcobaleno

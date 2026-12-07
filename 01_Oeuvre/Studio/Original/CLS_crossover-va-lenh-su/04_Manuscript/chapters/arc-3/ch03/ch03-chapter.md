@@ -6,7 +6,7 @@ lane: personal
 project: CLS
 chapter: 3
 canon_layer: planned
-status: draft
+status: archived
 language: zh
 pov: [character.robin]
 aliases: ["chuong 3 arc 3 CLS", "chương 3 arc 3 CLS", "ch03 arc 3 CLS zh", "第三章 面孔", "ban thu tieng Trung ch03 arc 3 CLS"]
@@ -17,7 +17,7 @@ source:
 authority: ai
 confidence: 0.35
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # 第三章　面孔

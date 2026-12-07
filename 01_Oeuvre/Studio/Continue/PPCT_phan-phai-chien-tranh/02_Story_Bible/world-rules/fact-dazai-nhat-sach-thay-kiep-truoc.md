@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "dazai"
+predicate: "thay_trong_sach"
+object: "ky uc kiep truoc, khong phai the gioi chinh"
 aliases: ["Dazai nhat sach", "cuon sach PPCT", "［书］ PPCT", "thay ky uc kiep truoc", "捡到书", "Dazai mo ve kiep truoc"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[dazai-kiep-truoc]]", "[[dazai-mang-ky-uc-kiep-truoc]]", "[[hook-dazai-mo-tiep-kiep-truoc]]", "[[The-Book]]", "[[20260913-doi-chieu-canon]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Dazai nhặt được "cuốn sách", không thấy thế giới chính mà thấy ký ức kiếp trước

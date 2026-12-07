@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "nhan-mare-cua-tsuna"
+predicate: "nang_luc"
+object: "mot phan quan trac the gioi song song"
 aliases: ["nhan Mare PPCT", "马雷戒指", "nang luc quan trac the gioi song song", "8兆亿个平行世界", "8 trieu ty the gioi song song", "第二法 PPCT"]
 related: ["[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/tsuna|tsuna]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/byakuran|byakuran]]", "[[hook-nhan-mare-trong-tay-tsuna]]", "[[hook-saber-xem-the-gioi-song-song]]", "[[fact-vat-pham-tren-nguoi-tsuna]]", "[[Tri-ni-sette]]", "[[Second-Magic]]", "[[Byakuran-Gesso]]", "[[20260913-doi-chieu-canon]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Nhẫn Mare trên tay Tsuna mang một phần năng lực quan trắc thế giới song song

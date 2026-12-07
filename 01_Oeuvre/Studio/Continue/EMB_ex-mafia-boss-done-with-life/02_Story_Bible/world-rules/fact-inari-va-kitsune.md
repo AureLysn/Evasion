@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: fic_explicit
 status: active
+subject: "nguoi-mang-lua"
+predicate: "tho"
+object: "ba tang: Hi-no-Kami cua Y chi, kami bao tro Flame, Inari-Okami"
 aliases: ["Inari", "Inari-Okami", "kitsune trong EMB", "foxfire", "kitsunebi", "than lua", "Kagutsuchi", "Taisha duy nhat", "coi Inari", "than bao tro Flame", "tuc dang co dau cho yako", "yokai co that"]
 related: ["[[sawada-tu-te]]", "[[musashi]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/characters/tsuna|tsuna]]", "[[indra]]", "[[nagi]]", "[[ke-cuop-co-dau]]", "[[ai-o-sessha]]", "[[ong-tre]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/EMB_ex-mafia-boss-done-with-life/02_Story_Bible/locations/namimori|namimori]]", "[[le-cuoi-cao]]", "[[fact-dem-den-tam]]", "[[emb-chot-sau-p2-ch2]]", "[[kitsune-no-yomeiri]]", "[[kitsune-phan-loai]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, worldbuilding, load-bearing]
-last_updated: 2026-09-16
+last_updated: 2026-12-07
 ---
 
 # Inari và kitsune — khung tôn giáo của cả thế giới Flame Nhật

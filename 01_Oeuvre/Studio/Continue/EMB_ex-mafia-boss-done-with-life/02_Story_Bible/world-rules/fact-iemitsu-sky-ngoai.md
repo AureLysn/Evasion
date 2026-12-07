@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "iemitsu"
+predicate: "tu_cach_voi_sanctuary"
+object: "Sky ngoai, khong phai cu dan Namimori"
 aliases: ["fact Iemitsu", "fact Sawada Iemitsu", "fact foreign Sky", "Sky ngoai", "khong phai cu dan"]
 related: ["[[ao3-comments]]", "[[fact-sanctuary]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Iemitsu là **Sky ngoại**, không phải cư dân Namimori

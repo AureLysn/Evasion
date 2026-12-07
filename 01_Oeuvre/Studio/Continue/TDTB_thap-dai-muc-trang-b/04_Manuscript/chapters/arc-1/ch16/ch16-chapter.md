@@ -7,7 +7,7 @@ project: TDTB
 branch: aurel-main
 chapter: 16
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.TDTB.sawada-tsunayoshi-tdtb, character.TDTB.yamamoto-takeshi-tdtb, character.TDTB.suzuki-kenichi-tdtb]
 language: zh
 title: "装B的第十六天"
@@ -15,7 +15,7 @@ aliases: ["chuong 16 TDTB", "ban viet lai ch16 TDTB", "装B的第十六天", "de
 related: []
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 ※本章为同人续写，非原作者乐博所写。

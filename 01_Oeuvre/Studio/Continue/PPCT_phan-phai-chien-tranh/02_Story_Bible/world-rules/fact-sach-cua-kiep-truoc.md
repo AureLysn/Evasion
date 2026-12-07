@@ -6,6 +6,9 @@ lane: personal
 project: PPCT
 canon_layer: author_confirmed
 status: active
+subject: "sach-cua-dazai-osamu"
+predicate: "tac_gia"
+object: "dazai-kiep-truoc"
 aliases: ["sach cua kiep truoc", "Nhan gian that cach la sach Dazai kiep truoc viet", "Chiec hop Pandora PPCT", "人间失格 设定", "潘多拉盒子 设定", "trich van hoc PPCT"]
 related: ["[[dazai-kiep-truoc]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Continue/PPCT_phan-phai-chien-tranh/01_Project-canon/notes/phan-biet-cung-ten|phan-biet-cung-ten]]"]
 source:
@@ -15,7 +18,7 @@ authority: original_author
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-09-13
+last_updated: 2026-12-07
 ---
 
 # Sách của nhà văn Dazai Osamu được thiết lập là sách Dazai kiếp trước viết

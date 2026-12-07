@@ -7,14 +7,14 @@ project: PPCT
 branch: aurel-main
 chapter: 41
 canon_layer: planned
-status: draft
+status: archived
 pov: [character.PPCT.kiritsugu]
 language: zh
 aliases: ["chuong 41 PPCT", "ban nhap tieng Trung ch41", "lau dai trong ban nhap", "反派战争41 viet tiep"]
 related: []
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 【太纲无差】反派战争41

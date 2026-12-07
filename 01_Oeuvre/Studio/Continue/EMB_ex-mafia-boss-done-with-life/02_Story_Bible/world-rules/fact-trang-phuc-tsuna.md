@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: author_confirmed
 status: active
+subject: "tsuna"
+predicate: "trang_phuc_thuong_ngay"
+object: "kimono va yukata kieu cat nu"
 aliases: ["trang phuc Tsuna", "kimono", "yukata", "female cut", "y phuc", "cach an mac"]
 related: ["[[ao3-comments]]"]
 source:
@@ -16,7 +19,7 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
 legacy_tags: [fact, author-confirmed]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Trang phục thường ngày của Tsuna

@@ -8,7 +8,7 @@ branch: aurel-main
 arc: omake
 chapter: 0
 canon_layer: draft_hypothesis
-status: draft
+status: archived
 pov: [Byakuran, Izuku]
 target_words: 3000
 aliases: ["ngoai truyen 01", "omake 01", "The Other One", "canon Izuku xuyen vao UNTCH", "hai Izuku gap nhau", "ban thu giong dau tien"]
@@ -20,7 +20,7 @@ authority: ai
 confidence: 0.0
 always_load: false
 tags: [d/fanfic, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Omake 01 — *The Other One*

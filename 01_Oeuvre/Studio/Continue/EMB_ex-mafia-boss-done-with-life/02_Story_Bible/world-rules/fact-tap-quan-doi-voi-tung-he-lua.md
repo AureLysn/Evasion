@@ -6,6 +6,9 @@ lane: personal
 project: EMB
 canon_layer: project_locked
 status: locked
+subject: "namimori"
+predicate: "tap_quan_rieng_cho_tung_he_lua"
+object: "co"
 decided_at: 2026-09-20
 decided_by: user
 aliases: ["tap quan doi voi tung he lua", "Namimori doi pho voi Flame the nao", "cai xo o Taki", "doc mot Cloud nhu doc thoi tiet", "truyen thong ngon lua Namimori", "vi sao thi tran khong so"]
@@ -19,7 +22,7 @@ always_load: true
 load_for: [writer, planner, reviewer]
 tags: [d/fanfic, k/note, p/personal]
 legacy_tags: [load-bearing, flame]
-last_updated: 2026-11-21
+last_updated: 2026-12-07
 ---
 
 # Namimori có **tập quán ứng xử riêng cho từng hệ lửa**
