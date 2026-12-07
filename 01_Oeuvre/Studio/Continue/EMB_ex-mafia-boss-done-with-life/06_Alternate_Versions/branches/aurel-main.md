@@ -9,7 +9,7 @@ canon_layer: branch_locked
 status: active
 inherits:
   from_project: EMB
-  up_to_chapter: "p2-ch2"
+  up_to_chapter: "p2-ch1"
 preserve: ["dich den nam 18 tuoi", "loi tien tri = Vongola Decimo", "hai dong Sawada va luat dat ten rieng", "he danh xung Flame", "loi Tsuna nam trong cay sakaki", "hai loi hua cua Kimiko", "Namimori la Sanctuary", "Indra la Guardian dau tien"]
 allowed_expansion: ["noi dung 567 ke hoach", "nhan vat moi dong tu te theo luat chu so", "yokai hoac than linh o sessha", "pha he dong Sawada Ieyasu", "Xanxus Vindice Arcobaleno Fon Shouichi theo tag AO3", "Sukunabikona qua cua Reborn", "co the lich an tu chu thich thuc vat"]
 forbid: ["Tsuna tro thanh Vongola Decimo", "viet Tsuna nhu nguoi tot bung", "dat Tsuna vao danh sach nguoi duoc cuu", "Iemitsu co arc chuoc toi", "chon lai bo Guardian canon tru Kyouya", "viet Kawahira theo canon KHR", "em dash", "dung canh cho mot qua trinh thay doi dai hoac ben trong mot hanh dong lon", "phong an Flame viet nhu bao ve vung ve", "nghi le dan gian chi de trang tri"]
@@ -122,6 +122,6 @@ Nhánh này kế thừa **toàn bộ** fact `fic_explicit` và `author_confirmed
 
 ## Kế thừa chi tiết
 
-Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` lấy từ chương nguồn cuối trong drop-point. Danh sách cũ, giữ nguyên văn:
+Trường `inherits` đổi sang dạng map ngày 2026-12-07 (rà cấu trúc lô 2, [[04-lanes]] §2.3). Mốc `up_to_chapter` là vạch xuất phát viết tiếp, cuối `p2-ch1` ([[emb-chot-sau-p2-ch2]]); `p2-ch2` đăng sau nhưng xảy ra trước (Aurel, 2026-12-07). Danh sách cũ, giữ nguyên văn:
 
 - Studio/Continue/EMB_ex-mafia-boss-done-with-life — toan bo fact fic_explicit va author_confirmed
