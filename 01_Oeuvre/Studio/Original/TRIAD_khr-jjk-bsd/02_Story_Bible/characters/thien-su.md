@@ -15,12 +15,12 @@ authority: user
 confidence: 0.95
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-12
+last_updated: 2026-12-08
 ---
 
 # Thiên sư bị trục xuất — SI OC *(ô 6, tri thức nền)*
 
-**Chưa có tên.** Nữ, 16 tuổi. Nhân vật gốc, không thuộc fandom nào. ✅ **Đã xác nhận
+**Chưa có tên.** Nữ, ~~16~~ **14 tuổi, vừa chạy khỏi tông môn** (08/12/2026, [[quyet-dinh-08-12]] D1). Nhân vật gốc, không thuộc fandom nào. ✅ **Đã xác nhận
 06/09/2026** (Aurel): có thể xem là một phiên bản của persona **AureLysn**, mang một phần
 tính cách giống — xem `/areas/aurelysn.md`. Chưa dựng bản biến thể riêng ở `Personas/`; đây
 vẫn là việc để ngỏ, không tự làm khi chưa được yêu cầu.

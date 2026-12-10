@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.65
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-11-18
+last_updated: 2026-12-08
 ---
 
 # Dazai Osamu (BSD)
@@ -62,7 +62,7 @@ Quy ước nguồn: "Wikipedia", "Baidu", "trang chính thức", "manga-tantei" 
 
 | Tuổi | Sự kiện | Nguồn | Mức |
 |---|---|---|---|
-| **14** | Tự sát hụt, được đưa đến **Mori** (khi đó là bác sĩ chui của Mafia). Cùng đêm, Mori giết thủ lĩnh đời trước; Dazai là **nhân chứng duy nhất** cho "di chúc" truyền ngôi. | Trích đoạn BSD Wiki + trích đoạn trang Nhật; Baidu (14: tự sát, Mori cứu) | [?] — **chưa rõ tác phẩm gốc nào kể** |
+| **14** | Tự sát hụt, được đưa đến **Mori** (khi đó là bác sĩ chui của Mafia). Cùng đêm, Mori giết thủ lĩnh đời trước; Dazai là **nhân chứng duy nhất** cho "di chúc" truyền ngôi. | Trích đoạn BSD Wiki + trích đoạn trang Nhật; Baidu (14: tự sát, Mori cứu); 08/12/2026: BSD Wiki dẫn manga ch.30 | [C] — xem *Bổ sung 08/12/2026* |
 | **15** | Vụ **Arahabaki** ở Suribachi, gặp **Chuuya**; chính thức vào Port Mafia. | Wikipedia (*Dazai, Chuuya, Fifteen*); Wikipedia *season 3* tập 1–3 (Dazai 15 tuổi làm nhân chứng cho Mori); Baidu | [C] |
 | **16** | **Xung đột Long Đầu** (Dragon Head Conflict); gặp Oda và Ango. | Chỉ Baidu | [?] |
 | **16–18** | Lên **cán bộ trẻ nhất**; nhận **Akutagawa**. **Nguồn vênh nhau:** Baidu ghi **17**; một snippet tiếng Nhật ghi "khi đó **18** tuổi" (có thể là tuổi lúc đang giữ chức ở Hắc Thời Đại, không phải tuổi lên chức); [[Akutagawa-Ryunosuke]] ghi Dazai nói **hôm tuyển Akutagawa là hôm vừa lên cán bộ**, và Akutagawa ~14 → Dazai ~16 nếu chênh 2 tuổi. | Baidu; trích đoạn trang Nhật; note Akutagawa | [?] — **đừng khoá một con số** |
@@ -103,7 +103,7 @@ Quy ước nguồn: "Wikipedia", "Baidu", "trang chính thức", "manga-tantei" 
 Dị năng **Nhân gian thất cách** (人間失格, *Ningen Shikkaku*): **vô hiệu mọi dị năng bằng cách chạm**. [C] — Wikipedia (*"completely nullify any supernatural ability by touch"*); manga-tantei (chạm vào dị năng hoặc người dùng dị năng thì chặn được). Tên lấy từ tiểu thuyết của nhà văn thật, **phần đó thuộc `Library/`**.
 
 - Baidu thêm: hắn **điều khiển được nhịp tim**, tự dừng tim được [?]. Chưa rõ chương, **có thể không liên quan tới dị năng**.
-- Nháp AI cũ ghi rằng dị năng **chặn cả dị năng chữa trị** lên chính hắn. **Chưa kiểm trong đợt này** [?]. Cần một cảnh canon (chương/tập) trước khi dựa vào.
+- Nháp AI cũ ghi rằng dị năng **chặn cả dị năng chữa trị** lên chính hắn. **Chưa kiểm trong đợt này** [?]. Cần một cảnh canon (chương/tập) trước khi dựa vào. *(08/12/2026: đã có nguồn, xem **Bổ sung 08/12/2026**.)*
 
 Độ tin nguồn: "chạm là vô hiệu" 0.85; phần còn lại 0.4.
 
@@ -153,15 +153,40 @@ Dị năng **Nhân gian thất cách** (人間失格, *Ningen Shikkaku*): **vô 
 - Manga chương 1: trôi trên **sông Tsurumi**, được Atsushi kéo lên, trách bị phá vụ tự tử "sạch sẽ"; ví trôi mất; đãi Atsushi **chazuke** bằng tiền Kunikida; đêm ở **nhà kho phía Tây quận 15** vô hiệu hoá hổ trắng, đề nghị nhận Atsushi vào Cơ quan. [C]
 - Cho nhốt **Q** sau một vụ làm nhiều người Cảng chết (xem [[Yumeno-Kyusaku]]); là cách duy nhất đã biết để chặn Dogra Magra. [C]
 
+## Bổ sung 08/12/2026 — đêm Mori soán vị, và phạm vi của No Longer Human
+
+Nguồn: bungostraydogs.fandom.com, đọc văn bản trang bằng trình duyệt trong app ngày 08/12/2026. Chưa lật bản in; số chương
+là do wiki dẫn.
+
+**Đêm soán vị** ([Synopsis](https://bungostraydogs.fandom.com/wiki/Osamu_Dazai/Synopsis),
+[Mori/Relationships](https://bungostraydogs.fandom.com/wiki/%C5%8Cgai_Mori/Relationships),
+[Fifteen ch.1](https://bungostraydogs.fandom.com/wiki/Fifteen_Chapter_1))
+
+- Dazai **14 tuổi**, được đưa đến Mori như bệnh nhân vừa tự sát hụt; **cùng đêm** Mori giết thủ lĩnh cũ, Dazai là nhân chứng
+  duy nhất. Wiki dẫn **manga ch.30** [C]. Mốc này thay mức [?] của bảng ở mục 2
+- Sự việc xảy ra **trước** vụ Arahabaki **một năm**: mở đầu *Fifteen*, Dazai 15 tuổi và Mori vừa mới lên [C]
+- Lúc đó Dazai **chưa phải thành viên Port Mafia**, chỉ được Mori giữ bên mình. Cậu nhận làm thành viên **trong lúc điều tra
+  vụ Arahabaki** [C]
+
+**No Longer Human** ([trang năng lực](https://bungostraydogs.fandom.com/wiki/No_Longer_Human))
+
+- Luôn bật, cần **tiếp xúc da**; vô hiệu năng lực của **bất kỳ ai hắn chạm** (wiki dẫn ch.1), và mọi năng lực **chạm vào hắn**,
+  kể cả khi hắn đang bị trói, trong suốt thời gian chạm (ch.9) [C]
+- **Trị liệu của [[Akiko-Yosano]] không tác dụng** lên hắn (wiki dẫn ch.50, câu wiki viết là "apparently"); khi bị thương
+  hắn phải chữa theo y học thường (ch.47) [C]
+- Ngoại lệ ở LN *55 Minutes*: lúc tim ngừng thì năng lực tắt, có một khe rất ngắn lúc cận tử để năng lực khác tác dụng [C]
+- Chỉ vô hiệu thứ là **dị năng**: không chặn được suy luận của Ranpo (LN *Entrance Exam*) hay hình dạng của Lovecraft (ch.31) [C]
+- 🔴 Chạm để dập **Ô Trọc** (Corruption) của [[Nakahara-Chuuya]]: **chưa khoá được số chương/tập** trong đợt này [?]
+
 ## Giới hạn / chưa xác minh
 
 - **BSD Wiki không đọc trực tiếp được** trong đợt này; mọi ý "trích đoạn BSD Wiki" là **tóm tắt của công cụ tìm kiếm**. pixiv 百科, atwiki, Namuwiki đều **403**. ja.wikipedia (trang nhân vật) không thử lại, vì note Akutagawa ghi 404.
 - **Không đọc được bản in** manga, LN *Hắc Thời Đại*, *Entrance Exam*, *Fifteen*, *太宰を拾った日*. Câu trăng trối của Oda là **trích qua trang tổng hợp** và **bản dịch fan**. Nguồn tổng hợp thoại (animemanga33) gắn **câu trăng trối** vào anime **tập 24** (Dazai nhớ lại), vì vậy vị trí gốc trong LN/anime *Hắc Thời Đại* **chưa khoá**.
-- **Thiếu số chương/tập cho:** mốc 14 tuổi; tuổi lên cán bộ; khoảng 2 năm ẩn mình (ngoài LN *Entrance Exam*); câu Dazai bảo Akutagawa là Atsushi giỏi hơn; màn "ma cà rồng" của Chuuya; câu ch.37 (chỉ nguồn cộng đồng); câu Dazai với Ango.
+- **Thiếu số chương/tập cho:** tuổi lên cán bộ; khoảng 2 năm ẩn mình (ngoài LN *Entrance Exam*); câu Dazai bảo Akutagawa là Atsushi giỏi hơn; màn "ma cà rồng" của Chuuya; câu ch.37 (chỉ nguồn cộng đồng); câu Dazai với Ango.
 - **Lệch tuổi Akutagawa ↔ Dazai lúc tuyển:** note này và [[Akutagawa-Ryunosuke]] **chưa khớp**, vì Baidu ghi 17 còn đường tính kia ra ~16. Không sửa note kia ở đây, chỉ ghi lại.
 - **Mori dàn xếp cái chết của Oda** và **kết cục Dazai trong BEAST**: kiến thức của mình, **chưa tra trong đợt này**.
 - Manga đang ra, **chương 129+**. Mọi thứ sau khoảng **ch.~110** mình biết mỏng, và có thể đã đổi sau mốc kiến thức 06/2026.
-- Nháp [[dazai-canon-draft]] (và bản gốc `personal-bulk:fiction-sources/BSD/raw/dazai-canon.md`) chỉ dùng để **đặt câu hỏi**, không làm bằng chứng cho note này. Mấy ý của nháp **chưa tìm được nguồn**: "chuyên tra tấn", "dựng hệ thống giám sát cho tổ chức", danh hiệu "Hắc ám ám sát giả", và "chặn cả dị năng chữa trị". **Đừng coi là canon.**
+- Nháp [[dazai-canon-draft]] (và bản gốc `personal-bulk:fiction-sources/BSD/raw/dazai-canon.md`) chỉ dùng để **đặt câu hỏi**, không làm bằng chứng cho note này. Mấy ý của nháp **chưa tìm được nguồn**: "chuyên tra tấn", "dựng hệ thống giám sát cho tổ chức", danh hiệu "Hắc ám ám sát giả". **Đừng coi là canon.** ("Chặn cả dị năng chữa trị" đã có nguồn 08/12/2026.)
 - 🔵 **Cho `Library/`, không cho fandom:** nhà văn Dazai Osamu, tiểu thuyết *人間失格* và Ōba Yōzō; nhà văn Oda Sakunosuke; nhà văn Sakaguchi Ango. Wikipedia còn ghi quan hệ Dazai–Akutagawa trong BSD **đảo ngược** sự ngưỡng mộ của nhà văn Dazai thật với nhà văn Akutagawa thật. Chuyện ngưỡng mộ đó cũng là kiến thức đời thực.
 
 ## Fic nào dùng theo hướng nào

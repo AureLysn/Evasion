@@ -9,7 +9,7 @@ status: active
 aliases: ["canon TRIAD", "luat the gioi TRIAD", "MOC canon TRIAD"]
 related: ["[[TRIAD]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/_MOC|Characters/_MOC]]"]
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-08
 ---
 
 # MOC — TRIAD / canon
@@ -27,7 +27,7 @@ không lặp lại ở đây.
 
 ## Đội và quan hệ
 
-- [[doi-chinh]] — bảy chức năng, thang kiểm soát ghép đội, luật tách đội `always_load`
+- [[doi-chinh]] — bảy chức năng, ghép đội (đăng ký ở sảnh, [[quyet-dinh-ghep-doi]]), luật tách đội `always_load`
 - [[quan-he-ba-tieu-diem]] — đường cong sáu nhịp, ba bậc quan hệ `always_load`
 
 ## Tông và quy mô

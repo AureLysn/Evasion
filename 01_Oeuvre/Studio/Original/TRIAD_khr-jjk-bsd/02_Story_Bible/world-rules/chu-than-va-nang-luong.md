@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: true
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-05
+last_updated: 2026-12-08
 ---
 
 # Chủ thần và guồng máy
@@ -41,6 +41,8 @@ Nói gọn: người chơi bị bắt đi làm không công, và còn nguy hiể
 **= khả năng làm cho mọi chuyện khác đi** — không phải sức mạnh thô, mà khả năng khiến một kết
 cục đã định đi hướng khác. Đây là lý do lấy được cả Dazai (yếu thể chất, nhưng biết gạt đúng
 một cái cần). Hệ điểm chính là năng lượng, tính theo con số `[A]`.
+
+**Tích phân = năng lượng** `[A]` (Aurel, 08/12/2026, [[quyet-dinh-08-12]] D3): "nó là cùng một cái, tên là do chủ thần đặt và hình tượng hóa qua hệ thống giao nhiệm vụ". Người chơi nhận tích phân (điểm thưởng) khi qua phó bản và tiêu nó ở sảnh chính: thuê phòng, đồ ăn, vật phẩm hồi phục, đạo cụ; **thời gian ở sảnh chính cũng tốn tích phân**. Muốn có tích phân thì phải vào phó bản ([[dai-cuong-aurel-20261208-note]]).
 
 ## Vì sao cách hạ chủ thần không phải đánh `[T]`
 

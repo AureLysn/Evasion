@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.7
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-11-13
+last_updated: 2026-12-09
 ---
 
 # Sawada Tsunayoshi — canon
@@ -155,6 +155,81 @@ kế sai lầm"), và cái tên "Neo Vongola Primo" ở cuối truyện là tên
 *Ứng viên phụ chưa đánh giá:* Ch.379–389, khi nhà bị Vindice tấn công, Iemitsu bị thương và Nana
 nhập viện. Ch.389: Tsuna về nhà và **lo cho vết thương của bố** 🟢.
 
+## Bổ sung 08/12/2026 — trước Reborn, phong ấn, Hyper Intuition
+
+Nguồn: reborn.fandom.com, đọc văn bản trang bằng trình duyệt trong app ngày 08/12/2026. Vẫn **chưa lật manga**; 🟢 ở đây là
+số chương hoặc tập do wiki nêu.
+
+**Trước khi Reborn đến** (trang chương 1, [That Guy From Italy](https://reborn.fandom.com/wiki/That_Guy_From_Italy))
+
+- Ch.1: Tsuna bị bóng đập vào mặt, đội thua vì cậu, cậu **bị bắt dọn sân** và nghe người ta gọi "Dame-Tsuna". Kyoko là lý do
+  duy nhất để đến trường; thấy Mochida thì cậu bỏ về sớm 🟢
+- Trang nhân vật: bạn học **và cả giáo viên** trêu cậu hễ có dịp vì điểm kém và tính nhát; cậu hay tự nghi ngờ, bỏ cuộc,
+  trốn tiết 🟡 *(không gắn số chương)*. Chuyện ép dọn sân là mức nặng nhất tìm được trước Reborn; **không thấy** cảnh
+  hành hung 🔴
+- 🔴 **Không tìm thấy** cảnh nào trước khi Reborn đến mà Tsuna an ủi, che chở, hay phản ứng trước người khác gặp nạn hoặc
+  khóc. Phần trước Reborn chỉ là đoạn đầu Ch.1. Không tìm thấy không đồng nghĩa canon không có
+
+**Phong ấn của Nono**
+
+- [Trang nhân vật](https://reborn.fandom.com/wiki/Tsunayoshi_Sawada): hồi nhỏ Tsuna vô tình phát lửa, Timoteo phong lại; có
+  gỡ nhờ Reborn hay không thì **không rõ** 🟡 *(không gắn chương)*
+- [Trang Synopsis](https://reborn.fandom.com/wiki/Tsunayoshi_Sawada/Synopsis): ghi rõ là chuyện **"trong anime"**, dẫn
+  **tập 58** (phong **tạm thời**, mong Tsuna khỏi dính mafia) 🟡
+- 🔴 **Không tìm được chương manga nào** cho việc phong ấn. Cơ chế gỡ phong ấn: chưa xác minh
+
+**Hyper Intuition**
+
+- [Trang năng lực](https://reborn.fandom.com/wiki/Vongola_Hyper_Intuition): manga debut **Ch.79**, anime **tập 26**. Ch.79
+  ([Blood of the Vongola](https://reborn.fandom.com/wiki/Blood_of_the_Vongola_(chapter))): sau Rebuke Bullet, Reborn giải
+  thích huyết thống Vongola thức dậy; Tsuna nhận ra ảo ảnh của Mukuro 🟢
+- **Trước đạn:** trang năng lực nêu giả thuyết rằng việc Tsuna nhìn thấu các màn cải trang của Reborn là do linh cảm này
+  (kèm dẫn databook *Vongola 77*, tr.21, nhưng chính wiki gọi đó là phỏng đoán) 🟡. Wiki cũng ghi không rõ năng lực có từ
+  lúc sinh hay tự thức dậy, và Tsuna chỉ lộ dấu hiệu ở tuổi thiếu niên 🟡
+- 🔴 Chưa tìm được cảnh linh cảm cụ thể nào, có số chương, **trước khi** có đạn Dying Will
+
+## Góc nhìn fan (phân tích 08/12/2026)
+
+> ⚠️ **Không phải canon.** Ý kiến và khẳng định của người viết fan, tóm tắt bằng lời mình. `#NN` là số dòng trong [[phan-tich-fan-20261208]]. Loại: **[DG]** diễn giải của fan · **[DK]** dữ kiện canon bài nêu · **[GT]** giả thuyết fanon. 🟡 = theo bài fan, chưa đối chiếu chương.
+
+- [DG] Trước Reborn: nhút nhát, hay lùi, tự bỏ cuộc vì làm gì cũng hỏng; đời tẻ và không ai để ý, nhưng chưa tới mức muốn chết. — #05; #06 §8–9
+- [DG] Cô độc của Tsuna là bị đẩy vào, không phải tính thích một mình; trước đó thiếu hẳn chỗ dựa mà cậu cần để mạnh lên. — #06 §9, §11
+- [DG] Trước Reborn, Tsuna không phải mẫu nạn nhân khuôn sáo: cậu tự tìm khe chuồn (bỏ trực nhật, lấy cớ đi vệ sinh để trốn thách đấu Mochida, bỏ chạy khỏi đàn anh đòi tiền) và không lấy lòng ai. Theo #14 chương 020, bạn học chủ yếu thờ ơ, mỉa mai, cô lập chứ ít ra tay, dù tác giả vẫn coi đó là bắt nạt nặng; chương 005 cùng blog lại nói bắt nạt kéo dài từ tiểu học. #16 chương 032 nói sau khi Reborn đến, bắt nạt leo thang, có lúc bị đánh. — #14 chương 020; #14 chương 005; #16 chương 032
+- [DK] Bị ép dọn dẹp thì bỏ về sớm: khớp Ch.1 ở mục bổ sung 08/12 phía trên (🟢). — #13; #14 chương 020; #16 chương 032
+- [DG] Khi bị gây sự cậu thường chạy hoặc né, hiếm khi đứng chết trân (khái quát của bài). — #13; #14 chương 020; #16 chương 032
+- [DK] 🟡 Biệt danh Dame-Tsuna có từ tiểu học; bài suy ra việc bắt nạt cũng bắt đầu từ đó (phần suy ra là [GT]). — #14 chương 005
+- [DG] Theo bài, “phế” của Tsuna nằm ở thể thao và điểm số do bỏ tiết và tâm lý, không phải đầu óc; Dying Will chỉ bộc lộ năng khiếu sẵn có (kiếm đạo, sử 100 điểm, bóng chuyền). Canon vẫn ghi cậu kém điểm, thể thao, may mắn, nên đừng đọc thành “thiên tài ẩn” (fanon, xem [[trope-fandom-khr]]). — #14 chương 003
+- [DG] **Ngạo / tự tôn:** một bài hỏi liệu có chút kiêu hãnh trong việc cậu không cho thế giới quyền lấy đi mạng ai, kể cả mạng mình. — #10
+- [DG] **Ngạo / tự tôn:** mỗi Sky đều có phần tự phụ, ở Tsuna là về bạn bè; vẻ ngoài ôn hoà nhưng nhiều lần tự quyết một mình (Kokuyo, tranh nhẫn, tương lai, huỷ nhẫn, giả chết, Đại chiến Đại diện). — #08
+- [DG] Ý ngược lại: cậu không đủ kiêu để nghĩ mình đang “cứu” người khác, không có phức cảm cứu thế. — #13; #03 nói coi người khác là đáng thương cần che chở mới là kiêu
+- [DG] Gắn kiêu với phía người ngoài: nghĩ cậu nhất định cần được cứu mới là kiêu; cậu cần bạn đồng hành. — #14 chương 007
+- [DG] Phản xạ đầu của Tsuna trước người gặp nạn là lý trí: tìm người có khả năng hơn (Reborn, cứu hộ, người lớn), chỉ khi cách đó hỏng mới tự xông vào (sư tử, đứa bé ở biển, Yamamoto, Enma). Reborn đẩy đúng lúc cậu đang chuẩn bị, không tạo ra việc đó. — #14 chương 023
+- [DK] 🟡 Tsuna chỉ tỏ tình với Kyoko trong trạng thái Dying Will; không tặng quà, không hẹn, không thân mật; việc chủ động duy nhất vì Kyoko là đi học. — #14 chương 003; chương 021
+- [DG] Reborn là bên nhượng bộ Tsuna nhiều hơn; vẻ “Tsuna nghe lời” là do Reborn đoán trước lựa chọn của cậu. Bẫy OOC: viết Tsuna sợ hoặc phục tùng Reborn, kể cả bản mười năm sau. — #14 chương 003
+- [DG] Tsuna nhìn ra bị lừa nhưng vẫn mềm lòng (“bộ ba tội phạm”, Fuuta); không bao giờ muốn làm boss dù khó từ chối lời nhờ. — #13 chương 003
+- [DG] Cậu quyết định chậm, do dự, không thích phát tiết cảm xúc, nhưng cuối cùng luôn tự nói ra lựa chọn; Reborn chỉ làm cậu nói điều đã có sẵn. — #06 §3, §4
+- [DG] Sau trận cậu lo cho người vừa bị đánh bại (Mukuro bị Vindice bắt, Nono bị thương sau Xanxus), nhưng trong trận lập trường tuyệt đối; cậu không có khái niệm “nguyên tội”. — #06 §11
+- [DG] Tsuna biết nếu mình khóc thì mẹ sẽ hỏi, nhưng không muốn kể lý do, nên không tìm mẹ an ủi; chỉ chủ động nhào vào lòng Reborn ở Future và Simon. — #11
+- [DG] Có sức mạnh vẫn không trả thù kẻ từng bắt nạt, không đòi hỏi người dưới theo tư cách boss; chỉ ép chính mình. — #01; #06 §11; #16 chương 032
+- [DG] Bản tính không đổi suốt truyện, kể cả bản mười năm sau; chỉ học cách dùng sức cho đúng bản tính. — #06 §11; #10
+- [DK] 🟡 Trong cảnh Yamamoto nhảy lầu, Tsuna nói cậu chưa từng muốn chết dù bị coi là phế hay thất bại; câu fandom hay viện nhất, bài không dẫn chương. — #10; #14 chương 004, 007, 021
+- [DG] Dying Will chỉ sống lại khi có hối hận, nên kịch bản “Tsuna tự kết thúc” là OOC; tác giả vẫn thừa nhận cậu có khuynh hướng liều mạng mình vì người khác. — #10
+- [DK] 🟡 Reborn nhận xét ở Future arc: Tsuna “không thể thành anh hùng”, tầm nhìn nhỏ, chỉ bảo vệ người mình thấy. — #06 §11
+- [DG] Trạng thái Hyper Dying Will là cùng một người, bình tĩnh cưỡng bức, không phải nhân cách thứ hai. — #06 §11; #19
+- [DG] Mệt vì hết trận này đến trận khác, ai cũng cần cậu cứu, trong khi cậu không thích đánh nhau. — #06 §11
+- [DG] Ẩn dụ con sò: Tsuna nuốt và tiêu hoá đau khổ thành “ngọc” thay vì quay ra làm đau người khác. Người viết có thể chỉ khen ngọc (bao dung) hoặc thương phần thịt bị rách; bài cảnh báo hình tượng này soi ra mong muốn của chính người viết. — #20
+- [DK] 🟡 Lời phẫn nộ “không tha” đầu tiên là với Reborn, trong chuyện trò quay súng có Kyoko; ước mơ thuở nhỏ là robot khổng lồ (#08 thêm “để bảo vệ mọi người”; #03 và #13 nói truyện không hề nói là để bảo vệ mẹ, và đoán chỉ vì thấy ngầu; phỏng vấn Kyoko chép trong #16 chương 028 cũng nhắc ước mơ này). — #03; #13; #08; #16 chương 028
+- [DK] 🟡 **Tuổi:** một bài tính rằng đầu manga Tsuna mới 12 tuổi 8 tháng và chưa đủ 15 khi hết Đại chiến Đại diện. Mâu thuẫn với mốc 14 hay dùng: chưa đối chiếu. — #13
+- [DK] 🟡 **Danh sách khuyết điểm ở Ch.15** (bệnh của Sọ): sợ bóng tối, không dám đi vệ sinh một mình ban đêm, sợ bướm đêm, tuần nào cũng ngã, bơi tệ nhất, chưa từng được 100 điểm; một dòng “không xác nhận được tên cha mẹ”, mà #16 đọc là dấu hiệu cha mẹ và con xa cách ([DG]). #13 lưu ý một mục hay bị dịch sai: đúng là “bị đàn em gọi thẳng tên”. — #13 chương 004 §1; #16 chương 022
+- [DK] 🟡 Xếp hạng của Fuuta: Tsuna cuối bảng chạy nhanh, sức mạnh, trí tuệ (khoảng 86.202 người của 872 gia tộc; tác giả tự nghi số liệu dịch sai). — #13 chương 001 §20
+- [DK] 🟡 **Xưng hô** của Tsuna cố định sau khi đã gọi: “Dino-san”, “Gokudera-kun”, “Yamamoto”, “Kyoko-chan”, “Haru” (không hậu tố), tên trơn với người đáng sợ (Mukuro, Xanxus, Reborn); ngoại lệ duy nhất là Squalo, từ “cái tên tóc dài” sang tên trơn rồi thêm “-san” sau lần thăm bệnh viện. — #13 chương 004 §4
+- [DK] 🟡 Vụ ăn quỵt: Tsuna gọi điện về nhà không ai nghe, rồi làm thêm ở tiệm sushi Take ba tháng; bài đọc là con thôi tìm cha mẹ ([DG]). — #03 §23 (= #13 chương 002)
+- [DK] 🟡 Khi Vindice tấn công Nana, phản ứng đầu của Tsuna theo bài là “Iemitsu lại thua” chứ chưa lo cho mẹ; bài đọc đó là dấu hiệu cậu cảm được vị trí của mình trong lòng mẹ ([DG]). Cần đối chiếu Ch.379–389 trước khi dùng. — #14 chương 003
+- [DK] 🟡 **Danh mục lật manga:** khoảng hai mươi cảnh Tsuna tự quyết, có số chương (19, 57, 69, 78, 98, 114, 122, 130, 133, 141, 149, 158, 164, 169, 208, 293, 389, 390, 391); bài phê fic viết Tsuna lưỡng lự quá mức ([DG]). — #16 chương 030
+- [DG] **Hyper Intuition trước viên đạn:** #14 chương 003 cho rằng trực giác chỉ lộ từ Kokuyo, sự lanh lẹ trước đó là khả năng quan sát của riêng cậu; khớp mốc debut Ch.79 ở mục bổ sung phía trên. #13 kể Tsuna tự né đánh lén nhờ trực giác ([DK] 🟡) và đoán trực giác giúp nhìn ra Reborn cải trang, đồ ăn có độc (không dẫn cảnh; wiki chỉ coi là phỏng đoán). — #13; #14 chương 003
+- [GT] **Phong ấn của Nono:** #08 nói về sau có cảnh Nono giải ấn (không dẫn chương) và đoán Nono đã cảm thấy điều gì lúc gặp đầu. #08 trộn manga, anime và kịch truyền thanh nên không biết chi tiết này lấy từ đâu. — #08
+- [DK] 🟡 **Phong ấn của Nono:** #14 chương 003 nói manga không hề nói có phong ấn, đó là chi tiết anime thêm (khớp wiki: tập 58), và phản đối việc đổ cái “phế” cho phong ấn. — #14 chương 003
+
 ## Fanon phổ biến — `canon_layer: fanon`
 
 - **Tsuna là thiên tài giấu tài từ đầu.** Canon không cho thấy vậy: cậu kém thật (điểm, thể thao,
@@ -179,7 +254,7 @@ nhập viện. Ch.389: Tsuna về nhà và **lo cho vết thương của bố** 
   "Farewell, Future" (về nhà gặp lại Nana)
 - 🔴 Cảnh Tsuna nhận ra bạn bè luôn ở bên trong trận với Byakuran: nguồn là tóm tắt anime, cần tìm
   chương manga tương ứng
-- 🔴 Phong ấn của Nono: có trong manga hay chỉ có trong anime
+- 🔴 Phong ấn của Nono: wiki quy cho anime (tập 58), chưa tìm được chương manga; xem mục *Bổ sung 08/12/2026*
 - 🔴 Databook chính thức và phỏng vấn Amano Akira: **chưa tra**. Tầng nguồn thứ 2 và thứ 3 trong
   [[universe|KHR universe]] còn trống
 

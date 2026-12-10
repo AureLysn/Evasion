@@ -31,7 +31,7 @@ BSD). Khi Aurel chốt tên/mã thật: đổi tên thư mục `Studio/Original/
 `id`/`project: TRIAD` → `<MÃ MỚI>` trong mọi note ở đây, và giữ `TRIAD` làm alias (đúng cách
 `EMB` từng giữ `KOHAKU` làm alias sau khi đổi tên).
 
-Ba nhân vật chính: **Tsuna** (KHR) · **Gojo** (JJK) · **Dazai** (BSD) — cả ba 18 tuổi, năng lực
+Ba nhân vật chính: **Tsuna** (KHR) · **Gojo** (JJK) · **Dazai** (BSD) — ~~cả ba 18 tuổi~~ **ở mốc trước canon: Tsuna 14, Gojo 16, Dazai 15** ([[quyet-dinh-08-12]], 08/12/2026), năng lực
 bị áp chế, cùng bị bắt vào hệ "phó bản" của một chủ thần thu năng lượng (không phải người tốt).
 Hai nhân vật gốc thêm vào đội: SI thiên sư bị trục xuất (tri thức nền), pháp y về hưu (khám
 hiện trường). Chi tiết đầy đủ: `sources/thiet-lap-the-gioi.md`.
@@ -66,9 +66,11 @@ câu trả lời của Aurel, không phải bản thân câu trả lời.
 
 Xem [[quyet-dinh-06-09]] (đầy đủ lý do + ràng buộc kéo theo). Tóm tắt:
 
-1. **Gojo 18 tuổi** → mốc ngay lúc Geto trốn chạy; Gojo chỉ quan sát, chưa chủ định vào đội.
+> ⛔ **Mục 1 và 2 dưới đây đã thay 08/12/2026** ([[quyet-dinh-08-12]] D1). Mục 3 còn hiệu lực.
+
+1. ~~**Gojo 18 tuổi** → mốc ngay lúc Geto trốn chạy~~; Gojo chỉ quan sát, chưa chủ định vào đội.
    [[q-tuoi-gojo]]
-2. **Dazai 18 tuổi** → ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia. [[q-moc-dazai]]
+2. ~~**Dazai 18 tuổi** → ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia.~~ [[q-moc-dazai]]
 3. **Người dẫn đường vs người nhảy đội** → giữ cả hai, phân biệt theo bảng đã có.
    [[q-trung-thu-phap]]
 
