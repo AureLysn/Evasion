@@ -5,7 +5,9 @@ scope: project
 lane: personal
 project: TRIAD
 canon_layer: project_locked
-status: locked
+status: superseded
+superseded_by: "quyet-dinh-08-12"
+superseded_at: 2026-12-08
 resolves: [question.TRIAD.q-tuoi-gojo, question.TRIAD.q-moc-dazai, question.TRIAD.q-trung-thu-phap]
 decided_at: 2026-09-06
 aliases: ["quyet dinh 06/09", "tra loi 3 cau hoi chan TRIAD", "chot dot 1 TRIAD"]
@@ -18,10 +20,14 @@ confidence: 1.0
 always_load: false
 tags: [d/fanfic, p/personal]
 legacy_tags: [k/decision]
-last_updated: 2026-09-06
+last_updated: 2026-12-08
 ---
 
 # Quyết định 06/09/2026 — trả lời 3 câu hỏi chặn
+
+> ⛔ **Đã thay 08/12/2026** bởi [[quyet-dinh-08-12]]: mục 1 (Gojo) và mục 2 (Dazai) **không còn hiệu lực**
+> (Aurel đổi tuổi và mốc của cả nhóm, D1). **Mục 3 vẫn đúng**, chép lại ở D5 của note mới. Nội dung dưới
+> đây giữ nguyên để tra lịch sử (bất biến 3).
 
 > Từ thời điểm khoá, đây là sự thật cấp project, ưu tiên cao nhất trong bảng precedence của `TRIAD`.
 

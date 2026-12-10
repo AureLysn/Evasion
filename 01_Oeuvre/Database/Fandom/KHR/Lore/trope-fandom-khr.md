@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.5
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-28
+last_updated: 2026-12-09
 ---
 
 # Trope fandom KHR — bản đồ fanon
@@ -340,6 +340,18 @@ Mỗi dòng mô tả **nước đi**, không chép văn bản.
   thấp các nhân vật quanh Tsuna hay không**. Diễn giải là `impression`.
 
 ---
+
+## Góc nhìn fan (phân tích 08/12/2026)
+
+> ⚠️ **Không phải canon.** Ý kiến và khẳng định của người viết fan, tóm tắt bằng lời mình. `#NN` là số dòng trong [[phan-tich-fan-20261208]]. Loại: **[DG]** diễn giải của fan · **[DK]** dữ kiện canon bài nêu · **[GT]** giả thuyết fanon. 🟡 = theo bài fan, chưa đối chiếu chương.
+
+- [DG] Bảy kiểu làm yếu Tsuna bị phê: sợ và để Reborn điều khiển cả gia tộc; bị giấu để thành “hoa trắng”; hạ sức chiến đấu; “hắc hoá”; ràng buộc rút còn ngoại hình; có sức thì đi trả thù; mọi thứ rút về chuyện bảo vệ mẹ. — #01
+- [DG] “Phế sài” bị phóng đại thành vấp ngã làm hỏng mọi thứ (đó là Dino); trò “trí thông minh bị Nono phong ấn” bị ghét. — #14 chương 003
+- [DG] Hyper Intuition bị thần thánh hoá; chi tiết do cậu tự quan sát bị quy hết cho trực giác; “ra-đa Mukuro” bị lấy làm thật. — #14 chương 003
+- [GT] Lời giải thích của chính tác giả cho “ra-đa Mukuro”: linh hồn Tsuna và Mukuro hợp nhau, và Mukuro xuất hiện nhiều hơn các Mist khác. Thuyết của tác giả, không phải canon. — #14 chương 003
+- [DG] Bắt nạt trong fic thường quá khuôn sáo ở cả hai phía. — #14 chương 020; #16 chương 032
+- [DG] Hồn xuyên vào Tsuna ngầm giả định cậu thay thế được; bài dựng thử bản “sảng văn” (trả thù, lấy cả hai cô, siết kiểm soát đồng minh) để cho thấy Tsuna canon sẽ không làm việc nào. — #06 §11
+- [DG] Dùng Hibari mười năm sau để bào chữa cho Iemitsu, hoặc cho Hibari mang ơn Nana (nội dung anime), bị phản đối. — #16 chương 022
 
 ## 6. Nguồn đã thử *(2026-09-26)*
 

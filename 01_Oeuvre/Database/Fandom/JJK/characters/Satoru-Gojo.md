@@ -15,7 +15,7 @@ authority: fandom
 confidence: 0.6
 always_load: false
 tags: [d/fanfic, k/reference, p/personal]
-last_updated: 2026-10-12
+last_updated: 2026-12-08
 ---
 
 # Satoru Gojo
@@ -34,6 +34,35 @@ last_updated: 2026-10-12
 - Sau arc: trở nên mạnh hơn, đi nhiệm vụ một mình (Geto bị cô lập).
 
 Bản nháp cũ (AI, chưa đối chiếu manga): [[gojo-canon-draft]].
+
+## Trước và trong cao chuyên — bổ sung 08/12/2026 **[fandom]**
+
+Nguồn: jujutsu-kaisen.fandom.com ([nhân vật](https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo),
+[Synopsis](https://jujutsu-kaisen.fandom.com/wiki/Satoru_Gojo/Synopsis),
+[Gojo's Past Arc](https://jujutsu-kaisen.fandom.com/wiki/Gojo%27s_Past_Arc)), đọc văn bản trang ngày 08/12/2026. 🟢 = wiki
+dẫn chương/databook · 🟡 = wiki không gắn chương · 🔵 = suy ra · 🔴 = chưa xác minh.
+
+**Tuổi nhập học**
+
+- Sinh **7/12/1989** (ch.96, fanbook) 🟢. Tháng 8/2006 là học sinh **năm hai** (ch.65) 🟢
+- 🔵 Suy ra vào cao chuyên **tháng 4/2005, khi 15 tuổi** (tròn 16 vào 12/2005). Không nguồn nào đọc được ghi thẳng tuổi
+  nhập học. Fanbook (tr.40–43) chỉ ghi cách nhập học là theo dòng dõi 🟢
+
+**Trước cao chuyên**
+
+- Từ khi sinh ra, cán cân quyền lực đổi và đầu cậu bị treo thưởng hơn một trăm triệu; thợ săn tiền thưởng đều bất lực
+  (ch.96 tr.1–12) 🟢
+- 🔴 Gojo trước cao chuyên nhìn trưởng lão gia tộc hay cao tầng ra sao: **không tìm thấy nguồn**
+- Ý định cải tổ giới chú thuật qua giáo dục được **nói ra** ở **ch.11** (mạch 2018), cùng lúc gọi cao tầng là cặn bã 🟢.
+  🔴 Chương cho thấy ý định ấy **hình thành** lúc nào: chưa khoá
+
+**Cách cư xử với người yếu (Hidden Inventory, 2006)**
+
+- Ch.65: chọc ghẹo Utahime; cãi với Geto về chuyện kẻ mạnh bảo vệ kẻ yếu, suýt đánh nhau 🟢
+- Ch.66–69: đỡ Riko khi cô rơi khỏi khách sạn, giữ vai hộ tống; ch.70: thấy Riko tiếc nên rủ cả nhóm ở lại Okinawa thêm
+  một ngày, dù đang duy trì thuật liên tục 🟢
+- Ch.76: sau khi Riko chết, hỏi Geto có nên giết đám tín đồ không, nói lúc này mình giết cũng chẳng thấy gì 🟢
+- Trang nhân vật nhận xét chung: thờ ơ với người bị cậu coi là yếu, Riko là một trong số ít người yếu cậu thật sự thương 🟡
 
 ## Chưa kiểm
 

@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-05
+last_updated: 2026-12-08
 ---
 
 # Cơ chế chuẩn của thể loại (quy tắc quái đàm / 规则怪谈)
@@ -31,7 +31,7 @@ Chi tiết đầy đủ: `sources/thiet-lap-the-gioi.md` §4.
 - Đạo cụ/kỹ năng mua được, giữ qua phó bản — có giới hạn. **Phần thưởng thì không bị giới hạn.**
 - Cửa hàng bán bốn thứ: kỹ năng · đạo cụ · **đồng đội** · **manh mối** `[T]`.
 - **`hard`: Nhân vật chính không được chết.** Bị thương, thương nặng thì được.
-- **Ba hệ năng lực bị áp chế khá nhiều.** Cả ba 18 tuổi, mốc thời gian lấy giống truyện nguồn.
+- **Ba hệ năng lực bị áp chế khá nhiều.** ~~Cả ba 18 tuổi, mốc thời gian lấy giống truyện nguồn.~~ **Thay 08/12/2026:** cả nhóm ở mốc trước canon (Tsuna 14, Gojo 16, Dazai 15, thiên sư 14), xem [[quyet-dinh-08-12]] D1. Tsuna trước Reborn chưa có lửa để áp chế.
 
 ## Quy tắc viết bảng luật (chuẩn 规则怪谈) `[T]`
 

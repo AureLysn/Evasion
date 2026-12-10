@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-05
+last_updated: 2026-12-08
 ---
 
 # Tsuna (Sawada Tsunayoshi) — KHR
@@ -27,8 +27,8 @@ riêng của truyện này** — chỗ nào lệch khỏi canon, và vì sao.
 
 | | Canon | Truyện này |
 |---|---|---|
-| Tuổi | 14 | **18** |
-| Năng lực | đầy đủ | **bị áp chế khá nhiều** |
+| Tuổi | 14 | ~~18~~ → **14, ngay trước khi Reborn đến** (08/12/2026, [[quyet-dinh-08-12]] D1) |
+| Năng lực | đầy đủ | **bị áp chế khá nhiều** · ⚠️ ở mốc trước Reborn Tsuna chưa có lửa: luật này cần đọc lại; đại cương đặt lần thức tỉnh hoàn toàn ở arc 5 |
 | Số phận | bi kịch — thành boss mafia, một mình vào bóng tối | **KHÔNG bi kịch** — thay bằng cơ chế "càng mạnh càng quên lý do" (2.11 trong luật thế giới), khác kết cục: **cứu được** |
 
 ## Vị trí trong đội
@@ -42,7 +42,8 @@ bị — rủi ro quá tải khi đội bị tách).
   chỗ không nhường, không thương lượng được.
 - Tự nhận không phải người tốt, nhưng **chọn** làm việc tốt — là lựa chọn, không phải bản tính.
 - Ngạo mạn về: **tự tin vì gia đình** — chắc chắn vì đã từng được người ta giữ, nên mặc định
-  mình có quyền làm thế với người khác.
+  mình có quyền làm thế với người khác. ⚠️ Viết cho Tsuna 18 tuổi đã có Vongola; với Tsuna 14 trước
+  Reborn, "gia đình" chỉ còn Nana — cần Aurel đọc lại (hệ quả của [[quyet-dinh-08-12]] D1).
 - Bằng chứng gốc (cảnh Dazai bị đâm): *"Chính là ta có nói có thể chứ?"* — gạt luôn cả hệ thống
   khi nó phán ai "đáng sống hơn".
 

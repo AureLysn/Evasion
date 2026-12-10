@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-06
+last_updated: 2026-12-08
 ---
 
 # Gojo (Gojo Satoru) — JJK
@@ -26,11 +26,14 @@ Canon fandom đầy đủ: `Database/Fandom/JJK/sources/gojo-canon-draft.md`.
 
 | | Canon | Truyện này |
 |---|---|---|
-| Tuổi | ~28 hiện tại / 16–17 ở Hidden Inventory | **18** |
+| Tuổi | ~28 hiện tại / 16–17 ở Hidden Inventory | ~~18~~ → **16, chuẩn bị vào cao chuyên** (08/12/2026, [[quyet-dinh-08-12]] D1) |
 | Năng lực | Limitless + Six Eyes đầy đủ | **bị áp chế khá nhiều** |
-| Vai trò | giáo viên, có học trò | **18 tuổi thì chưa phải giáo viên** |
+| Vai trò | giáo viên, có học trò | **chưa vào cao chuyên, chưa gặp Geto** |
 
-✅ **Đã chốt 06/09/2026** (xem [[q-tuoi-gojo]], [[quyet-dinh-06-09]]): mốc đặt ngay lúc Geto
+⛔ **Đoạn dưới đã thay 08/12/2026** ([[quyet-dinh-08-12]] D1): mốc không còn là "lúc Geto trốn". Giữ
+nguyên văn để tra lịch sử.
+
+~~✅ **Đã chốt 06/09/2026**~~ (xem [[q-tuoi-gojo]], [[quyet-dinh-06-09]]): mốc đặt ngay lúc Geto
 vừa trốn chạy. Gojo **không chủ định gia nhập đội** ở mốc này — chỉ đang đi theo quan sát,
 tự tin tin mình tự xử lý được mọi chuyện dù có chuyện gì xảy ra. Không cần "động cơ về vì
 học trò" ở giai đoạn này — khung động cơ dài hạn (nuôi thế hệ học trò) chỉ tới sau, khi hắn

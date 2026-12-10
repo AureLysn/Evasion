@@ -8,7 +8,7 @@ canon_layer: user_canon
 status: active
 aliases: ["KHR terminology", "thuat ngu canon KHR", "MOC thuat ngu KHR", "canon term KHR"]
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-08-15
+last_updated: 2026-12-08
 ---
 
 # MOC — KHR / Lore
@@ -19,3 +19,4 @@ Template dùng cho thư mục này: `01_Origine/04_Tools/Templates/project/Fact-
 - [[crossover-khr-bsd]] — **fanon**: crossover KHR × BSD, trọng tâm "Tsuna sang BSD" *(28/09/2026)*
 - [[Sky-Attraction]] — **fanon**: "Sky thu hút Element", đã xác minh không phải canon *(chuyển từ `Power_System/` ngày 22/11/2026)*
 - [[ten-tieng-trung-khr]] — bảng đối chiếu tên tiếng Trung từ bộ name KHR của Aurel *(23/11/2026)*
+- [[goc-nhin-fan-canon-khr]] — **fanon**: bài fan nói gì về canon/fanon, Sky, CEDEF *(08/12/2026)*

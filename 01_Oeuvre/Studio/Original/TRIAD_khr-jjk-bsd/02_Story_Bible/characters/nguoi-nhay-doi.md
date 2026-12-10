@@ -15,7 +15,7 @@ authority: user
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-06
+last_updated: 2026-12-08
 ---
 
 # Người nhảy đội — kẻ đưa tin từ bên trong *(chưa vào đội chính)*
@@ -62,8 +62,9 @@ ngay trước mặt và nói chuyện được. Khoá vào tin đồn "những n
 
 ## Vì sao phó bản 3–4 là đúng chỗ
 
-Lúc đó đội đã ở bậc 2 của thang kiểm soát ghép đội (mua được đạo cụ giữ 2 người cùng nhóm) —
-đủ hiểu hệ thống để thấy sợ đúng cách khi biết có người băng qua được giữa các phó bản.
+Lúc đó đội đã đăng ký thành một đội ở sảnh từ cuối sân sàng lọc ([[quyet-dinh-ghep-doi]]; bản trước
+ghi "bậc 2 của thang kiểm soát ghép đội, mua được đạo cụ giữ 2 người cùng nhóm", thang đó đã thay
+08/12/2026) — đủ hiểu hệ thống để thấy sợ đúng cách khi biết có người băng qua được giữa các phó bản.
 
 ## Còn để mở
 

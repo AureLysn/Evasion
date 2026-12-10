@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: true
 tags: [d/writing, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-08
 ---
 
 # Premise — (chưa đặt tên, mã tạm TRIAD)
@@ -26,7 +26,12 @@ thiết kế phần lớn qua `nguon-aurel-tra-loi.md` trước khi hệ thống
 
 ## Log line
 
-Ba thiếu niên 18 tuổi từ ba thế giới khác nhau — Tsuna (KHR), Gojo (JJK), Dazai (BSD) — bị một
+> **Sửa 08/12/2026** ([[quyet-dinh-08-12]] D1): ba người là **trẻ con ở mốc trước canon**, không còn
+> "18 tuổi" — Tsuna 14 (trước khi Reborn đến), Gojo 16 (trước cao chuyên), Dazai 15 (trước khi Mori soán
+> vị). Arc 10 đưa họ về, rồi canon mới bắt đầu. Đại cương 10 arc: [[dai-cuong-aurel-20261208-note]].
+> Câu dưới giữ nguyên văn cũ để tra lịch sử.
+
+Ba thiếu niên ~~18 tuổi~~ từ ba thế giới khác nhau — Tsuna (KHR), Gojo (JJK), Dazai (BSD) — bị một
 chủ thần thu năng lượng bắt ngẫu nhiên vào hệ "phó bản": các thế giới đã hoặc sắp chết, phải
 giải xong bí ẩn của mỗi phó bản trong đúng thời gian sự kiện diễn ra để sống sót và (nếu giải
 trọn) cứu cả thế giới đó. Thất bại thì mất mạng thành NPC/dinh dưỡng/boss xoá ký ức. Nguy cơ
@@ -41,19 +46,23 @@ xưng hô đánh dấu chuyển bậc quan hệ...), ghi rõ trong [[TRIAD-raw|l
 
 ## Ba nhân vật chính (đã khoá)
 
-Cả ba: 18 tuổi, năng lực bị áp chế khá nhiều so với canon gốc, cùng một đội, chia đều góc nhìn
-(không ai là nhân vật chính duy nhất).
+Cả ba: ~~18 tuổi~~ **ở mốc trước canon** (08/12/2026), năng lực bị áp chế khá nhiều so với canon gốc,
+cùng một đội, chia đều góc nhìn (không ai là nhân vật chính duy nhất). ⚠️ Tsuna 14 trước Reborn chưa có
+lửa để áp chế: luật áp chế cần đọc lại cho cậu ([[quyet-dinh-08-12]] D1, hệ quả chưa có lời đáp).
 
 - **Tsuna** (KHR) — Sky Flame, Hyper Intuition. Canon gốc là bi kịch (một mình đi vào bóng tối);
   **truyện này KHÔNG bi kịch** — thay bằng cơ chế 2.11 (càng mạnh càng quên lý do), cứu được.
-- **Gojo** (JJK) — Six Eyes + Limitless. Mốc: ngay lúc Geto vừa trốn chạy, Gojo chưa chủ
-  định gia nhập đội, chỉ quan sát (chốt [[quyet-dinh-06-09]]).
-- **Dazai** (BSD) — No Longer Human. Mốc: ngay sau cái chết của Oda, vừa trốn khỏi Port
-  Mafia (chốt [[quyet-dinh-06-09]]).
+  **Mốc (08/12/2026): 14 tuổi, ngay trước khi Reborn đến.** Thức tỉnh lửa hoàn toàn ở arc 5.
+- **Gojo** (JJK) — Six Eyes + Limitless. **Mốc (08/12/2026): 16 tuổi, chuẩn bị vào cao chuyên.**
+  ~~Mốc: ngay lúc Geto vừa trốn chạy, Gojo chưa chủ định gia nhập đội, chỉ quan sát (chốt
+  [[quyet-dinh-06-09]]).~~ Đã thay.
+- **Dazai** (BSD) — No Longer Human. **Mốc (08/12/2026): 15 tuổi, Mori chuẩn bị soán vị Port Mafia.**
+  ~~Mốc: ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia (chốt [[quyet-dinh-06-09]]).~~ Đã thay.
 
 ## Hai nhân vật gốc thêm vào đội
 
-- **Thiên sư bị trục xuất** (SI OC) — ô 6, tri thức nền. Biết cấm thuật, đang tự đốt mình.
+- **Thiên sư bị trục xuất** (SI OC) — ô 6, tri thức nền. Biết cấm thuật, đang tự đốt mình. **14 tuổi,
+  vừa chạy khỏi tông môn** (08/12/2026).
 - **Pháp y về hưu** (OC) — ô 2, khám hiện trường. Gần "ô 7" (neo người thường) nhất trong đội.
 
 ## Tông
@@ -75,4 +84,4 @@ tiêu mỗi chương 2.000–3.000 → **2.000–3.500 từ** (nới trần 12/0
 
 ## Còn treo
 
-3 câu hỏi chặn ban đầu đã chốt ([[quyet-dinh-06-09]]). Sau reset 21/11/2026, mọi việc của đại cương và arc mở lại.
+3 câu hỏi chặn ban đầu đã chốt ([[quyet-dinh-06-09]], nay `superseded` trừ mục 3). Sau reset 21/11/2026, mọi việc của đại cương và arc mở lại; từ 08/12/2026 đại cương 10 arc của Aurel là nền ([[dai-cuong-aurel-20261208-note]], [[quyet-dinh-08-12]]).

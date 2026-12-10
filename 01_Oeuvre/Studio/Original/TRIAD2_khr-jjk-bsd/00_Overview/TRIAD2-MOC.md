@@ -1,0 +1,33 @@
+---
+id: moc.TRIAD2.overview
+type: info
+scope: project
+project: TRIAD2
+lane: personal
+canon_layer: project_locked
+status: active
+aliases: ["TRIAD2-MOC", "Bản đồ TRIAD2"]
+related: ["[[_OEUVRE-MOC]]", "[[TRIAD2]]"]
+tags: [d/writing, k/note, p/personal]
+last_updated: 2026-12-09
+---
+
+# TRIAD2 — Bản đồ dự án (sáng tác gốc)
+
+- Note project: [[TRIAD2]]
+- Nguồn: [[thiet-lap-20261209-note]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/01_Project-canon/source-index|source-index]]
+- Premise: [[spark]] (lời Aurel nguyên văn) · [[premise]]
+- Quyết định: [[quyet-dinh-tuoi-mo-dau]] · [[ending-target]] · [[quyet-dinh-vai-tro-phan-bien]]
+- Nhân vật: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/characters/tsuna|Tsuna]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/characters/gojo|Gojo]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/characters/dazai|Dazai]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/characters/thien-su|thiên sư]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/characters/phap-y|pháp y]]
+- Luật thế giới: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/world-rules/chu-than-co-che|chu-than-co-che]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/world-rules/pho-ban-co-che|pho-ban-co-che]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/world-rules/dong-bang-va-thuong-tich|dong-bang-va-thuong-tich]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/world-rules/tich-phan-va-dao-cu|tich-phan-va-dao-cu]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/world-rules/nang-luc-trong-tro-choi|nang-luc-trong-tro-choi]] (lô 2, Aurel duyệt 10/12/2026)
+- Địa điểm và tổ chức (lô 3, Aurel duyệt 10/12/2026): [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/locations/sanh-chinh|sanh-chinh]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/locations/khu-vuc-cho|khu-vuc-cho]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/locations/chien-truong-cuoi|chien-truong-cuoi]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/organizations/lien-minh-nguoi-choi|lien-minh-nguoi-choi]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/organizations/tong-mon-thien-su|tong-mon-thien-su]]
+- Bí mật (lô 4, Aurel duyệt 10/12/2026): [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/secrets/s-cam-thuat-dot-ky-uc|s-cam-thuat-dot-ky-uc]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/secrets/s-qua-khu-phap-y|s-qua-khu-phap-y]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/secrets/s-thien-su-bi-truy-duoi|s-thien-su-bi-truy-duoi]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/secrets/s-sanh-la-ong-hut|s-sanh-la-ong-hut]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/secrets/s-ban-the-chu-than|s-ban-the-chu-than]] · móc truyện: `03_Development/tracker/` (12 note `hook`)
+- Quan hệ: `02_Story_Bible/relationships/` (9 note) · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character map]]
+- Câu hỏi mở: [[q-thien-su-la-ai]] · [[q-phap-y-la-ai]] · [[q-nguoi-nhay-doi-la-ai]] · [[q-chu-than-la-gi]] · [[q-arc-10-the-gioi-dung-hop]]
+- Phản biện bước 1–4 (Claude và Antigravity, gộp): [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-buoc-1-4|phan-bien-buoc-1-4]] (31 câu, chờ Aurel)
+- Phản biện bước 4 (Claude và Antigravity, gộp 10/12/2026): [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-buoc-4|phan-bien-buoc-4]] (12 mục chung, 4 mục riêng; Aurel duyệt tạm phần sửa 10/12/2026; 9 câu chờ Aurel)
+- Phản biện cao trào arc 10 (Claude và Antigravity, gộp): [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-arc10-cao-trao|phan-bien-arc10-cao-trao]] (đã dừng 09/12/2026; điều đã chốt nằm ở chu-than-co-che 17–25 và a10-01; chi tiết chờ dàn ý arc 10)
+- Chương 1 (bản nháp, chưa chốt): ý chính [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-y-chinh|ch01-y-chinh]] · bản Claude [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter|ch01-chapter]] · bản Antigravity [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-agy|ch01-chapter-agy]] · bản Sonnet [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-sonnet|ch01-chapter-sonnet]] · **bản ghép** [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-ghep|ch01-chapter-ghep]] (nền Sonnet, qua phản biện, chờ Aurel) · thử tiếng Anh: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-en-sonnet|ch01-chapter-en-sonnet]], [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-en-opus|ch01-chapter-en-opus]] · thử tiếng Trung: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-zh-sonnet|ch01-chapter-zh-sonnet]], [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-zh-opus|ch01-chapter-zh-opus]], [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/04_Manuscript/chapters/arc-01/ch01/ch01-chapter-zh-deepseek|ch01-chapter-zh-deepseek]] (đã qua phản biện, chờ Aurel) · đối chiếu mù A/B, gộp: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-ch01|phan-bien-ch01]] (chờ Aurel)
+- Khung ba hồi: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/structure/three-act-outline|three-act-outline]] (Aurel duyệt tạm) · dàn ý arc 1: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/arcs/arc-01-sang-loc|arc-01-sang-loc]] (cấp arc, Aurel duyệt tạm)
+- Dòng sự kiện: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story map]] (36 sự kiện `planned`, `03_Development/timeline/`)
+- Văn phong: [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/style/targets|targets]] · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/02_Story_Bible/style/ai-tells|ai-tells]]
