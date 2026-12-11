@@ -8,7 +8,7 @@ canon_layer: user_canon
 status: active
 aliases: ["KHR characters", "nhan vat canon KHR", "MOC nhan vat KHR", "canon character KHR"]
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-28
+last_updated: 2026-12-11
 ---
 
 # MOC — KHR / characters
@@ -45,8 +45,7 @@ last_updated: 2026-09-28
 - [[05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Spanner|Spanner]] — thợ máy Mosca, kính áp tròng X-Burner; phần hiện tại **chưa có nguồn** *(link đủ đường dẫn vì PPCT có `spanner.md`)*
 - [[Basil]] — CEDEF, đệ tử Iemitsu, Flame Mưa, nói giọng cổ; Team Colonnello · *chỉ snippet*
 - [[Fran]] — đệ tử Mukuro, Team Verde ở hiện tại; 🔴 **canon không cho mốc vào Varia**; **không có cảnh Mukuro nhập thân Fran**
-- [[Rokudo-Mukuro]] — phần nhập xác, **và** (gộp 28/09) nhận dạng chung: Thủ hộ Sương mù, Estraneo, Vindice, Lục Đạo Luân Hồi: Trident + Possession Bullet, nhập nhiều thân cùng lúc, thân thật ở lại; Chrome
-- [[Mukuro-Rokudo]] — bản cũ, `status: superseded`; nội dung đã gộp vào [[Rokudo-Mukuro]] ngày 28/09/2026, giữ làm hồ sơ
+- [[Rokudo-Mukuro]] — phần nhập xác và nhận dạng chung: Thủ hộ Sương mù, Estraneo, Vindice, Lục Đạo Luân Hồi: Trident + Possession Bullet, nhập nhiều thân cùng lúc, thân thật ở lại; Chrome
 - [[05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Fon|Fon]] — Arcobaleno Bão; và câu hỏi họ hàng với nhà Hibari
 - [[Uni]] — Arcobaleno Sky đời ba, boss Giglio Nero; gửi ký ức tương lai về quá khứ; Team Uni
 

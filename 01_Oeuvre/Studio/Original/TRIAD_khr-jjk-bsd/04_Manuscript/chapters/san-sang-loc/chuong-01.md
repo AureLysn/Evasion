@@ -6,9 +6,7 @@ lane: personal
 project: TRIAD
 chapter: 1
 canon_layer: planned
-status: superseded
-superseded_by: chplan.TRIAD.chuong-01-aurel-viet-lai
-superseded_at: 2026-09-12
+status: archived
 pov: ["character.TRIAD.dazai", "character.TRIAD.gojo", "character.TRIAD.tsuna", "character.TRIAD.phap-y", "character.TRIAD.thien-su"]
 word_count: 2000
 word_count_target: "2000-3000"
@@ -22,15 +20,13 @@ confidence: 0.6
 always_load: false
 tags: [d/writing, p/personal]
 legacy_tags: [k/chapter]
-last_updated: 2026-11-21
+last_updated: 2026-12-11
 ---
 
 
-> ⛔ **SUPERSEDED 12/09/2026 — đây KHÔNG còn là chương 1 chính thức.**
-> Bản canon là [[chuong-01-aurel-viet-lai]] (Aurel tự viết lại 11/09/2026). File này giữ lại
-> nguyên trạng theo invariant 3 (không xoá) — nó là bản nháp đầu do AI + Aurel dựng 02/09/2026,
-> và là mốc để đối chiếu xem Aurel đã đổi những gì. **Không dùng file này làm ngữ liệu đo
-> `style/signature.md`** — văn phong ở đây là văn AI.
+> **Lưu trữ, không phải canon.** Bản nháp đầu của chương 1 (AI + Aurel, 02/09/2026). Aurel viết lại chương này
+> ngày 11/09/2026 ([[chuong-01-aurel-viet-lai]]); từ reset 21/11/2026 không chương nào ở đây còn là canon.
+> Giữ làm mốc đối chiếu trong bảng số đo văn phong. **Không dùng làm ngữ liệu đo `style/signature.md`.**
 > **Ghi chú nạp vault 06/09/2026, cập nhật cùng ngày:** file gốc có một lựa chọn treo — pháp
 > y/thiên sư dùng đại từ trung tính vì giới tính chưa chốt lúc viết (02/09). Giới tính đã chốt
 > (xem [[phap-y]]: nam · [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/thien-su|thien-su]]: nữ) và Aurel đã quyết cách xử lý đại từ trong văn bản:

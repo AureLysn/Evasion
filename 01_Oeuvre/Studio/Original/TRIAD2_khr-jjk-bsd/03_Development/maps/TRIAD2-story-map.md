@@ -7,7 +7,7 @@ project: TRIAD2
 canon_layer: planned
 status: active
 aliases: ["story-map-triad2", "story map TRIAD2", "ban do cot truyen TRIAD2"]
-related: ["[[TRIAD2]]", "[[premise]]", "[[ending-target]]", "[[Story-Map]]"]
+related: ["[[TRIAD2]]", "[[premise]]", "[[ending-target]]", "[[01_Origine/04_Tools/Templates/continuity/Story-Map-Template|Story-Map]]"]
 last_updated: 2026-12-09
 ---
 

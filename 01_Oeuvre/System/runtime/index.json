@@ -1418,10 +1418,6 @@
    "05_Evasion/01_Oeuvre/Studio/Continue/BCMF_bat-coc-mafia-cuu-vot-the-gioi/02_Story_Bible/secrets/s-mukuro-nhap-fran-bcmf.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/BCMF_bat-coc-mafia-cuu-vot-the-gioi/03_Development/tracker/h-mukuro-tinh-than-bi-thuong-bcmf.md"
   ],
-  "mukuro rokudo": [
-   "05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Mukuro-Rokudo.md",
-   "05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Rokudo-Mukuro.md"
-  ],
   "muoi doi mat a a a": [
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/03_Development/timeline/events/gokudera-den-nhat-tdtb.md",
    "05_Evasion/01_Oeuvre/Studio/Continue/TDTB_thap-dai-muc-trang-b/03_Development/tracker/h-gokudera-thay-livestream-tdtb.md"
@@ -2922,7 +2918,7 @@
   ]
  },
  "built": "2026-12-11",
- "count": 1809,
+ "count": 1806,
  "missing_aliases": [],
  "notes": [
   {
@@ -2986,7 +2982,7 @@
     "thoai tag moi luot kho doc"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/chapter-writing-rules-audit-20261011.md",
    "project": "",
    "scope": "global",
@@ -2997,7 +2993,7 @@
     "k/note"
    ],
    "type": "info",
-   "words": 1247
+   "words": 1254
   },
   {
    "aliases": [
@@ -11577,7 +11573,7 @@
     "nhan vat canon khr"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-28",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/_MOC.md",
    "project": "",
    "scope": "universe",
@@ -11589,7 +11585,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 891
+   "words": 870
   },
   {
    "aliases": [
@@ -12515,35 +12511,6 @@
   },
   {
    "aliases": [
-    "Mukuro-Rokudo ban trung da gop"
-   ],
-   "always_load": false,
-   "authority": "fandom",
-   "canon_layer": "official_canon",
-   "confidence": 0.7,
-   "id": "character.mukuro-rokudo",
-   "keys": [
-    "character mukuro rokudo",
-    "mukuro rokudo",
-    "mukuro rokudo ban trung da gop"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-09-28",
-   "path": "05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Mukuro-Rokudo.md",
-   "project": "",
-   "scope": "universe",
-   "status": "superseded",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/reference",
-    "p/personal"
-   ],
-   "type": "character",
-   "words": 490
-  },
-  {
-   "aliases": [
     "Sawada Nana (canon KHR)",
     "沢田 奈々",
     "me cua Tsunayoshi Sawada",
@@ -12642,7 +12609,8 @@
     "Six Paths of Reincarnation",
     "六道輪廻",
     "Luc Dao Luan Hoi",
-    "Mukuro Vendicare"
+    "Mukuro Vendicare",
+    "Mukuro-Rokudo"
    ],
    "always_load": false,
    "authority": "fandom",
@@ -12668,7 +12636,7 @@
     "憑依弾"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-18",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Rokudo-Mukuro.md",
    "project": "",
    "scope": "universe",
@@ -12680,7 +12648,7 @@
     "p/personal"
    ],
    "type": "character",
-   "words": 900
+   "words": 874
   },
   {
    "aliases": [
@@ -70433,11 +70401,12 @@
     "ban do nhan vat triad2",
     "character map",
     "character map triad2",
-    "note triad2 character map"
+    "note triad2 character map",
+    "triad2 character map"
    ],
    "lane": "personal",
    "last_updated": "2026-12-10",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map.md",
+   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map.md",
    "project": "TRIAD2",
    "scope": "project",
    "status": "active",
@@ -70461,11 +70430,12 @@
     "ban do cot truyen triad2",
     "note triad2 story map",
     "story map",
-    "story map triad2"
+    "story map triad2",
+    "triad2 story map"
    ],
    "lane": "personal",
    "last_updated": "2026-12-09",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map.md",
+   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map.md",
    "project": "TRIAD2",
    "scope": "project",
    "status": "active",
@@ -72041,37 +72011,6 @@
   },
   {
    "aliases": [
-    "ke cuop ba lo TRIAD2",
-    "kẻ cướp ba lô TRIAD2"
-   ],
-   "always_load": false,
-   "authority": "user",
-   "canon_layer": "planned",
-   "confidence": 1.0,
-   "id": "hook.TRIAD2.h-ke-cuop-ba-lo",
-   "keys": [
-    "h ke cuop ba lo",
-    "hook triad2 h ke cuop ba lo",
-    "ke cuop ba lo triad2",
-    "kẻ cướp ba lô triad2"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-12-10",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/tracker/h-ke-cuop-ba-lo.md",
-   "project": "TRIAD2",
-   "scope": "project",
-   "status": "superseded",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "k/note",
-    "p/personal"
-   ],
-   "type": "hook",
-   "words": 241
-  },
-  {
-   "aliases": [
     "khong muon ve TRIAD2",
     "không muốn về TRIAD2"
    ],
@@ -72136,7 +72075,10 @@
    "aliases": [
     "nguoi choi cu TRIAD2",
     "người chơi cũ TRIAD2",
-    "dong doi cu quay lai TRIAD2"
+    "dong doi cu quay lai TRIAD2",
+    "h-ke-cuop-ba-lo",
+    "ke cuop ba lo TRIAD2",
+    "kẻ cướp ba lô TRIAD2"
    ],
    "always_load": false,
    "authority": "user",
@@ -72145,13 +72087,16 @@
    "id": "hook.TRIAD2.h-nguoi-choi-cu",
    "keys": [
     "dong doi cu quay lai triad2",
+    "h ke cuop ba lo",
     "h nguoi choi cu",
     "hook triad2 h nguoi choi cu",
+    "ke cuop ba lo triad2",
+    "kẻ cướp ba lô triad2",
     "nguoi choi cu triad2",
     "người chơi cũ triad2"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-10",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/tracker/h-nguoi-choi-cu.md",
    "project": "TRIAD2",
    "scope": "project",
@@ -72163,7 +72108,7 @@
     "p/personal"
    ],
    "type": "hook",
-   "words": 101
+   "words": 227
   },
   {
    "aliases": [
@@ -72991,7 +72936,7 @@
     "tsuna gojo dazai crossover"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/00_Overview/TRIAD.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73003,7 +72948,7 @@
     "p/personal"
    ],
    "type": "project",
-   "words": 758
+   "words": 722
   },
   {
    "aliases": [
@@ -73400,7 +73345,7 @@
     "nhan vat triad"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-06",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/_MOC.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73412,7 +73357,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 244
+   "words": 247
   },
   {
    "aliases": [
@@ -73432,7 +73377,7 @@
     "nhan gian that cach"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/dazai.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73444,7 +73389,7 @@
     "p/personal"
    ],
    "type": "character",
-   "words": 498
+   "words": 445
   },
   {
    "aliases": [
@@ -73464,7 +73409,7 @@
     "gojo satoru"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/gojo.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73476,7 +73421,7 @@
     "p/personal"
    ],
    "type": "character",
-   "words": 533
+   "words": 429
   },
   {
    "aliases": [
@@ -73496,7 +73441,7 @@
     "nguoi nhay doi"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/nguoi-nhay-doi.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73508,7 +73453,7 @@
     "p/personal"
    ],
    "type": "character",
-   "words": 553
+   "words": 554
   },
   {
    "aliases": [
@@ -73566,7 +73511,7 @@
     "tri thuc nen"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/thien-su.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73895,7 +73840,7 @@
     "van phong triad"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/_MOC.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73930,7 +73875,7 @@
     "style triad hard rules"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-12",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/hard-rules.md",
    "project": "TRIAD",
    "scope": "project",
@@ -73942,7 +73887,7 @@
     "p/personal"
    ],
    "type": "style",
-   "words": 434
+   "words": 435
   },
   {
    "aliases": [
@@ -73967,7 +73912,7 @@
     "van phong aurel"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-12",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/signature.md",
    "project": "TRIAD",
    "scope": "project",
@@ -74470,7 +74415,7 @@
     "y tuong goc triad"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise.md",
    "project": "TRIAD",
    "scope": "project",
@@ -74482,7 +74427,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 750
+   "words": 709
   },
   {
    "aliases": [
@@ -74706,7 +74651,7 @@
     "moc triad chapters"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/04_Manuscript/chapters/_MOC.md",
    "project": "TRIAD",
    "scope": "project",
@@ -74919,7 +74864,7 @@
     "chuong 1 triad ban aurel viet lai"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/04_Manuscript/chapters/san-sang-loc/chuong-01-aurel-viet-lai.md",
    "project": "TRIAD",
    "scope": "project",
@@ -74930,7 +74875,7 @@
     "p/personal"
    ],
    "type": "chapter",
-   "words": 3958
+   "words": 3939
   },
   {
    "aliases": [
@@ -74951,18 +74896,18 @@
     "chuong giua chung"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/04_Manuscript/chapters/san-sang-loc/chuong-01.md",
    "project": "TRIAD",
    "scope": "project",
-   "status": "superseded",
+   "status": "archived",
    "strength": "",
    "tags": [
     "d/writing",
     "p/personal"
    ],
    "type": "chapter",
-   "words": 2410
+   "words": 2387
   },
   {
    "aliases": [
@@ -75047,7 +74992,7 @@
     "triad chapter 1 first draft"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/04_Manuscript/drafts/chuong-01-giua-chung.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75078,7 +75023,7 @@
     "moc triad decisions"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/decisions/_MOC.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75090,7 +75035,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 133
+   "words": 124
   },
   {
    "aliases": [
@@ -75130,6 +75075,12 @@
   },
   {
    "aliases": [
+    "quyet dinh 08/12",
+    "tuoi moi TRIAD",
+    "moc truoc canon TRIAD",
+    "tich phan la nang luong",
+    "gop arc 1 mo moi than cu",
+    "quyet-dinh-06-09",
     "quyet dinh 06/09",
     "tra loi 3 cau hoi chan TRIAD",
     "chot dot 1 TRIAD"
@@ -75138,50 +75089,20 @@
    "authority": "user",
    "canon_layer": "project_locked",
    "confidence": 1.0,
-   "id": "decision.TRIAD.quyet-dinh-06-09",
-   "keys": [
-    "chot dot 1 triad",
-    "decision triad quyet dinh 06 09",
-    "quyet dinh 06 09",
-    "tra loi 3 cau hoi chan triad"
-   ],
-   "lane": "personal",
-   "last_updated": "2026-12-08",
-   "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/decisions/quyet-dinh-06-09.md",
-   "project": "TRIAD",
-   "scope": "project",
-   "status": "superseded",
-   "strength": "",
-   "tags": [
-    "d/fanfic",
-    "p/personal"
-   ],
-   "type": "decision",
-   "words": 596
-  },
-  {
-   "aliases": [
-    "quyet dinh 08/12",
-    "tuoi moi TRIAD",
-    "moc truoc canon TRIAD",
-    "tich phan la nang luong",
-    "gop arc 1 mo moi than cu"
-   ],
-   "always_load": false,
-   "authority": "user",
-   "canon_layer": "project_locked",
-   "confidence": 1.0,
    "id": "decision.TRIAD.quyet-dinh-08-12",
    "keys": [
+    "chot dot 1 triad",
     "decision triad quyet dinh 08 12",
     "gop arc 1 mo moi than cu",
     "moc truoc canon triad",
+    "quyet dinh 06 09",
     "quyet dinh 08 12",
     "tich phan la nang luong",
+    "tra loi 3 cau hoi chan triad",
     "tuoi moi triad"
    ],
    "lane": "personal",
-   "last_updated": "2026-12-08",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/decisions/quyet-dinh-08-12.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75192,7 +75113,7 @@
     "p/personal"
    ],
    "type": "decision",
-   "words": 993
+   "words": 1005
   },
   {
    "aliases": [
@@ -75279,7 +75200,7 @@
     "questions triad"
    ],
    "lane": "personal",
-   "last_updated": "2026-11-21",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/questions/_MOC.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75291,7 +75212,7 @@
     "p/personal"
    ],
    "type": "info",
-   "words": 123
+   "words": 126
   },
   {
    "aliases": [
@@ -75349,7 +75270,7 @@
     "truoc hay sau oda"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-06",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/questions/q-moc-dazai.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75361,7 +75282,7 @@
     "p/personal"
    ],
    "type": "question",
-   "words": 191
+   "words": 172
   },
   {
    "aliases": [
@@ -75382,7 +75303,7 @@
     "trung nguyen ly 6"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-06",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/questions/q-trung-thu-phap.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75394,7 +75315,7 @@
     "p/personal"
    ],
    "type": "question",
-   "words": 249
+   "words": 210
   },
   {
    "aliases": [
@@ -75415,7 +75336,7 @@
     "question triad q tuoi gojo"
    ],
    "lane": "personal",
-   "last_updated": "2026-09-06",
+   "last_updated": "2026-12-11",
    "path": "05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/05_Management/questions/q-tuoi-gojo.md",
    "project": "TRIAD",
    "scope": "project",
@@ -75427,7 +75348,7 @@
     "p/personal"
    ],
    "type": "question",
-   "words": 220
+   "words": 169
   }
  ],
  "subdir": "05_Evasion/01_Oeuvre"

@@ -10,7 +10,7 @@ aliases: ["chuong TRIAD", "chapters TRIAD", "MOC chuong TRIAD"]
 related: ["[[TRIAD]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/arcs/_MOC|arcs/_MOC]]"]
 always_load: false
 tags: [d/writing, k/note, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # MOC — TRIAD / chapters
@@ -25,8 +25,8 @@ last_updated: 2026-12-08
 
 | Arc | Chương | Bản | Trạng thái |
 |---|---|---|---|
-| san-sang-loc | 1 | **[[chuong-01-aurel-viet-lai]]** — bản Aurel viết lại | `archived` (bảng này ghi `draft` tới 08/12/2026) · 3349 từ · Aurel viết 11/09/2026 · ngữ liệu đo văn phong |
-| san-sang-loc | 1 | [[chuong-01]] — bản nháp đầu | `superseded` 12/09/2026 · 02/09 |
+| san-sang-loc | 1 | **[[chuong-01-aurel-viet-lai]]** — bản Aurel viết lại | `archived` · 3349 từ · Aurel viết 11/09/2026 · ngữ liệu đo văn phong |
+| san-sang-loc | 1 | [[chuong-01]] — bản nháp đầu | `archived` · viết 02/09/2026 · mốc đối chiếu văn phong |
 | san-sang-loc | 2 | **[[chuong-02-aurel-viet-lai]]** — bản Aurel viết lại | `archived` |
 | san-sang-loc | 2 | [[chuong-02]] — bản AI | `archived` · `authority: ai` |
 

@@ -10,7 +10,7 @@ aliases: ["MOC style TRIAD", "van phong TRIAD", "style TRIAD"]
 related: ["[[TRIAD]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/signature|signature]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/hard-rules|hard-rules]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/targets|targets]]"]
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-11
 ---
 
 # MOC — TRIAD / style
@@ -27,7 +27,7 @@ Ba mức, **không trộn** — biến số từ mục tiêu thành luật cứn
 
 Cả ba đo từ **một chương**: [[chuong-01-aurel-viet-lai]], **3.349 từ văn xuôi**, Aurel tự viết
 11/09/2026, chốt canon 12/09/2026 (Aurel). Nhóm đối chứng:
-[[chuong-01]] (2.120 từ, `superseded`) — **viết theo spec của Aurel** ([[tong-va-cach-ke]] `[A]`),
+[[chuong-01]] (2.120 từ, `archived`) — **viết theo spec của Aurel** ([[tong-va-cach-ke]] `[A]`),
 không phải "văn AI" như bản đầu của các note này viết nhầm.
 
 ✅ **[[q-dau-cau-spec-vs-thuc-te]] đã giải quyết 12/09** — [[quyet-dinh-dau-cau]], phương án C:

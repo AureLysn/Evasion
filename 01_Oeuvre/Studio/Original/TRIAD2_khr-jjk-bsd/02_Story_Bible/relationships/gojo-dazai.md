@@ -9,7 +9,7 @@ status: active
 subjects: ["character.TRIAD2.gojo", "character.TRIAD2.dazai"]
 relation: "hai cách nhìn xuyên, hai kiểu chán đời"
 aliases: ["Gojo ↔ Dazai TRIAD2", "quan he gojo-dazai TRIAD2"]
-related: ["[[TRIAD2]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-buoc-4|phan-bien-buoc-4]]"]
+related: ["[[TRIAD2]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/05_Management/phan-bien-buoc-4|phan-bien-buoc-4]]"]
 source:
   type: inference
   ref: "De xuat cua phien lap 10/12/2026 theo phan-bien-buoc-4 1.12 (ca hai phien phan bien de xuat gojo-dazai; Antigravity them tsuna-gojo va dazai-phap-y). Aurel duyet tam 10/12/2026 (chinh khi viet)."

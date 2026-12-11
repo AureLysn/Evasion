@@ -9,7 +9,7 @@ status: active
 subjects: ["character.TRIAD2.dazai", "character.TRIAD2.thien-su"]
 relation: "hai người không muốn về, vì hai lý do ngược nhau (D3)"
 aliases: ["Dazai ↔ thiên sư TRIAD2", "quan he dazai-thien-su TRIAD2"]
-related: ["[[TRIAD2]]", "[[spark]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]"]
+related: ["[[TRIAD2]]", "[[spark]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]"]
 source:
   type: user_input
   ref: "Dien bien theo arc lay tu spark TRIAD2 va dong su kien da duyet (09/12/2026). Ban chat quan he va xung ho la de xuat cua phien [AI], cho Aurel."

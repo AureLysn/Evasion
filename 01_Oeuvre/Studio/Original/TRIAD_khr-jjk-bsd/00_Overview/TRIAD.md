@@ -18,7 +18,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/writing, k/deliverable, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-11
 ---
 
 # (Chưa đặt tên) — mã tạm `TRIAD`
@@ -31,7 +31,7 @@ BSD). Khi Aurel chốt tên/mã thật: đổi tên thư mục `Studio/Original/
 `id`/`project: TRIAD` → `<MÃ MỚI>` trong mọi note ở đây, và giữ `TRIAD` làm alias (đúng cách
 `EMB` từng giữ `KOHAKU` làm alias sau khi đổi tên).
 
-Ba nhân vật chính: **Tsuna** (KHR) · **Gojo** (JJK) · **Dazai** (BSD) — ~~cả ba 18 tuổi~~ **ở mốc trước canon: Tsuna 14, Gojo 16, Dazai 15** ([[quyet-dinh-08-12]], 08/12/2026), năng lực
+Ba nhân vật chính: **Tsuna** (KHR) · **Gojo** (JJK) · **Dazai** (BSD) — **ở mốc trước canon: Tsuna 14, Gojo 16, Dazai 15** ([[quyet-dinh-08-12]], 08/12/2026), năng lực
 bị áp chế, cùng bị bắt vào hệ "phó bản" của một chủ thần thu năng lượng (không phải người tốt).
 Hai nhân vật gốc thêm vào đội: SI thiên sư bị trục xuất (tri thức nền), pháp y về hưu (khám
 hiện trường). Chi tiết đầy đủ: `sources/thiet-lap-the-gioi.md`.
@@ -62,21 +62,18 @@ câu trả lời của Aurel, không phải bản thân câu trả lời.
 - [ ] `arcs/` — 🔴 **reset 21/11/2026**: arc Sân sàng lọc, đại cương, kế hoạch chương 2 và các quyết định gắn arc đã xóa. Chương 1–2 trong `04_Manuscript/` không còn là canon. Bản đầy đủ trước reset: nhánh `archive/triad-truoc-reset-20261121`.
 - [x] Chạy `vault_doctor.py --include-fiction` 05/09/2026 → `Errors: 0` (Warnings +5, tất cả là always_load trên note type: fact — chấp nhận được)
 
-## Ba câu hỏi chặn — ✅ đã giải quyết 06/09/2026
+## Ba câu hỏi chặn — ✅ đã giải quyết
 
-Xem [[quyet-dinh-06-09]] (đầy đủ lý do + ràng buộc kéo theo). Tóm tắt:
+Xem [[quyet-dinh-08-12]]. Tóm tắt:
 
-> ⛔ **Mục 1 và 2 dưới đây đã thay 08/12/2026** ([[quyet-dinh-08-12]] D1). Mục 3 còn hiệu lực.
-
-1. ~~**Gojo 18 tuổi** → mốc ngay lúc Geto trốn chạy~~; Gojo chỉ quan sát, chưa chủ định vào đội.
-   [[q-tuoi-gojo]]
-2. ~~**Dazai 18 tuổi** → ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia.~~ [[q-moc-dazai]]
-3. **Người dẫn đường vs người nhảy đội** → giữ cả hai, phân biệt theo bảng đã có.
+1. **Gojo** → 16 tuổi, chuẩn bị vào cao chuyên, chưa gặp Geto (D1). [[q-tuoi-gojo]]
+2. **Dazai** → 15 tuổi, Mori chuẩn bị soán vị Port Mafia, chưa gặp Oda (D1). [[q-moc-dazai]]
+3. **Người dẫn đường vs người nhảy đội** → giữ cả hai, phân biệt theo bảng đã có (D5).
    [[q-trung-thu-phap]]
 
 ## Trước khi viết chương tiếp theo
 
-1. Giải quyết 3 câu hỏi chặn ở trên. ✅ xong 06/09/2026 — xem [[quyet-dinh-06-09]].
+1. Giải quyết 3 câu hỏi chặn ở trên. ✅ xong — xem [[quyet-dinh-08-12]] (D1, D5).
 2. Chạy `extract-entities` trên `sources/` để dựng `canon/` + `Characters/`. ✅ dùng
    `worldbuild-original` (đúng cho `origin: original`) — xong 05/09/2026.
 3. Outline trước, văn sau. ⬜ lập lại từ đầu sau reset 21/11/2026, dựa trên [[sang-loc-mo-dau-note]].

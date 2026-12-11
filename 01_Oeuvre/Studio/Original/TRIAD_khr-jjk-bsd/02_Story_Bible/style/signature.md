@@ -11,12 +11,12 @@ aliases: ["signature TRIAD", "van phong Aurel", "chu ky van phong TRIAD", "giong
 related: ["[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/hard-rules|hard-rules]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/targets|targets]]", "[[quyet-dinh-dau-cau]]", "[[chuong-01-aurel-viet-lai]]"]
 source:
   type: user_input
-  ref: "Do tu chapters/san-sang-loc/chuong-01-aurel-viet-lai.md - 3349 tu van xuoi (tu '# Chuong 1' tro di), Aurel tu viet 11/09/2026. Doi chieu chuong-01.md (ban AI, 2120 tu, superseded). Do ngay 12/09/2026."
+  ref: "Do tu chapters/san-sang-loc/chuong-01-aurel-viet-lai.md - 3349 tu van xuoi (tu '# Chuong 1' tro di), Aurel tu viet 11/09/2026. Doi chieu chuong-01.md (ban AI, 2120 tu, archived). Do ngay 12/09/2026."
 authority: user
 confidence: 0.6
 always_load: false
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-09-12
+last_updated: 2026-12-11
 ---
 
 # Chữ ký văn phong — Aurel (TRIAD) · **v1**
@@ -31,7 +31,7 @@ last_updated: 2026-09-12
 
 ## Bảng gốc — văn Aurel 11/09 vs bản 02/09
 
-Cột "bản 02/09" là [[chuong-01]] (`superseded`, 2120 từ) — nhóm đối chứng.
+Cột "bản 02/09" là [[chuong-01]] (`archived`, 2120 từ) — nhóm đối chứng.
 
 ⚠️ **Đính chính 12/09/2026 — bản đầu tiên của note này gọi nhầm nó là "văn phong AI".** Bản đó
 viết theo **spec do chính Aurel đặt** ([[tong-va-cach-ke]] § Văn phong đích, `[A]`, 04/09: giữ

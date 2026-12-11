@@ -15,7 +15,7 @@ authority: user
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Người nhảy đội — kẻ đưa tin từ bên trong *(chưa vào đội chính)*
@@ -23,7 +23,7 @@ last_updated: 2026-12-08
 ⚠️ **Chưa xuất hiện.** Dự kiến ở phó bản 3–4. Note này chỉ giữ khoá cơ chế để các đợt sau không
 phá vỡ nó — cốt truyện cụ thể xây sau.
 
-✅ **Hết chặn 06/09/2026** (xem [[q-trung-thu-phap]], [[quyet-dinh-06-09]]): giữ **cả hai** vai
+✅ **Hết chặn 06/09/2026** (xem [[q-trung-thu-phap]], [[quyet-dinh-08-12]] D5): giữ **cả hai** vai
 trò — người dẫn đường (fic nguồn) và người nhảy đội (nhân vật này) — phân biệt theo bảng dưới,
 không đổi.
 

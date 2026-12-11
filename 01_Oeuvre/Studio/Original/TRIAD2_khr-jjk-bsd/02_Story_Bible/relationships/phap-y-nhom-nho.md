@@ -9,7 +9,7 @@ status: active
 subjects: ["character.TRIAD2.phap-y", "character.TRIAD2.tsuna", "character.TRIAD2.gojo", "character.TRIAD2.dazai", "character.TRIAD2.thien-su"]
 relation: "người lớn có trách nhiệm ↔ bốn thiếu niên"
 aliases: ["Pháp y ↔ bốn đứa nhỏ TRIAD2", "quan he phap-y-nhom-nho TRIAD2"]
-related: ["[[TRIAD2]]", "[[spark]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]"]
+related: ["[[TRIAD2]]", "[[spark]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]"]
 source:
   type: user_input
   ref: "Dien bien theo arc lay tu spark TRIAD2 va dong su kien da duyet (09/12/2026). Ban chat quan he va xung ho la de xuat cua phien [AI], cho Aurel."

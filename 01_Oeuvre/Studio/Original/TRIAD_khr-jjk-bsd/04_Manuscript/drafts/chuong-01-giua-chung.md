@@ -11,12 +11,12 @@ aliases: ["chuong 1 giua chung ban goc", "ban nhap dau chuong 1 TRIAD", "TRIAD c
 related: ["[[chuong-01]]", "[[chuong-01-aurel-viet-lai]]"]
 source:
   type: user_input
-  ref: "First draft of chapter 1 by Aurel and AI, 2026-09-02, kept as written. Its vault version is chuong-01 (superseded 2026-09-12 by chuong-01-aurel-viet-lai). Frontmatter added 2026-11-12; the text below is unchanged."
+  ref: "First draft of chapter 1 by Aurel and AI, 2026-09-02, kept as written. Its vault version is chuong-01 (archived). Frontmatter added 2026-11-12; the text below is unchanged."
 authority: user
 confidence: 0.6
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-21
+last_updated: 2026-12-11
 ---
 
 # Chương 1: Giữa chừng

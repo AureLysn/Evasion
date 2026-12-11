@@ -14,7 +14,7 @@ onscreen: true
 participants: ["character.TRIAD2.tsuna", "character.TRIAD2.gojo", "character.TRIAD2.dazai", "character.TRIAD2.thien-su", "character.TRIAD2.phap-y"]
 location: []
 aliases: ["bi tach tim nhau", "su kien a07-01-bi-tach-tim-nhau"]
-related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story-map]]"]
+related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map|story-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 29 (Aurel 09/12/2026). Cach tach thanh su kien va dien dat la cua phien (buoc 3, brainstorm-premise)."

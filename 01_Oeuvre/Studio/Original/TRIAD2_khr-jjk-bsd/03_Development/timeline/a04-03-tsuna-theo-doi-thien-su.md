@@ -14,7 +14,7 @@ onscreen: true
 participants: ["character.TRIAD2.tsuna", "character.TRIAD2.thien-su"]
 location: []
 aliases: ["tsuna theo doi thien su", "su kien a04-03-tsuna-theo-doi-thien-su"]
-related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story-map]]"]
+related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map|story-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 17 (Aurel 09/12/2026). Cach tach thanh su kien va dien dat la cua phien (buoc 3, brainstorm-premise)."

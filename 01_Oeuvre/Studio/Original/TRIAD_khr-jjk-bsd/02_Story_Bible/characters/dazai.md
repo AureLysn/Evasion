@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Dazai (Dazai Osamu) — BSD
@@ -26,16 +26,11 @@ Canon fandom đầy đủ: `Database/Fandom/BSD/sources/dazai-canon-draft.md`.
 
 | | Canon | Truyện này |
 |---|---|---|
-| Tuổi | ~22 | ~~18~~ → **15** (08/12/2026, [[quyet-dinh-08-12]] D1) |
+| Tuổi | ~22 | **15** (08/12/2026, [[quyet-dinh-08-12]] D1) |
 | Năng lực | No Longer Human đầy đủ | **bị áp chế khá nhiều** |
 | Vị trí đời | ADA, đã rời Port Mafia | **15 tuổi, Mori chuẩn bị soán vị Port Mafia** — chưa gặp Oda, chưa sang ADA |
 
-⛔ **Đoạn dưới đã thay 08/12/2026** ([[quyet-dinh-08-12]] D1): Dazai chưa gặp Oda, nên "học cách sống là
-việc đang dở dang" mất điểm tựa — cần Aurel đọc lại. Giữ nguyên văn để tra lịch sử.
-
-~~✅ **Đã chốt 06/09/2026**~~ (xem [[q-moc-dazai]], [[quyet-dinh-06-09]]): **ngay sau Oda** —
-Dazai vừa trốn chạy khỏi Port Mafia, ngay sau cái chết của Oda. Khớp "học cách sống" là việc
-đang dở dang, không phải chưa bắt đầu.
+⚠️ **Cần Aurel đọc lại** ([[quyet-dinh-08-12]] D1): Dazai chưa gặp Oda, nên "học cách sống là việc đang dở dang" mất điểm tựa.
 
 ## Vị trí trong đội
 
