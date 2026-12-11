@@ -15,7 +15,7 @@ authority: user
 confidence: 1.0
 always_load: true
 tags: [d/writing, k/note, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Premise — (chưa đặt tên, mã tạm TRIAD)
@@ -46,7 +46,7 @@ xưng hô đánh dấu chuyển bậc quan hệ...), ghi rõ trong [[TRIAD-raw|l
 
 ## Ba nhân vật chính (đã khoá)
 
-Cả ba: ~~18 tuổi~~ **ở mốc trước canon** (08/12/2026), năng lực bị áp chế khá nhiều so với canon gốc,
+Cả ba: **ở mốc trước canon** (08/12/2026), năng lực bị áp chế khá nhiều so với canon gốc,
 cùng một đội, chia đều góc nhìn (không ai là nhân vật chính duy nhất). ⚠️ Tsuna 14 trước Reborn chưa có
 lửa để áp chế: luật áp chế cần đọc lại cho cậu ([[quyet-dinh-08-12]] D1, hệ quả chưa có lời đáp).
 
@@ -54,10 +54,7 @@ lửa để áp chế: luật áp chế cần đọc lại cho cậu ([[quyet-di
   **truyện này KHÔNG bi kịch** — thay bằng cơ chế 2.11 (càng mạnh càng quên lý do), cứu được.
   **Mốc (08/12/2026): 14 tuổi, ngay trước khi Reborn đến.** Thức tỉnh lửa hoàn toàn ở arc 5.
 - **Gojo** (JJK) — Six Eyes + Limitless. **Mốc (08/12/2026): 16 tuổi, chuẩn bị vào cao chuyên.**
-  ~~Mốc: ngay lúc Geto vừa trốn chạy, Gojo chưa chủ định gia nhập đội, chỉ quan sát (chốt
-  [[quyet-dinh-06-09]]).~~ Đã thay.
 - **Dazai** (BSD) — No Longer Human. **Mốc (08/12/2026): 15 tuổi, Mori chuẩn bị soán vị Port Mafia.**
-  ~~Mốc: ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia (chốt [[quyet-dinh-06-09]]).~~ Đã thay.
 
 ## Hai nhân vật gốc thêm vào đội
 
@@ -84,4 +81,4 @@ tiêu mỗi chương 2.000–3.000 → **2.000–3.500 từ** (nới trần 12/0
 
 ## Còn treo
 
-3 câu hỏi chặn ban đầu đã chốt ([[quyet-dinh-06-09]], nay `superseded` trừ mục 3). Sau reset 21/11/2026, mọi việc của đại cương và arc mở lại; từ 08/12/2026 đại cương 10 arc của Aurel là nền ([[dai-cuong-aurel-20261208-note]], [[quyet-dinh-08-12]]).
+3 câu hỏi chặn ban đầu đã chốt ([[quyet-dinh-08-12]] D1 và D5). Sau reset 21/11/2026, mọi việc của đại cương và arc mở lại; từ 08/12/2026 đại cương 10 arc của Aurel là nền ([[dai-cuong-aurel-20261208-note]], [[quyet-dinh-08-12]]).

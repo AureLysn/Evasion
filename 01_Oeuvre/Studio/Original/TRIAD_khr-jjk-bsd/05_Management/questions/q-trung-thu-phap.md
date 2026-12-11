@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: "[[quyet-dinh-06-09]]"
+resolved_by: "[[quyet-dinh-08-12]]"
 aliases: ["nguoi dan duong vs nguoi nhay doi", "trung nguyen ly 6", "chon mot trong hai tuyen tin"]
 related: ["[[nguoi-nhay-doi]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]"]
 source:
@@ -17,12 +17,12 @@ confidence: 1.0
 always_load: false
 needed_before: "Dua nguoi nhay doi xuat hien o pho ban 3-4; dung lai tuyen nguoi dan duong tu fic nguon trong bat ky pho ban nao"
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-06
+last_updated: 2026-12-11
 ---
 
 # Câu hỏi — Người dẫn đường (fic nguồn) vs Người nhảy đội (OC mới): tách hay chọn một?
 
-> ✅ **ĐÃ CHỐT — 06/09/2026** (Aurel, xem [[quyet-dinh-06-09]]): giữ **cả hai** vai trò, phân biệt theo đúng bảng dưới đây — không chọn một, không gộp hai.
+> ✅ **ĐÃ CHỐT — 06/09/2026** (Aurel, [[quyet-dinh-08-12]] D5): giữ **cả hai** vai trò, phân biệt theo đúng bảng dưới đây — không chọn một, không gộp hai.
 
 **Vấn đề:** Fic nguồn có tuyến "người dẫn đường" — một người **chưa từng lộ mặt**, để lại dấu
 vết môi trường (mũi tên sơn xịt, đồng hồ xăng khoá...), đã chết, dùng sức tàn dọn đường cho
@@ -37,7 +37,3 @@ sau) → vi phạm nguyên lý 6 (cấm hai thủ pháp giống nhau phát cho h
 | Có mặt không | Không bao giờ xuất hiện | Là một nhân vật, nói chuyện được |
 | Để lại gì | Dấu vết môi trường | Tin nhắn qua đạo cụ |
 | Trạng thái | Đã chết | Đang mòn dần |
-
-**Chưa chốt.** Cần Aurel chọn: dùng cả hai (và tách rõ theo bảng trên), hoặc chỉ giữ một tuyến.
-Cần quyết trước khi viết `Characters/nguoi-nhay-doi.md` phần cốt truyện, và trước khi phó bản
-3–4 được lên kế hoạch (`plan-continuation`).

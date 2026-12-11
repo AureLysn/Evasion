@@ -6,23 +6,23 @@ lane: personal
 project: TRIAD
 canon_layer: project_locked
 status: locked
+resolves: [question.TRIAD.q-tuoi-gojo, question.TRIAD.q-moc-dazai, question.TRIAD.q-trung-thu-phap]
 decided_at: 2026-12-08
-aliases: ["quyet dinh 08/12", "tuoi moi TRIAD", "moc truoc canon TRIAD", "tich phan la nang luong", "gop arc 1 mo moi than cu"]
-related: ["[[TRIAD]]", "[[dai-cuong-aurel-20261208-note]]", "[[quyet-dinh-06-09]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/tsuna|tsuna]]", "[[gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/thien-su|thien-su]]", "[[nguoi-nhay-doi]]", "[[sang-loc-mo-dau-note]]", "[[chu-than-va-nang-luong]]", "[[tong-va-cach-ke]]"]
+aliases: ["quyet dinh 08/12", "tuoi moi TRIAD", "moc truoc canon TRIAD", "tich phan la nang luong", "gop arc 1 mo moi than cu", "quyet-dinh-06-09", "quyet dinh 06/09", "tra loi 3 cau hoi chan TRIAD", "chot dot 1 TRIAD"]
+related: ["[[TRIAD]]", "[[dai-cuong-aurel-20261208-note]]", "[[q-tuoi-gojo]]", "[[q-moc-dazai]]", "[[q-trung-thu-phap]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/tsuna|tsuna]]", "[[gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/dazai|dazai]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/thien-su|thien-su]]", "[[nguoi-nhay-doi]]", "[[sang-loc-mo-dau-note]]", "[[chu-than-va-nang-luong]]", "[[tong-va-cach-ke]]"]
 source:
   type: user_input
-  ref: "Aurel chon trong hop thoai cau hoi cua Claude Code, 2026-12-08, ngay sau khi gui dai cuong 10 arc (dai-cuong-aurel-20261208-note). Bon cau tra loi chep nguyen van duoi day."
+  ref: "Aurel chon trong hop thoai cau hoi cua Claude Code, 2026-12-08, ngay sau khi gui dai cuong 10 arc (dai-cuong-aurel-20261208-note). Bon cau tra loi chep nguyen van duoi day. D5: Aurel tra loi truc tiep trong hoi thoai Cowork, 2026-09-06."
 authority: user
 confidence: 1.0
 always_load: false
 tags: [d/fanfic, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Quyết định 08/12/2026 — đại cương mới đè lên thiết kế cũ ở bốn chỗ
 
 > Từ 08/12/2026, đây là sự thật cấp project, ưu tiên cao nhất trong bảng precedence của `TRIAD`.
-> Thay [[quyet-dinh-06-09]] (giờ `superseded`); mục 3 của note đó **giữ nguyên hiệu lực**, chép lại ở D5.
 
 Văn bản gốc của Aurel: [[dai-cuong-aurel-20261208-note]]. Claude đối chiếu nó với canon đã có, thấy bốn
 chỗ đè lên quyết định cũ, và hỏi Aurel. Câu trả lời dưới đây là nguyên văn.
@@ -30,16 +30,15 @@ chỗ đè lên quyết định cũ, và hỏi Aurel. Câu trả lời dưới �
 ## D1 — Tuổi và mốc của nhân vật: thay hẳn
 
 **Câu hỏi:** tuổi và mốc mới (Tsuna 14 trước khi Reborn đến, Gojo 16 sắp vào cao chuyên, Dazai 15 trước
-khi Mori soán vị, thiên sư 14) khác với quyết định 06/09 (cả ba 18; Gojo lúc Geto trốn; Dazai sau cái chết
-của Oda). **Aurel:** "Thay hẳn bằng bản mới".
+khi Mori soán vị, thiên sư 14) có thay hẳn tuổi và mốc đã chốt trước đó không. **Aurel:** "Thay hẳn bằng bản mới".
 
-| Nhân vật | Cũ (06/09/2026) | Mới (08/12/2026) |
-|---|---|---|
-| Tsuna | 18 | **14**, ngay trước khi Reborn đến |
-| Gojo | 18, ngay lúc Geto trốn | **16**, chuẩn bị vào cao chuyên (Trường Chú thuật) |
-| Dazai | 18, ngay sau cái chết của Oda, vừa trốn khỏi Port Mafia | **15**, Mori chuẩn bị soán vị Port Mafia |
-| Thiên sư | 16 | **14**, vừa chạy khỏi tông môn |
-| Pháp y | 28, nam | Không đổi |
+| Nhân vật | Tuổi và mốc |
+|---|---|
+| Tsuna | **14**, ngay trước khi Reborn đến |
+| Gojo | **16**, chuẩn bị vào cao chuyên (Trường Chú thuật) |
+| Dazai | **15**, Mori chuẩn bị soán vị Port Mafia |
+| Thiên sư | **14**, vừa chạy khỏi tông môn |
+| Pháp y | 28, nam |
 
 **Hệ quả có lý do để giữ:** mốc trước canon khớp arc 10 ("trở lại thế giới, thế giới bắt đầu dung hợp và
 các sự kiện canon bắt đầu xảy ra"). Arc 2 gọi họ là "mấy đứa nhỏ", và đúng là họ còn nhỏ.
@@ -87,16 +86,23 @@ có nền móng".
 Luật giữ nguyên. Khi lập từng arc từ arc 2 trở đi, đề xuất một tích hoặc truyền thuyết làm nền cho phó bản
 đó để Aurel duyệt. Sân sàng lọc (arc 1) vẫn được miễn, như [[loai-pho-ban]] đã ghi: nó không phải phó bản thật.
 
-## D5 — Mang sang từ quyết định 06/09/2026
+## D5 — Người dẫn đường và người nhảy đội: hai vai trò, giữ cả hai (Aurel, 06/09/2026)
 
-Mục 3 của [[quyet-dinh-06-09]] **không bị thay**: người dẫn đường và người nhảy đội là hai vai trò khác
-nhau, giữ cả hai theo bảng phân biệt trong [[nguoi-nhay-doi]] (người dẫn đường: không bao giờ xuất hiện, chỉ
-để lại dấu vết, đã chết; người nhảy đội: có mặt, nói chuyện được, gửi tin qua đạo cụ, đang mòn dần).
+Trả lời [[q-trung-thu-phap]]. Phân biệt theo bảng trong [[nguoi-nhay-doi]]:
+
+- **Người dẫn đường:** không bao giờ xuất hiện, chỉ để lại dấu vết môi trường, đã chết.
+- **Người nhảy đội:** có mặt, nói chuyện được, gửi tin qua đạo cụ, đang mòn dần.
+
+**Vì sao tách được:** hai vai trò phục vụ hai chủ đề khác nhau (dấu vết của người đã chết; quan hệ với người
+đang sống và đang mòn), nên không vi phạm nguyên lý 6 miễn là giữ đúng bảng phân biệt. Phương án đã loại: chỉ
+giữ một tuyến.
+
+**Ràng buộc:** cảnh có người dẫn đường không cho lộ mặt, không cho đối thoại, không cho còn sống. Vi phạm một
+trong ba là phá quyết định này.
 
 ## Ràng buộc kéo theo
 
 - [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]], [[TRIAD]], [[co-che-chuan-the-loai]]: bỏ "cả ba 18 tuổi", ghi mốc mới.
-- `characters/tsuna.md`, `gojo.md`, `dazai.md`, `thien-su.md`: sửa dòng tuổi và mốc; dòng cũ giữ lại có
-  nhãn đã thay (bất biến 3).
+- `characters/tsuna.md`, `gojo.md`, `dazai.md`, `thien-su.md`: sửa dòng tuổi và mốc, xóa dòng cũ.
 - [[chu-than-va-nang-luong]]: thêm D3.
 - Arc 1 lập lại theo D2; các arc sau, mỗi arc một đề xuất tích dân gian theo D4.

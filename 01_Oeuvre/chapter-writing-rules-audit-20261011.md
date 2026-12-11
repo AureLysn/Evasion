@@ -14,7 +14,7 @@ authority: ai
 confidence: 0.7
 always_load: false
 tags: [d/doc, k/note]
-last_updated: 2026-12-07
+last_updated: 2026-12-11
 ---
 
 # Chapter Audit Against Curated Writing Rules (2026-10-11)
@@ -79,7 +79,7 @@ Governed by [[07-state]] (*Rewriting a chapter that is already committed*):
 | **Non-turning scene** ([[scene-must-turn]]) | Write explicit `Value: start → end` line | Polarity shifts by scene end; if static, compress or merge without inventing new plot events |
 
 ### Mandatory Checklist for Every `final` Chapter Edit (Missing One = Incomplete)
-1. **Archive the prior version first** with `status: archived` and a distinct archive ID (`Invariant 3`); update `last_updated` on the active file.
+1. **Commit the current version to Git before editing**, so Git holds the prior version; make no archive copy ([[07-state]] §4, [[CLAUDE]] invariant 3). Update `last_updated` on the file.
 2. **Zero new plot facts, names, or events.** Only trim, merge, strip redundant tags, or insert scene-break headers. Total character count of the chapter **must not increase**.
 3. **`delta.yaml` remains unchanged.** If any edit would alter story state, stop and ask Aurel.
 4. **Other `final` chapters remain untouched** as stable continuity anchors.

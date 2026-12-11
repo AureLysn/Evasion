@@ -6,7 +6,7 @@ lane: personal
 project: TRIAD
 canon_layer: user_canon
 status: resolved
-resolved_by: "[[quyet-dinh-06-09]]"
+resolved_by: "[[quyet-dinh-08-12]]"
 aliases: ["Gojo 18 tuoi", "dong co ve cua Gojo", "lo hong dong co Gojo"]
 related: ["[[gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/03_Development/structure/premise/premise|premise]]"]
 source:
@@ -17,12 +17,12 @@ confidence: 1.0
 always_load: false
 needed_before: "Viet bat ky canh nao Gojo giai thich vi sao hop tac / muon ve; viet Characters/gojo.md phan dong co chinh thuc"
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-09-06
+last_updated: 2026-12-11
 ---
 
 # Câu hỏi — Gojo 18 tuổi thì động cơ "về vì học trò" đứng ở đâu?
 
-> ✅ **ĐÃ CHỐT — 06/09/2026** (Aurel, xem [[quyet-dinh-06-09]]): mốc đặt ngay lúc Geto vừa trốn chạy. Gojo **không chủ định gia nhập đội** ở mốc này — chỉ đang đi theo quan sát, tự tin tự xử lý được mọi chuyện. Quyết định này thay khung 3 phương án dưới đây, không chọn phương án nào trong đó.
+> ✅ **ĐÃ CHỐT — 08/12/2026** (Aurel, [[quyet-dinh-08-12]] D1): Gojo **16 tuổi, chuẩn bị vào cao chuyên**, chưa gặp Geto. Ba phương án dưới đây dựng trên mốc 18 tuổi nên không dùng phương án nào.
 
 **Vấn đề:** Ở canon, động cơ dài hạn của Gojo là nuôi một thế hệ chú thuật sư mạnh (Itadori,
 Megumi, Nobara...). Truyện này đặt Gojo 18 tuổi — tuổi đó hắn **chưa phải giáo viên**, nên
@@ -33,6 +33,3 @@ Megumi, Nobara...). Truyện này đặt Gojo 18 tuổi — tuổi đó hắn **
 1. Đổi động cơ — về vì Geto, hoặc vì một người cụ thể khác.
 2. Giữ mốc gần *Hidden Inventory* — cái hắn phải về là **chuyện chưa xảy ra** mà hắn linh cảm.
 3. AU nhẹ — hắn đã bắt đầu kèm ai đó dù chưa chính thức là giáo viên.
-
-**Chưa chốt.** Cần Aurel quyết trước khi viết cảnh nào chạm tới động cơ này, hoặc trước khi
-`Characters/gojo.md` khoá mục "cần học gì / động cơ về".

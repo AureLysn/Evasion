@@ -8,16 +8,16 @@ canon_layer: project_locked
 status: active
 strength: hard
 aliases: ["hard rules TRIAD", "luat cung van phong TRIAD", "khong duoc vi pham TRIAD", "dau cau cam TRIAD"]
-related: ["[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/signature|signature]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/targets|targets]]", "[[quyet-dinh-dau-cau]]", "[[quyet-dinh-06-09]]"]
+related: ["[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/signature|signature]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/style/targets|targets]]", "[[quyet-dinh-dau-cau]]", "[[phap-y]]"]
 source:
   type: user_input
-  ref: "Muc 1-3 do tu chuong-01-aurel-viet-lai.md (3349 tu) ngay 12/09/2026, doi chieu chuong-01.md (2120 tu). Muc 4-5 tu quyet-dinh-06-09."
+  ref: "Muc 1-3 do tu chuong-01-aurel-viet-lai.md (3349 tu) ngay 12/09/2026, doi chieu chuong-01.md (2120 tu). Muc 4-5: Aurel quyet dinh 06/09/2026."
 authority: user
 confidence: 0.9
 always_load: true
 load_for: [writer]
 tags: [d/fanfic, k/rule, p/personal]
-last_updated: 2026-09-12
+last_updated: 2026-12-11
 ---
 
 # Luật cứng — vi phạm là lỗi, không phải lệch
@@ -57,7 +57,7 @@ Một khối liền, không xuống dòng giữa chừng, không `【】`. Mẫu
 
 Ràng buộc là **giới đại từ**, không phải từ cụ thể. Chương 1 dùng `nam nhân` · `hắn`; bản cũ dùng
 `ông`. Cả hai hợp lệ. Dùng đại từ nữ hoặc trung tính cho pháp y là **lỗi**.
-Nguồn: [[quyet-dinh-06-09]] · [[phap-y]].
+Nguồn: Aurel, 06/09/2026 · [[phap-y]].
 
 ## 5. Đại từ thiên sư — trung tính, xuyên suốt
 

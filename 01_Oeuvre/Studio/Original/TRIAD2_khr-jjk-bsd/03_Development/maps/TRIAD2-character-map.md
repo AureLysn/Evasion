@@ -7,7 +7,7 @@ project: TRIAD2
 canon_layer: planned
 status: active
 aliases: ["character map TRIAD2", "ban do nhan vat TRIAD2"]
-related: ["[[TRIAD2]]", "[[Character-Map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story-map]]"]
+related: ["[[TRIAD2]]", "[[01_Origine/04_Tools/Templates/continuity/Character-Map-Template|Character-Map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map|story-map]]"]
 last_updated: 2026-12-10
 ---
 

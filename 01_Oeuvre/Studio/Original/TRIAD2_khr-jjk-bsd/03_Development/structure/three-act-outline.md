@@ -7,7 +7,7 @@ project: TRIAD2
 canon_layer: planned
 status: active
 aliases: ["three act outline TRIAD2", "khung ba hoi TRIAD2", "khung ba hồi TRIAD2"]
-related: ["[[TRIAD2]]", "[[premise]]", "[[ending-target]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story-map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/arcs/arc-01-sang-loc|arc-01-sang-loc]]"]
+related: ["[[TRIAD2]]", "[[premise]]", "[[ending-target]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map|story-map]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/arcs/arc-01-sang-loc|arc-01-sang-loc]]"]
 source:
   type: inference
   ref: "Chia ba hoi cua phien 10/12/2026 tu muoi arc cua Aurel (spark) va cot truyen tho trong premise; khong them su kien. Aurel duyet tam 10/12/2026 (chinh khi viet)."

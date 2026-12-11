@@ -8,7 +8,7 @@ universe: BSD
 canon_layer: fic_explicit
 status: active
 aliases: ["Dazai TRIAD2", "Dazai Osamu TRIAD2"]
-related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/BSD/characters/Dazai-Osamu|Dazai-Osamu]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]"]
+related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/BSD/characters/Dazai-Osamu|Dazai-Osamu]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 7, 17, 25, 33 (Aurel 09/12/2026); tuoi 14 theo quyet-dinh-tuoi-mo-dau; canon theo database BSD Dazai-Osamu (tom tat wiki, chua lat ban in). Muc [AI] la de xuat cua phien (buoc 4, worldbuild-original)."
@@ -70,7 +70,7 @@ Chưa đặt. Xưng hô theo từng cặp: xem các note trong `02_Story_Bible/r
 
 ## Quan hệ
 
-Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]] §3.
+Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]] §3.
 
 ## Aurel 09/12/2026: không muốn về
 

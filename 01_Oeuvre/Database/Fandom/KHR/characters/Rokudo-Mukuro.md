@@ -6,21 +6,21 @@ lane: personal
 universe: KHR
 canon_layer: official_canon
 status: active
-aliases: ["Rokudo Mukuro", "Mukuro Rokudo", "六道骸", "六道骸 KHR", "Mukuro", "Mukuro KHR canon", "Mukuro nhap xac", "possession Mukuro", "Possession Bullet", "憑依弾", "Trident Mukuro", "Six Paths of Reincarnation", "六道輪廻", "Luc Dao Luan Hoi", "Mukuro Vendicare"]
-related: ["[[Fran]]", "[[Vindice]]", "[[Vindice-Prison]]", "[[Viper]]"]
+aliases: ["Rokudo Mukuro", "Mukuro Rokudo", "六道骸", "六道骸 KHR", "Mukuro", "Mukuro KHR canon", "Mukuro nhap xac", "possession Mukuro", "Possession Bullet", "憑依弾", "Trident Mukuro", "Six Paths of Reincarnation", "六道輪廻", "Luc Dao Luan Hoi", "Mukuro Vendicare", "Mukuro-Rokudo"]
+related: ["[[Fran]]", "[[Vindice]]", "[[Vindice-Prison]]", "[[Viper]]", "[[Sawada-Tsunayoshi]]", "[[Dying-Will-Flame]]"]
 source:
   type: fandom_wiki
-  ref: "en.wikipedia.org/wiki/Mukuro_Rokudo (doc thang 2026-09-28, chu thich [19][20][24][25]); en.wikipedia.org/wiki/Chrome_Dokuro (doc thang, chu thich [2][10]); reborn.fandom.com/wiki/Mukuro_Rokudo, /Trident — CHI qua snippet (HTTP 402). Chua lat manga."
+  ref: "en.wikipedia.org/wiki/Mukuro_Rokudo (doc thang 2026-09-28, chu thich [19][20][24][25]); en.wikipedia.org/wiki/Chrome_Dokuro (doc thang, chu thich [2][10]); reborn.fandom.com/wiki/Mukuro_Rokudo, /Trident — CHI qua snippet (HTTP 402). Chua lat manga. Phan Nhan dang chung: ja.wikipedia.org/wiki/六道骸 va ja.wikipedia.org/wiki/家庭教師ヒットマンREBORN!の登場人物 (doc 2026-09-28), cong snippet reborn.fandom.com/wiki/Kokuyo_Arc va /X-Gloves."
 authority: fandom
 confidence: 0.75
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-11-18
+last_updated: 2026-12-11
 ---
 
-# Rokudo Mukuro (六道骸) — chỉ phần nhập xác
+# Rokudo Mukuro (六道骸)
 
-> Note này **chỉ** ghi năng lực nhập xác và liên hệ với Chrome/Fran. Phần còn lại của nhân vật **chưa nghiên cứu**.
+> Phần đầu ghi năng lực nhập xác và liên hệ với Chrome/Fran; nhận dạng, tính cách và năng lực chung ở mục *Nhận dạng chung*.
 > Nhãn nguồn: `[WP-en]` đọc thẳng · `[wiki-snippet]` (HTTP 402) · `[suy luận]`. Chưa lật manga.
 
 ## Luật nhập xác
@@ -45,14 +45,13 @@ Sau khi đánh bại Daemon Spade, **Vindice thả Mukuro**; hắn vào Đại c
 - Quan hệ canon: **thầy – trò**; Mukuro tới Pháp đón Fran vài tuần sau khi lấy lại thân thể. `[WP-en]` · Xem [[Fran]].
 - Tìm kiếm không ra cảnh Mukuro **nhập thân Fran**. `[suy luận]` Về luật thì **không bị cấm** — chỉ cần Fran từng bị Trident cắt — nhưng canon **chưa bao giờ cho thấy**, và cũng không có trường hợp Mukuro **nhập xác vượt thế giới**.
 
-## Nhận dạng chung — gộp 28/09 từ note trùng `Mukuro-Rokudo` (đợt TDTB)
+## Nhận dạng chung
 
-> Hai phiên cùng ngày viết hai note cho một nhân vật. Note này giữ lại làm note chính; phần dưới là nội dung của note kia, nguồn Wikipedia tiếng Nhật (mục 六道骸), wiki fandom bị chặn.
-
+> Nguồn: Wikipedia tiếng Nhật (mục 六道骸); wiki fandom bị chặn.
 
 - **Thủ hộ Sương mù (Mist Guardian)** đời thứ mười của Vongola. Sinh **9 tháng 6**, 15 tuổi tại thời điểm arc Kokuyo, cao 177.5cm, nặng 62kg (Wikipedia tiếng Nhật, mục 六道骸).
 - Là nạn nhân thí nghiệm người của **gia tộc Estraneo (Estranio Family)**, trốn thoát và mang thù hận sâu sắc với mafia nói chung.
-- Sau lần đối đầu đầu tiên với Tsuna, bị giam ở **nhà tù báo thù** — tức **[[Vindice-Prison]]** (Wikipedia tiếng Nhật dùng cụm "復讐の施設"/nhà tù báo thù, khớp với tên gọi Vindice ở note đã có).
+- Sau lần đối đầu đầu tiên với Tsuna, bị giam ở **nhà tù báo thù** — tức **[[Vindice-Prison]]** (Wikipedia tiếng Nhật dùng cụm "復讐の施設"/nhà tù báo thù, khớp với tên gọi Vindice ở note đã có; trang hiện tại **không còn** cụm này — đối chiếu 22/11/2026).
 
 ### Ngoại hình
 

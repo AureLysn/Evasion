@@ -8,7 +8,7 @@ universe: KHR
 canon_layer: fic_explicit
 status: active
 aliases: ["Tsuna TRIAD2", "Sawada Tsunayoshi TRIAD2"]
-related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Sawada-Tsunayoshi|Sawada-Tsunayoshi]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]"]
+related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/KHR/characters/Sawada-Tsunayoshi|Sawada-Tsunayoshi]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 7, 17, 21, 25, 33 (Aurel 09/12/2026); canon theo database KHR Sawada-Tsunayoshi (tom tat wiki, chua lat manga). Muc [AI] la de xuat cua phien (buoc 4, worldbuild-original)."
@@ -68,7 +68,7 @@ Chưa đặt. Xưng hô theo từng cặp: xem các note trong `02_Story_Bible/r
 
 ## Quan hệ
 
-Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]] §3.
+Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]] §3.
 
 ## Lưu ý chống OOC [AI]
 

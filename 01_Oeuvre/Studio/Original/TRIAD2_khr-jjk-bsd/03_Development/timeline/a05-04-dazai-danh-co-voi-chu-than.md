@@ -14,7 +14,7 @@ onscreen: true
 participants: ["character.TRIAD2.dazai"]
 location: []
 aliases: ["dazai danh co voi chu than", "su kien a05-04-dazai-danh-co-voi-chu-than"]
-related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/story-map|story-map]]"]
+related: ["[[spark]]", "[[premise]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-story-map|story-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 25 (Aurel 09/12/2026). Cach tach thanh su kien va dien dat la cua phien (buoc 3, brainstorm-premise)."

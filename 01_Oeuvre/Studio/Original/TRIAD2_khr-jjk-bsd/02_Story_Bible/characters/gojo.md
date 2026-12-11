@@ -8,7 +8,7 @@ universe: JJK
 canon_layer: fic_explicit
 status: active
 aliases: ["Gojo TRIAD2", "Satoru Gojo TRIAD2"]
-related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/JJK/characters/Satoru-Gojo|Satoru-Gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]]"]
+related: ["[[TRIAD2]]", "[[spark]]", "[[quyet-dinh-tuoi-mo-dau]]", "[[05_Evasion/01_Oeuvre/Database/Fandom/JJK/characters/Satoru-Gojo|Satoru-Gojo]]", "[[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]]"]
 source:
   type: user_input
   ref: "Spark TRIAD2 dong 7, 23, 25, 33 (Aurel 09/12/2026); tuoi 15 theo quyet-dinh-tuoi-mo-dau; canon theo database JJK Satoru-Gojo (tom tat wiki). Muc [AI] la de xuat cua phien (buoc 4, worldbuild-original)."
@@ -68,4 +68,4 @@ Chưa đặt. Xưng hô theo từng cặp: xem các note trong `02_Story_Bible/r
 
 ## Quan hệ
 
-Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/character-map|character-map]] §3.
+Xem [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD2_khr-jjk-bsd/03_Development/maps/TRIAD2-character-map|character-map]] §3.

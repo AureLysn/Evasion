@@ -15,7 +15,7 @@ authority: user
 confidence: 0.95
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Thiên sư bị trục xuất — SI OC *(ô 6, tri thức nền)*
@@ -69,11 +69,11 @@ cãi lại được, có lý, không giấu. Chỗ duy nhất Tsuna bị soi gư
 
 ## Đại từ trong văn bản
 
-Trong [[chuong-01-aurel-viet-lai]] (bản canon của chương 1) và các chương sau, thiên sư được
+Trong [[chuong-01-aurel-viet-lai]] (bản Aurel viết, lưu trữ) và các chương sau, thiên sư được
 gọi **trung tính** — `bóng người` · `người đó` · `người này` (đo 12/09/2026) —
 **quyết định phong cách của Aurel (06/09/2026)**, giữ nguyên dù giới tính (nữ) đã chốt.
 Không phải mục còn để mở, không tự đổi khi sửa văn bản. Quyết định ràng buộc **giới đại từ**,
-không ràng buộc từ cụ thể. Bản nháp đầu [[chuong-01]] (`superseded`) dùng "người này".
+không ràng buộc từ cụ thể. Bản nháp đầu [[chuong-01]] (`archived`) dùng "người này".
 
 ## Còn để mở
 

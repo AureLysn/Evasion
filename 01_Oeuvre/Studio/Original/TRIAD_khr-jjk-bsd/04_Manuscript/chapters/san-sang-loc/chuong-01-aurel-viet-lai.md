@@ -20,19 +20,18 @@ confidence: 0.9
 always_load: false
 tags: [d/writing, p/personal]
 legacy_tags: [k/chapter]
-last_updated: 2026-12-07
+last_updated: 2026-12-11
 ---
 
-> **Bản canon của chương 1** — chốt 12/09/2026. Đây là bản Aurel tự viết lại 11/09/2026; bản
-> nháp đầu ([[chuong-01]], AI + Aurel, 02/09) đã chuyển `status: superseded`. Mọi note nhắc
-> "chương 1" đều trỏ vào file này.
+> **Lưu trữ, không phải canon** từ reset 21/11/2026. Đây là bản chương 1 Aurel tự viết lại 11/09/2026 từ bản
+> nháp đầu ([[chuong-01]], AI + Aurel, 02/09).
 >
-> **Vẫn là `draft`** — văn xuôi chưa chốt. File này là ngữ liệu chính để đo `style/signature.md`
+> File này là ngữ liệu chính để đo `style/signature.md`
 > (đúng kế hoạch: không có nguyên tác để đo, đo từ chương Aurel tự viết).
 >
 > **Đại từ nhân vật trong bản này** — đo 12/09/2026, không chép từ bản cũ: pháp y dùng đại từ
 > nam (`nam nhân` · `hắn`), thiên sư giữ trung tính (`bóng người` · `người đó` · `người này`).
-> Cả hai khớp quyết định 06/09/2026 ([[quyet-dinh-06-09]]), dù từ cụ thể khác bản cũ — bản cũ
+> Cả hai khớp quyết định 06/09/2026 ([[phap-y]], [[05_Evasion/01_Oeuvre/Studio/Original/TRIAD_khr-jjk-bsd/02_Story_Bible/characters/thien-su|thien-su]]), dù từ cụ thể khác bản cũ — bản cũ
 > dùng `ông` cho pháp y.
 >
 > ⚠️ **Đã gỡ "bộ số văn phong tham chiếu" khỏi đây** (nguyên văn vẫn còn trong [[chuong-01]]).
