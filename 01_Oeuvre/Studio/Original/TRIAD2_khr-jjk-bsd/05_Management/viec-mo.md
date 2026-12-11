@@ -15,7 +15,7 @@ authority: user
 confidence: 0.9
 always_load: false
 tags: [d/fanfic, k/note, p/personal]
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Việc mở — TRIAD2
@@ -42,5 +42,5 @@ last_updated: 2026-12-10
 
 | Ưu tiên | ID | Việc | Tham chiếu |
 |---|---|---|---|
-| ⚪ | **TR2-12** | **Hai bản Antigravity (tiếng Anh, tiếng Trung) tạm bỏ** (Aurel 10/12/2026: "tạm bỏ đơtj check còn lại của anti"). Bản Anh dừng sau vòng 1, bản Trung sau vòng 3, đều chưa đạt; script `chay_vong_ngon_ngu.py <en\|zh> <vòng>` chạy tiếp được. Bản dở chỉ ở thư mục scratch ngoài vault, không vào vault. | phan-bien-ch01, mục thử ngôn ngữ |
+| ⚪ | **TR2-12** | **Hai bản Antigravity (tiếng Anh, tiếng Trung) tạm bỏ** (Aurel 10/12/2026: "tạm bỏ đơtj check còn lại của anti"). Bản Anh dừng sau vòng 1, bản Trung sau vòng 3, đều chưa đạt, không vào vault. Ngày 11/12/2026 Aurel cho dọn thư mục scratch: hai bản dở, các vòng phản biện và script chạy vòng đã chuyển vào Thùng rác của máy, không còn chạy tiếp được. Muốn thử Antigravity lại thì làm lại từ đầu (đề bài, vòng viết ↔ phản biện). | phan-bien-ch01, mục thử ngôn ngữ |
 | ⚪ | **TR2-13** | **Nếu chọn tiếng Trung:** thêm `leak_terms` chữ Hán vào các note bí mật để `chapter_gate` kiểm được POV. | `02_Story_Bible/secrets/` |
